@@ -82,51 +82,54 @@
     font-size: .82rem; font-weight: 650; line-height: 1.35; vertical-align: baseline;
   }
   .admission-paid { background: #f5ead6; color: #573b17; }
+  .zh { display: block; color: var(--muted); font-size: .92em; font-family: system-ui, sans-serif; }
+  .day-title .zh { margin-top: .22rem; }
+  .market-food-copy a, .day-map-links a { display: inline-block; padding-block: .45rem; }
 </style>
 </head>
 <body>
 <main>
 <header>
-<h1>Vietnam Trip 2026 – Detailed Travel Timeline</h1>
-<p>23 December 2026 – 5 January 2027  /  14 days, 13 nights, 2 travellers</p>
-<p>Kuala Lumpur → Ho Chi Minh City → Da Lat → Da Nang → Hanoi → Sapa → Hanoi → Kuala Lumpur</p>
+<h1>Vietnam Trip 2026 – Detailed Travel Timeline<span class="zh" lang="zh-Hans">2026 越南旅行详细行程</span></h1>
+<p>23 December 2026 – 5 January 2027  /  14 days, 13 nights, 2 travellers<span class="zh" lang="zh-Hans">2026年12月23日–2027年1月5日 · 14天13晚 · 2人</span></p>
+<p>Kuala Lumpur → Ho Chi Minh City → Da Lat → Da Nang → Hanoi → Sapa → Hanoi → Kuala Lumpur<span class="zh" lang="zh-Hans">吉隆坡 → 胡志明市 → 大叻 → 岘港 → 河内 → 沙坝 → 河内 → 吉隆坡</span></p>
 </header>
 <nav class="day-controls" aria-label="Timeline controls" hidden>
-  <label for="day-picker">Jump to day</label>
+  <label for="day-picker">Jump to day <span lang="zh-Hans">跳到指定日期</span></label>
   <div class="control-row">
     <select id="day-picker">
-        <option value="">Choose a date</option>
-        <option value="day-1">23 Dec 2026 · Kuala Lumpur → Ho Chi Minh City</option>
-        <option value="day-2">24 Dec 2026 · Ho Chi Minh City</option>
-        <option value="day-3">25 Dec 2026 · Ho Chi Minh → Da Lat</option>
-        <option value="day-4">26 Dec 2026 · Da Lat</option>
-        <option value="day-5">27 Dec 2026 · Da Lat → Da Nang</option>
-        <option value="day-6">28 Dec 2026 · Da Nang – Ba Na Hills</option>
-        <option value="day-7">29 Dec 2026 · Da Nang → Hanoi</option>
-        <option value="day-8">30 Dec 2026 · Hanoi → Sapa</option>
-        <option value="day-9">31 Dec 2026 · Sapa – Fansipan &amp; New Year&#x27;s Eve</option>
-        <option value="day-10">1 Jan 2027 · Sapa – New Year&#x27;s Day</option>
-        <option value="day-11">2 Jan 2027 · Sapa → Hanoi</option>
-        <option value="day-12">3 Jan 2027 · Hanoi</option>
-        <option value="day-13">4 Jan 2027 · Hanoi</option>
-        <option value="day-14">5 Jan 2027 · Hanoi → Kuala Lumpur</option>
+        <option value="">Choose a date / 选择日期</option>
+        <option value="day-1">23 Dec 2026 · 吉隆坡 → 胡志明市（Thành phố Hồ Chí Minh） / Kuala Lumpur → Ho Chi Minh City</option>
+        <option value="day-2">24 Dec 2026 · 胡志明市（Thành phố Hồ Chí Minh） / Ho Chi Minh City</option>
+        <option value="day-3">25 Dec 2026 · 胡志明市（Hồ Chí Minh）→ 大叻（Đà Lạt） / Ho Chi Minh → Da Lat</option>
+        <option value="day-4">26 Dec 2026 · 大叻（Đà Lạt） / Da Lat</option>
+        <option value="day-5">27 Dec 2026 · 大叻（Đà Lạt）→ 岘港（Đà Nẵng） / Da Lat → Da Nang</option>
+        <option value="day-6">28 Dec 2026 · 岘港（Đà Nẵng）· 巴拿山（Bà Nà Hills） / Da Nang – Ba Na Hills</option>
+        <option value="day-7">29 Dec 2026 · 岘港（Đà Nẵng）→ 河内（Hà Nội） / Da Nang → Hanoi</option>
+        <option value="day-8">30 Dec 2026 · 河内（Hà Nội）→ 沙坝（Sa Pa） / Hanoi → Sapa</option>
+        <option value="day-9">31 Dec 2026 · 沙坝（Sa Pa）· 番西邦山（Fansipan）与跨年夜 / Sapa – Fansipan &amp; New Year&#x27;s Eve</option>
+        <option value="day-10">1 Jan 2027 · 沙坝（Sa Pa）· 元旦 / Sapa – New Year&#x27;s Day</option>
+        <option value="day-11">2 Jan 2027 · 沙坝（Sa Pa）→ 河内（Hà Nội） / Sapa → Hanoi</option>
+        <option value="day-12">3 Jan 2027 · 河内（Hà Nội） / Hanoi</option>
+        <option value="day-13">4 Jan 2027 · 河内（Hà Nội） / Hanoi</option>
+        <option value="day-14">5 Jan 2027 · 河内（Hà Nội）→ 吉隆坡 / Hanoi → Kuala Lumpur</option>
     </select>
-    <button id="toggle-days" type="button">Expand all</button>
+    <button id="toggle-days" type="button">Expand all / 展开全部</button>
   </div>
 </nav>
 <section id="day-1" aria-label="Day 1">
 <details open>
   <summary>
     <span class="day-heading">
-      <span class="date">Day 1  /  Wednesday, 23 Dec 2026</span>
-      <span class="day-title">Kuala Lumpur → Ho Chi Minh City</span>
+      <span class="date">Day 1  /  Wednesday, 23 Dec 2026 <span lang="zh-Hans">· 第1天，2026年12月23日，星期三</span></span>
+      <span class="day-title">Kuala Lumpur → Ho Chi Minh City<span class="zh" lang="zh-Hans">吉隆坡 → 胡志明市（Thành phố Hồ Chí Minh）</span></span>
     </span>
   </summary>
   <div class="day-content">
-<p>International flight to Vietnam.</p>
-<h3>Cubicity Nguyen Truong To</h3>
-<p>Booked through Trip.com  /  Check-in 23 Dec  /  Check-out 25 Dec  /  2 nights</p>
-<p>Shopping, Bánh mì brunch and Café Apartment.</p>
+<p>International flight to Vietnam.<span class="zh" lang="zh-Hans">搭乘国际航班前往越南。</span></p>
+<h3>Cubicity Nguyen Truong To<span class="zh" lang="zh-Hans">Cubicity Nguyễn Trường Tộ</span></h3>
+<p>Booked through Trip.com  /  Check-in 23 Dec  /  Check-out 25 Dec  /  2 nights<span class="zh" lang="zh-Hans">通过 Trip.com 预订 · 12月23日入住 · 12月25日退房 · 2晚</span></p>
+<p>Shopping, Bánh mì brunch and Café Apartment.<span class="zh" lang="zh-Hans">购物、吃越式法棍三明治（Bánh mì）当早午餐，逛咖啡公寓（Chung cư 42 Nguyễn Huệ）。</span></p>
   </div>
 </details>
 </section>
@@ -134,13 +137,13 @@
 <details>
   <summary>
     <span class="day-heading">
-      <span class="date">Day 2  /  Thursday, 24 Dec 2026</span>
-      <span class="day-title">Ho Chi Minh City</span>
+      <span class="date">Day 2  /  Thursday, 24 Dec 2026 <span lang="zh-Hans">· 第2天，2026年12月24日，星期四</span></span>
+      <span class="day-title">Ho Chi Minh City<span class="zh" lang="zh-Hans">胡志明市（Thành phố Hồ Chí Minh）</span></span>
     </span>
   </summary>
   <div class="day-content">
-<p>City sightseeing, shopping and local food.</p>
-<p>Stay — Cubicity Nguyen Truong To</p>
+<p>City sightseeing, shopping and local food.<span class="zh" lang="zh-Hans">市区观光、购物，品尝当地美食。</span></p>
+<p>Stay — Cubicity Nguyen Truong To<span class="zh" lang="zh-Hans">住宿：Cubicity Nguyễn Trường Tộ</span></p>
   </div>
 </details>
 </section>
@@ -148,20 +151,20 @@
 <details>
   <summary>
     <span class="day-heading">
-      <span class="date">Day 3  /  Friday, 25 Dec 2026</span>
-      <span class="day-title">Ho Chi Minh → Da Lat</span>
+      <span class="date">Day 3  /  Friday, 25 Dec 2026 <span lang="zh-Hans">· 第3天，2026年12月25日，星期五</span></span>
+      <span class="day-title">Ho Chi Minh → Da Lat<span class="zh" lang="zh-Hans">胡志明市（Hồ Chí Minh）→ 大叻（Đà Lạt）</span></span>
     </span>
   </summary>
   <div class="day-content">
-<p>Hotel check-out and free-and-easy sightseeing.</p>
-<h3>Trong Minh Sleeper Bus</h3>
-<p>Booked through Vexere</p>
-<div class="entry"><strong>21:30</strong><span>Reporting time</span></div>
-<div class="entry"><strong>22:30</strong><span>Depart Ho Chi Minh on 25 Dec</span></div>
-<div class="entry"><strong>07:10</strong><span>Arrive in Da Lat on 26 Dec (8h 40m)</span></div>
-<p>Boarding — Western Bus Station (Bến xe Miền Tây)</p>
-<p>Drop-off — Crazy House, Lam Dong</p>
-<p>Overnight on sleeper bus</p>
+<p>Hotel check-out and free-and-easy sightseeing.<span class="zh" lang="zh-Hans">酒店退房后自由观光。</span></p>
+<h3>Trong Minh Sleeper Bus<span class="zh" lang="zh-Hans">Trong Minh 卧铺巴士</span></h3>
+<p>Booked through Vexere<span class="zh" lang="zh-Hans">通过 Vexere 预订</span></p>
+<div class="entry"><strong>21:30</strong><span>Reporting time<span class="zh" lang="zh-Hans">报到时间</span></span></div>
+<div class="entry"><strong>22:30</strong><span>Depart Ho Chi Minh on 25 Dec<span class="zh" lang="zh-Hans">12月25日从胡志明市出发</span></span></div>
+<div class="entry"><strong>07:10</strong><span>Arrive in Da Lat on 26 Dec (8h 40m)<span class="zh" lang="zh-Hans">12月26日抵达大叻，全程8小时40分钟</span></span></div>
+<p>Boarding — Western Bus Station (Bến xe Miền Tây)<span class="zh" lang="zh-Hans">上车地点：西部汽车站（Bến xe Miền Tây）</span></p>
+<p>Drop-off — Crazy House, Lam Dong<span class="zh" lang="zh-Hans">下车地点：林同省疯狂屋（Crazy House，Biệt thự Hằng Nga）</span></p>
+<p>Overnight on sleeper bus<span class="zh" lang="zh-Hans">在卧铺巴士上过夜</span></p>
   </div>
 </details>
 </section>
@@ -169,83 +172,83 @@
 <details>
   <summary>
     <span class="day-heading">
-      <span class="date">Day 4  /  Saturday, 26 Dec 2026</span>
-      <span class="day-title">Da Lat</span>
+      <span class="date">Day 4  /  Saturday, 26 Dec 2026 <span lang="zh-Hans">· 第4天，2026年12月26日，星期六</span></span>
+      <span class="day-title">Da Lat<span class="zh" lang="zh-Hans">大叻（Đà Lạt）</span></span>
     </span>
   </summary>
   <div class="day-content">
-<h3>Crazy House</h3>
-<p>Booked through AirAsia  /  Check-in 26 Dec  /  Check-out 27 Dec  /  1 night</p>
+<h3>Crazy House<span class="zh" lang="zh-Hans">疯狂屋（Biệt thự Hằng Nga）</span></h3>
+<p>Booked through AirAsia  /  Check-in 26 Dec  /  Check-out 27 Dec  /  1 night<span class="zh" lang="zh-Hans">通过 AirAsia 预订 · 12月26日入住 · 12月27日退房 · 1晚</span></p>
 <div class="day-map-links" aria-label="Day 4 map routes">
-  <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Crazy+House%2C+3+Hu%E1%BB%B3nh+Th%C3%BAc+Kh%C3%A1ng%2C+%C4%90%C3%A0+L%E1%BA%A1t&amp;destination=Crazy+House%2C+3+Hu%E1%BB%B3nh+Th%C3%BAc+Kh%C3%A1ng%2C+%C4%90%C3%A0+L%E1%BA%A1t&amp;travelmode=driving&amp;waypoints=%C4%90%C6%B0%E1%BB%9Dng+H%E1%BA%A7m+%C4%90%E1%BA%A5t+S%C3%A9t%2C+H%E1%BB%93+Tuy%E1%BB%81n+L%C3%A2m%2C+%C4%90%C3%A0+L%E1%BA%A1t%7CKhu+Du+L%E1%BB%8Bch+Sinh+Th%C3%A1i+Cao+Nguy%C3%AAn+Hoa+%C4%90%C3%A0+L%E1%BA%A1t%2C+%C4%90%C3%A8o+T%C3%A0+Nung%7CN%C3%B4ng+Tr%E1%BA%A1i+C%C3%BAn+Puppy+Farm%2C+Cam+Ly%2C+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener">Daytime route in Google Maps</a>
-  <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Crazy+House%2C+3+Hu%E1%BB%B3nh+Th%C3%BAc+Kh%C3%A1ng%2C+%C4%90%C3%A0+L%E1%BA%A1t&amp;destination=100+Roof+Bar%2C+57+Phan+B%E1%BB%99i+Ch%C3%A2u%2C+%C4%90%C3%A0+L%E1%BA%A1t&amp;travelmode=walking&amp;waypoints=Ch%E1%BB%A3+%C4%90%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t%2C+Nguy%E1%BB%85n+Th%E1%BB%8B+Minh+Khai%2C+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener">Evening walk in Google Maps</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Crazy+House%2C+3+Hu%E1%BB%B3nh+Th%C3%BAc+Kh%C3%A1ng%2C+%C4%90%C3%A0+L%E1%BA%A1t&amp;destination=Crazy+House%2C+3+Hu%E1%BB%B3nh+Th%C3%BAc+Kh%C3%A1ng%2C+%C4%90%C3%A0+L%E1%BA%A1t&amp;travelmode=driving&amp;waypoints=%C4%90%C6%B0%E1%BB%9Dng+H%E1%BA%A7m+%C4%90%E1%BA%A5t+S%C3%A9t%2C+H%E1%BB%93+Tuy%E1%BB%81n+L%C3%A2m%2C+%C4%90%C3%A0+L%E1%BA%A1t%7CKhu+Du+L%E1%BB%8Bch+Sinh+Th%C3%A1i+Cao+Nguy%C3%AAn+Hoa+%C4%90%C3%A0+L%E1%BA%A1t%2C+%C4%90%C3%A8o+T%C3%A0+Nung%7CN%C3%B4ng+Tr%E1%BA%A1i+C%C3%BAn+Puppy+Farm%2C+Cam+Ly%2C+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener">Daytime route in Google Maps <span lang="zh-Hans">谷歌地图 · 日间路线</span></a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Crazy+House%2C+3+Hu%E1%BB%B3nh+Th%C3%BAc+Kh%C3%A1ng%2C+%C4%90%C3%A0+L%E1%BA%A1t&amp;destination=100+Roof+Bar%2C+57+Phan+B%E1%BB%99i+Ch%C3%A2u%2C+%C4%90%C3%A0+L%E1%BA%A1t&amp;travelmode=walking&amp;waypoints=Ch%E1%BB%A3+%C4%90%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t%2C+Nguy%E1%BB%85n+Th%E1%BB%8B+Minh+Khai%2C+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener">Evening walk in Google Maps <span lang="zh-Hans">谷歌地图 · 晚间步行路线</span></a>
 </div>
-<div class="entry"><strong>07:10</strong><span>Scheduled sleeper-bus arrival at Crazy House. Drop off luggage if arranged, then have breakfast.</span></div>
-<div class="entry"><strong>08:25–09:00</strong><span>GrabCar from Crazy House to Clay Tunnel.</span></div>
-<div class="entry"><strong>09:00–10:15</strong><span>Clay Tunnel &amp; Infinity Lake <a class="admission-tag admission-paid" href="https://www.klook.com/en-MY/activity/28137-clay-sculpture-tunnel-ticket-da-lat/" target="_blank" rel="noopener">Entry ticket needed</a>.</span></div>
-<div class="entry"><strong>10:15–11:15</strong><span>GrabCar from Clay Tunnel to Flower Highland. Allow extra time for pickup.</span></div>
-<div class="entry"><strong>11:15–13:35</strong><span>Flower Highland &amp; Greenline Luge <a class="admission-tag admission-paid" href="https://www.klook.com/en-MY/activity/104858-dalat-flower-highland-ticket/" target="_blank" rel="noopener">Admission + luge ticket</a>, with a lunch break.</span></div>
-<div class="entry"><strong>13:35–14:15</strong><span>GrabCar from Flower Highland to Puppy Farm.</span></div>
-<div class="entry"><strong>14:15–16:30</strong><span>Puppy Farm <a class="admission-tag admission-paid" href="https://www.nongtraicun.com/en" target="_blank" rel="noopener">Day ticket at the gate</a>. Visit the dog and animal areas first.</span></div>
-<div class="entry"><strong>16:30–17:15</strong><span>GrabCar from Puppy Farm back to Crazy House.</span></div>
-<div class="entry"><strong>17:15</strong><span>Target hotel check-in. Aim to arrive by 18:00 at the latest for this plan.</span></div>
-<div class="entry"><strong>Evening</strong><span>Da Lat Night Market &amp; Maze Bar, after checking in.</span></div>
+<div class="entry"><strong>07:10</strong><span>Scheduled sleeper-bus arrival at Crazy House. Drop off luggage if arranged, then have breakfast.<span class="zh" lang="zh-Hans">卧铺巴士预计抵达疯狂屋（Biệt thự Hằng Nga）。如已安排，可寄存行李，然后吃早餐。</span></span></div>
+<div class="entry"><strong>08:25–09:00</strong><span>GrabCar from Crazy House to Clay Tunnel.<span class="zh" lang="zh-Hans">搭乘 GrabCar 从疯狂屋前往泥塑隧道（Đường hầm Đất Sét）。</span></span></div>
+<div class="entry"><strong>09:00–10:15</strong><span>Clay Tunnel &amp; Infinity Lake <a class="admission-tag admission-paid" href="https://www.klook.com/en-MY/activity/28137-clay-sculpture-tunnel-ticket-da-lat/" target="_blank" rel="noopener">Entry ticket needed <span lang="zh-Hans">需门票</span></a>.<span class="zh" lang="zh-Hans">泥塑隧道（Đường hầm Đất Sét）和无边湖（Hồ Vô Cực）</span></span></div>
+<div class="entry"><strong>10:15–11:15</strong><span>GrabCar from Clay Tunnel to Flower Highland. Allow extra time for pickup.<span class="zh" lang="zh-Hans">搭乘 GrabCar 从泥塑隧道前往大叻花卉高原（Cao nguyên hoa Đà Lạt），预留等车时间。</span></span></div>
+<div class="entry"><strong>11:15–13:35</strong><span>Flower Highland &amp; Greenline Luge <a class="admission-tag admission-paid" href="https://www.klook.com/en-MY/activity/104858-dalat-flower-highland-ticket/" target="_blank" rel="noopener">Admission + luge ticket <span lang="zh-Hans">门票＋滑车票</span></a>, with a lunch break.<span class="zh" lang="zh-Hans">大叻花卉高原（Cao nguyên hoa Đà Lạt）和 Greenline 滑车</span></span></div>
+<div class="entry"><strong>13:35–14:15</strong><span>GrabCar from Flower Highland to Puppy Farm.<span class="zh" lang="zh-Hans">搭乘 GrabCar 从花卉高原前往小狗农场（Nông Trại Cún）。</span></span></div>
+<div class="entry"><strong>14:15–16:30</strong><span>Puppy Farm <a class="admission-tag admission-paid" href="https://www.nongtraicun.com/en" target="_blank" rel="noopener">Day ticket at the gate <span lang="zh-Hans">现场购买日间门票</span></a>. Visit the dog and animal areas first.<span class="zh" lang="zh-Hans">小狗农场（Nông Trại Cún）</span></span></div>
+<div class="entry"><strong>16:30–17:15</strong><span>GrabCar from Puppy Farm back to Crazy House.<span class="zh" lang="zh-Hans">搭乘 GrabCar 从小狗农场返回疯狂屋（Biệt thự Hằng Nga）。</span></span></div>
+<div class="entry"><strong>17:15</strong><span>Target hotel check-in. Aim to arrive by 18:00 at the latest for this plan.<span class="zh" lang="zh-Hans">计划办理入住，尽量在18:00前抵达。</span></span></div>
+<div class="entry"><strong>Evening<span class="zh" lang="zh-Hans">晚上</span></strong><span>Da Lat Night Market &amp; Maze Bar, after checking in.<span class="zh" lang="zh-Hans">入住后逛大叻夜市（Chợ đêm Đà Lạt），再去迷宫酒吧（Đường Lên Trăng）。</span></span></div>
 <aside class="market-food-guide" aria-labelledby="day-4-food">
-  <h3 id="day-4-food">Da Lat Night Market food recommendations</h3>
-  <p>Start with one bánh tráng nướng and one dâu lắc to share. Try the sticky-rice doughnut if you spot it.</p>
+  <h3 id="day-4-food">Da Lat Night Market food recommendations<span class="zh" lang="zh-Hans">大叻夜市美食推荐</span></h3>
+  <p>Start with one bánh tráng nướng and one dâu lắc to share. Try the sticky-rice doughnut if you spot it.<span class="zh" lang="zh-Hans">建议两人先分吃一份烤米纸和一杯拌草莓。看到糯米油饼也可以尝尝。</span></p>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://photo.znews.vn/Uploaded/qhj_pwqvdvicbu/2019_03_21/chensdevour.jpg" alt="Grilled rice paper with egg and toppings" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
-        <h4 lang="vi">Bánh tráng nướng</h4>
-        <p>Charcoal-grilled rice paper with egg, scallions, and savoury toppings. Ask for one fresh off the grill.</p>
-        <a href="https://www.google.com/search?tbm=isch&amp;q=B%C3%A1nh+tr%C3%A1ng+n%C6%B0%E1%BB%9Bng+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Bánh tráng nướng on Google Images">More photos on Google Images</a>
+        <h4><span lang="vi">Bánh tráng nướng</span><span class="zh" lang="zh-Hans">烤米纸</span></h4>
+        <p>Charcoal-grilled rice paper with egg, scallions, and savoury toppings. Ask for one fresh off the grill.<span class="zh" lang="zh-Hans">炭烤米纸，配鸡蛋、葱花和咸香配料。可以点一份现烤的。</span></p>
+        <a href="https://www.google.com/search?tbm=isch&amp;q=B%C3%A1nh+tr%C3%A1ng+n%C6%B0%E1%BB%9Bng+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Bánh tráng nướng on Google Images">More photos on Google Images <span lang="zh-Hans">在谷歌图片查看更多</span></a>
       </div>
     </li>
     <li class="market-food">
       <img src="https://photo.znews.vn/Uploaded/qhj_pwqvdvicbu/2019_03_21/ly_0511.jpg" alt="Cup of seasoned strawberries" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
-        <h4 lang="vi">Dâu lắc</h4>
-        <p>Fresh strawberries shaken with sugar and chilli salt or shrimp salt. Sweet, tangy, and a little spicy.</p>
-        <a href="https://www.google.com/search?tbm=isch&amp;q=D%C3%A2u+l%E1%BA%AFc+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Dâu lắc on Google Images">More photos on Google Images</a>
+        <h4><span lang="vi">Dâu lắc</span><span class="zh" lang="zh-Hans">酸辣拌草莓</span></h4>
+        <p>Fresh strawberries shaken with sugar and chilli salt or shrimp salt. Sweet, tangy, and a little spicy.<span class="zh" lang="zh-Hans">新鲜草莓拌糖和辣椒盐或虾盐，酸甜微辣。</span></p>
+        <a href="https://www.google.com/search?tbm=isch&amp;q=D%C3%A2u+l%E1%BA%AFc+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Dâu lắc on Google Images">More photos on Google Images <span lang="zh-Hans">在谷歌图片查看更多</span></a>
       </div>
     </li>
     <li class="market-food">
       <img src="https://photo.znews.vn/Uploaded/qhj_pwqvdvicbu/2019_03_21/truc2407.jpg" alt="Hot soy milk at the night market" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
-        <h4 lang="vi">Sữa đậu nành nóng</h4>
-        <p>Hot soy milk for a cool evening. Pair it with bánh su kem, a small cream puff.</p>
-        <a href="https://www.google.com/search?tbm=isch&amp;q=S%E1%BB%AFa+%C4%91%E1%BA%ADu+n%C3%A0nh+n%C3%B3ng+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Sữa đậu nành nóng on Google Images">More photos on Google Images</a>
+        <h4><span lang="vi">Sữa đậu nành nóng</span><span class="zh" lang="zh-Hans">热豆浆</span></h4>
+        <p>Hot soy milk for a cool evening. Pair it with bánh su kem, a small cream puff.<span class="zh" lang="zh-Hans">天凉时来杯热豆浆，配一个越式小泡芙（bánh su kem）。</span></p>
+        <a href="https://www.google.com/search?tbm=isch&amp;q=S%E1%BB%AFa+%C4%91%E1%BA%ADu+n%C3%A0nh+n%C3%B3ng+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Sữa đậu nành nóng on Google Images">More photos on Google Images <span lang="zh-Hans">在谷歌图片查看更多</span></a>
       </div>
     </li>
     <li class="market-food">
       <img src="https://photo.znews.vn/Uploaded/qhj_pwqvdvicbu/2019_03_21/hukhafoodaholic.jpg" alt="Small round bánh căn rice cakes" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
-        <h4 lang="vi">Bánh căn trứng cút</h4>
-        <p>Small rice cakes cooked in round moulds with quail eggs and served with dipping sauce.</p>
-        <a href="https://www.google.com/search?tbm=isch&amp;q=B%C3%A1nh+c%C4%83n+tr%E1%BB%A9ng+c%C3%BAt+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Bánh căn trứng cút on Google Images">More photos on Google Images</a>
+        <h4><span lang="vi">Bánh căn trứng cút</span><span class="zh" lang="zh-Hans">鹌鹑蛋米饼</span></h4>
+        <p>Small rice cakes cooked in round moulds with quail eggs and served with dipping sauce.<span class="zh" lang="zh-Hans">圆模烤制的鹌鹑蛋米饼，蘸酱吃。</span></p>
+        <a href="https://www.google.com/search?tbm=isch&amp;q=B%C3%A1nh+c%C4%83n+tr%E1%BB%A9ng+c%C3%BAt+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Bánh căn trứng cút on Google Images">More photos on Google Images <span lang="zh-Hans">在谷歌图片查看更多</span></a>
       </div>
     </li>
     <li class="market-food">
       <img src="https://photo.znews.vn/Uploaded/qhj_pwqvdvicbu/2019_03_21/bachua.jpg" alt="A serving of Vietnamese crab soup" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
-        <h4 lang="vi">Súp cua</h4>
-        <p>Thick, hot crab soup served by the cup or bowl.</p>
-        <a href="https://www.google.com/search?tbm=isch&amp;q=S%C3%BAp+cua+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Súp cua on Google Images">More photos on Google Images</a>
+        <h4><span lang="vi">Súp cua</span><span class="zh" lang="zh-Hans">蟹肉羹</span></h4>
+        <p>Thick, hot crab soup served by the cup or bowl.<span class="zh" lang="zh-Hans">热腾腾的浓稠蟹肉羹，可点一杯或一碗。</span></p>
+        <a href="https://www.google.com/search?tbm=isch&amp;q=S%C3%BAp+cua+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Súp cua on Google Images">More photos on Google Images <span lang="zh-Hans">在谷歌图片查看更多</span></a>
       </div>
     </li>
     <li class="market-food">
       <img src="https://danviet.ex-cdn.com/files/f1/2021/4/2/cho-dem-dl12-1617326449562340452078.jpg" alt="Sesame doughnut filled with sticky rice" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
-        <h4 lang="vi">Xôi bọc bánh tiêu</h4>
-        <p>Sticky rice tucked inside a hollow sesame doughnut. Try this if you want something less familiar.</p>
-        <a href="https://www.google.com/search?tbm=isch&amp;q=X%C3%B4i+b%E1%BB%8Dc+b%C3%A1nh+ti%C3%AAu+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Xôi bọc bánh tiêu on Google Images">More photos on Google Images</a>
+        <h4><span lang="vi">Xôi bọc bánh tiêu</span><span class="zh" lang="zh-Hans">糯米夹芝麻油饼</span></h4>
+        <p>Sticky rice tucked inside a hollow sesame doughnut. Try this if you want something less familiar.<span class="zh" lang="zh-Hans">空心芝麻油饼里夹糯米饭，想尝点特别的可以选这个。</span></p>
+        <a href="https://www.google.com/search?tbm=isch&amp;q=X%C3%B4i+b%E1%BB%8Dc+b%C3%A1nh+ti%C3%AAu+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Xôi bọc bánh tiêu on Google Images">More photos on Google Images <span lang="zh-Hans">在谷歌图片查看更多</span></a>
       </div>
     </li>
   </ul>
-  <p class="market-food-credits">Photo sources <a href="https://znews.vn/dau-lac-sup-cua-va-nhung-mon-ngon-gay-thuong-nho-o-cho-dem-da-lat-post927723.html" target="_blank" rel="noopener">Znews</a> and <a href="https://danviet.vn/du-lich-da-lat-cho-dem-nhieu-mon-an-hang-qua-hap-dan-20210402084302672-d941764.html" target="_blank" rel="noopener">Dân Việt</a>.</p>
+  <p class="market-food-credits">Photo sources / <span lang="zh-Hans">图片来源</span> <a href="https://znews.vn/dau-lac-sup-cua-va-nhung-mon-ngon-gay-thuong-nho-o-cho-dem-da-lat-post927723.html" target="_blank" rel="noopener">Znews</a> and <a href="https://danviet.vn/du-lich-da-lat-cho-dem-nhieu-mon-an-hang-qua-hap-dan-20210402084302672-d941764.html" target="_blank" rel="noopener">Dân Việt</a>.</p>
 </aside>
-<p>Proposed local times. Crazy House starts check-in at 14:00. Confirm luggage drop-off and the latest check-in time for your reservation with <a href="https://crazyhouse.vn/en/contact">Crazy House reception</a>.</p>
+<p>Proposed local times. Crazy House starts check-in at 14:00. Confirm luggage drop-off and the latest check-in time for your reservation with <a href="https://crazyhouse.vn/en/contact">Crazy House reception <span lang="zh-Hans">疯狂屋前台</span></a>.<span class="zh" lang="zh-Hans">以上为当地建议时间。疯狂屋14:00开始办理入住，请向前台确认行李寄存和最晚入住时间。</span></p>
   </div>
 </details>
 </section>
@@ -253,24 +256,24 @@
 <details>
   <summary>
     <span class="day-heading">
-      <span class="date">Day 5  /  Sunday, 27 Dec 2026</span>
-      <span class="day-title">Da Lat → Da Nang</span>
+      <span class="date">Day 5  /  Sunday, 27 Dec 2026 <span lang="zh-Hans">· 第5天，2026年12月27日，星期日</span></span>
+      <span class="day-title">Da Lat → Da Nang<span class="zh" lang="zh-Hans">大叻（Đà Lạt）→ 岘港（Đà Nẵng）</span></span>
     </span>
   </summary>
   <div class="day-content">
-<div class="entry"><strong>Morning</strong><span>Explore Crazy House</span></div>
-<div class="entry"><strong>Morning</strong><span>Hotel check-out</span></div>
-<div class="entry"><strong>Lunch</strong><span>Gà Nướng – Cơm Lam</span></div>
-<div class="entry"><strong>Afternoon</strong><span>Da Lat Railway Station <a class="admission-tag admission-paid" href="https://dalatdiary.com/en/da-lat-railway-station/" target="_blank" rel="noopener">Sightseeing ticket at the gate</a></span></div>
-<div class="entry"><strong>16:00</strong><span>Tiệm Cà Phê Dốc Thị <a class="admission-tag admission-paid" href="https://langthangdalat.com/dia-diem/tiem-ca-phe-doc-thi/" target="_blank" rel="noopener">Entry ticket includes a drink</a></span></div>
-<div class="entry"><strong>Before 18:00</strong><span>Early dinner</span></div>
-<h3>Da Lat → Da Nang Sleeper Bus</h3>
-<p>Bus operator and booking platform — TBC</p>
-<div class="entry"><strong>18:00</strong><span>Bus pickup</span></div>
-<div class="entry"><strong>19:00</strong><span>Depart Da Lat on 27 Dec</span></div>
-<div class="entry"><strong>06:45</strong><span>Arrive in Da Nang on 28 Dec (11h 45m)</span></div>
-<p>Pickup location — TBC</p>
-<p>Overnight on sleeper bus</p>
+<div class="entry"><strong>Morning<span class="zh" lang="zh-Hans">上午</span></strong><span>Explore Crazy House<span class="zh" lang="zh-Hans">参观疯狂屋（Biệt thự Hằng Nga）</span></span></div>
+<div class="entry"><strong>Morning<span class="zh" lang="zh-Hans">上午</span></strong><span>Hotel check-out<span class="zh" lang="zh-Hans">酒店退房</span></span></div>
+<div class="entry"><strong>Lunch<span class="zh" lang="zh-Hans">午餐</span></strong><span>Gà Nướng – Cơm Lam<span class="zh" lang="zh-Hans">越式烤鸡配竹筒饭</span></span></div>
+<div class="entry"><strong>Afternoon<span class="zh" lang="zh-Hans">下午</span></strong><span>Da Lat Railway Station <a class="admission-tag admission-paid" href="https://dalatdiary.com/en/da-lat-railway-station/" target="_blank" rel="noopener">Sightseeing ticket at the gate <span lang="zh-Hans">现场购买参观票</span></a><span class="zh" lang="zh-Hans">大叻火车站（Ga Đà Lạt）</span></span></div>
+<div class="entry"><strong>16:00</strong><span>Tiệm Cà Phê Dốc Thị <a class="admission-tag admission-paid" href="https://langthangdalat.com/dia-diem/tiem-ca-phe-doc-thi/" target="_blank" rel="noopener">Entry ticket includes a drink <span lang="zh-Hans">门票含饮品</span></a><span class="zh" lang="zh-Hans">Dốc Thị 咖啡馆</span></span></div>
+<div class="entry"><strong>Before 18:00<span class="zh" lang="zh-Hans">18:00前</span></strong><span>Early dinner<span class="zh" lang="zh-Hans">提早吃晚餐</span></span></div>
+<h3>Da Lat → Da Nang Sleeper Bus<span class="zh" lang="zh-Hans">大叻 → 岘港卧铺巴士</span></h3>
+<p>Bus operator and booking platform — TBC<span class="zh" lang="zh-Hans">巴士公司与预订平台待确认</span></p>
+<div class="entry"><strong>18:00</strong><span>Bus pickup<span class="zh" lang="zh-Hans">巴士接人</span></span></div>
+<div class="entry"><strong>19:00</strong><span>Depart Da Lat on 27 Dec<span class="zh" lang="zh-Hans">12月27日从大叻出发</span></span></div>
+<div class="entry"><strong>06:45</strong><span>Arrive in Da Nang on 28 Dec (11h 45m)<span class="zh" lang="zh-Hans">12月28日抵达岘港，全程11小时45分钟</span></span></div>
+<p>Pickup location — TBC<span class="zh" lang="zh-Hans">接人地点待确认</span></p>
+<p>Overnight on sleeper bus<span class="zh" lang="zh-Hans">在卧铺巴士上过夜</span></p>
   </div>
 </details>
 </section>
@@ -278,22 +281,22 @@
 <details>
   <summary>
     <span class="day-heading">
-      <span class="date">Day 6  /  Monday, 28 Dec 2026</span>
-      <span class="day-title">Da Nang – Ba Na Hills</span>
+      <span class="date">Day 6  /  Monday, 28 Dec 2026 <span lang="zh-Hans">· 第6天，2026年12月28日，星期一</span></span>
+      <span class="day-title">Da Nang – Ba Na Hills<span class="zh" lang="zh-Hans">岘港（Đà Nẵng）· 巴拿山（Bà Nà Hills）</span></span>
     </span>
   </summary>
   <div class="day-content">
 <h3>Grand Tourane Hotel Danang</h3>
-<p>Booked through Trip.com  /  Check-in 28 Dec  /  Check-out 29 Dec  /  1 night</p>
-<div class="entry"><strong>06:45</strong><span>Arrive in Da Nang</span></div>
-<div class="entry"><strong>07:15</strong><span>Grab to Grand Tourane Hotel</span></div>
-<div class="entry"><strong>07:30</strong><span>Luggage drop-off and breakfast</span></div>
-<div class="entry"><strong>08:00</strong><span>Depart for Ba Na Hills</span></div>
-<div class="entry"><strong>09:00</strong><span>Arrive at Ba Na Hills</span></div>
-<div class="entry"><strong>09:00–17:00</strong><span>Ba Na Hills sightseeing <a class="admission-tag admission-paid" href="https://www.klook.com/en-MY/activity/13283-ba-na-hills-ticket-da-nang/" target="_blank" rel="noopener">Admission + round-trip cable car</a></span></div>
-<div class="entry"><strong>17:15</strong><span>Depart Ba Na Hills</span></div>
-<div class="entry"><strong>18:15</strong><span>Hotel check-in</span></div>
-<div class="entry"><strong>Evening</strong><span>Dinner and rest</span></div>
+<p>Booked through Trip.com  /  Check-in 28 Dec  /  Check-out 29 Dec  /  1 night<span class="zh" lang="zh-Hans">通过 Trip.com 预订 · 12月28日入住 · 12月29日退房 · 1晚</span></p>
+<div class="entry"><strong>06:45</strong><span>Arrive in Da Nang<span class="zh" lang="zh-Hans">抵达岘港</span></span></div>
+<div class="entry"><strong>07:15</strong><span>Grab to Grand Tourane Hotel<span class="zh" lang="zh-Hans">搭乘 Grab 前往 Grand Tourane 酒店</span></span></div>
+<div class="entry"><strong>07:30</strong><span>Luggage drop-off and breakfast<span class="zh" lang="zh-Hans">寄存行李并吃早餐</span></span></div>
+<div class="entry"><strong>08:00</strong><span>Depart for Ba Na Hills<span class="zh" lang="zh-Hans">出发前往巴拿山（Bà Nà Hills）</span></span></div>
+<div class="entry"><strong>09:00</strong><span>Arrive at Ba Na Hills<span class="zh" lang="zh-Hans">抵达巴拿山（Bà Nà Hills）</span></span></div>
+<div class="entry"><strong>09:00–17:00</strong><span>Ba Na Hills sightseeing <a class="admission-tag admission-paid" href="https://www.klook.com/en-MY/activity/13283-ba-na-hills-ticket-da-nang/" target="_blank" rel="noopener">Admission + round-trip cable car <span lang="zh-Hans">门票＋往返缆车</span></a><span class="zh" lang="zh-Hans">游览巴拿山（Bà Nà Hills）</span></span></div>
+<div class="entry"><strong>17:15</strong><span>Depart Ba Na Hills<span class="zh" lang="zh-Hans">离开巴拿山</span></span></div>
+<div class="entry"><strong>18:15</strong><span>Hotel check-in<span class="zh" lang="zh-Hans">酒店入住</span></span></div>
+<div class="entry"><strong>Evening<span class="zh" lang="zh-Hans">晚上</span></strong><span>Dinner and rest<span class="zh" lang="zh-Hans">晚餐及休息</span></span></div>
   </div>
 </details>
 </section>
@@ -301,23 +304,23 @@
 <details>
   <summary>
     <span class="day-heading">
-      <span class="date">Day 7  /  Tuesday, 29 Dec 2026</span>
-      <span class="day-title">Da Nang → Hanoi</span>
+      <span class="date">Day 7  /  Tuesday, 29 Dec 2026 <span lang="zh-Hans">· 第7天，2026年12月29日，星期二</span></span>
+      <span class="day-title">Da Nang → Hanoi<span class="zh" lang="zh-Hans">岘港（Đà Nẵng）→ 河内（Hà Nội）</span></span>
     </span>
   </summary>
   <div class="day-content">
-<div class="entry"><strong>Morning</strong><span>Breakfast and hotel check-out</span></div>
-<div class="entry"><strong>Daytime</strong><span>Da Nang city sightseeing</span></div>
-<div class="entry"><strong>16:00</strong><span>Arrive at airport</span></div>
-<h3>Domestic Flight</h3>
-<p>Booked through Trip.com</p>
-<div class="entry"><strong>18:05</strong><span>Depart Da Nang on 29 Dec</span></div>
-<div class="entry"><strong>19:30</strong><span>Arrive in Hanoi on 29 Dec (1h 25m)</span></div>
-<p>Departure — Da Nang International Airport</p>
-<p>Arrival — Noi Bai International Airport</p>
-<p>Transfer — Grab to Ann La House</p>
+<div class="entry"><strong>Morning<span class="zh" lang="zh-Hans">上午</span></strong><span>Breakfast and hotel check-out<span class="zh" lang="zh-Hans">早餐后办理酒店退房</span></span></div>
+<div class="entry"><strong>Daytime<span class="zh" lang="zh-Hans">白天</span></strong><span>Da Nang city sightseeing<span class="zh" lang="zh-Hans">岘港市区观光</span></span></div>
+<div class="entry"><strong>16:00</strong><span>Arrive at airport<span class="zh" lang="zh-Hans">抵达机场</span></span></div>
+<h3>Domestic Flight<span class="zh" lang="zh-Hans">越南国内航班</span></h3>
+<p>Booked through Trip.com<span class="zh" lang="zh-Hans">通过 Trip.com 预订</span></p>
+<div class="entry"><strong>18:05</strong><span>Depart Da Nang on 29 Dec<span class="zh" lang="zh-Hans">12月29日从岘港起飞</span></span></div>
+<div class="entry"><strong>19:30</strong><span>Arrive in Hanoi on 29 Dec (1h 25m)<span class="zh" lang="zh-Hans">12月29日抵达河内，飞行1小时25分钟</span></span></div>
+<p>Departure — Da Nang International Airport<span class="zh" lang="zh-Hans">出发：岘港国际机场（Sân bay quốc tế Đà Nẵng）</span></p>
+<p>Arrival — Noi Bai International Airport<span class="zh" lang="zh-Hans">抵达：内排国际机场（Sân bay quốc tế Nội Bài）</span></p>
+<p>Transfer — Grab to Ann La House<span class="zh" lang="zh-Hans">搭乘 Grab 前往 Ann La House</span></p>
 <h3>Ann La House</h3>
-<p>Booked through Trip.com  /  Check-in 29 Dec  /  Check-out 30 Dec  /  1 night</p>
+<p>Booked through Trip.com  /  Check-in 29 Dec  /  Check-out 30 Dec  /  1 night<span class="zh" lang="zh-Hans">通过 Trip.com 预订 · 12月29日入住 · 12月30日退房 · 1晚</span></p>
   </div>
 </details>
 </section>
@@ -325,22 +328,22 @@
 <details>
   <summary>
     <span class="day-heading">
-      <span class="date">Day 8  /  Wednesday, 30 Dec 2026</span>
-      <span class="day-title">Hanoi → Sapa</span>
+      <span class="date">Day 8  /  Wednesday, 30 Dec 2026 <span lang="zh-Hans">· 第8天，2026年12月30日，星期三</span></span>
+      <span class="day-title">Hanoi → Sapa<span class="zh" lang="zh-Hans">河内（Hà Nội）→ 沙坝（Sa Pa）</span></span>
     </span>
   </summary>
   <div class="day-content">
-<div class="entry"><strong>Morning</strong><span>Breakfast and hotel check-out</span></div>
-<div class="entry"><strong>Daytime</strong><span>Hanoi sightseeing</span></div>
-<div class="entry"><strong>Evening</strong><span>Dinner</span></div>
-<div class="entry"><strong>Before 22:15</strong><span>Return to Ann La House</span></div>
-<h3>HK Busline Sleeper Bus</h3>
-<p>Booked through Klook</p>
-<div class="entry"><strong>22:15</strong><span>Depart Hanoi on 30 Dec</span></div>
-<div class="entry"><strong>06:00</strong><span>Arrive in Sapa on 31 Dec (7h 45m)</span></div>
-<p>Pickup point — Ann La House</p>
-<p>Arrangement — Wait at hotel</p>
-<p>Overnight on sleeper bus</p>
+<div class="entry"><strong>Morning<span class="zh" lang="zh-Hans">上午</span></strong><span>Breakfast and hotel check-out<span class="zh" lang="zh-Hans">早餐后办理酒店退房</span></span></div>
+<div class="entry"><strong>Daytime<span class="zh" lang="zh-Hans">白天</span></strong><span>Hanoi sightseeing<span class="zh" lang="zh-Hans">河内观光</span></span></div>
+<div class="entry"><strong>Evening<span class="zh" lang="zh-Hans">晚上</span></strong><span>Dinner<span class="zh" lang="zh-Hans">晚餐</span></span></div>
+<div class="entry"><strong>Before 22:15<span class="zh" lang="zh-Hans">22:15前</span></strong><span>Return to Ann La House<span class="zh" lang="zh-Hans">返回 Ann La House</span></span></div>
+<h3>HK Busline Sleeper Bus<span class="zh" lang="zh-Hans">HK Busline 卧铺巴士</span></h3>
+<p>Booked through Klook<span class="zh" lang="zh-Hans">通过 Klook 预订</span></p>
+<div class="entry"><strong>22:15</strong><span>Depart Hanoi on 30 Dec<span class="zh" lang="zh-Hans">12月30日从河内出发</span></span></div>
+<div class="entry"><strong>06:00</strong><span>Arrive in Sapa on 31 Dec (7h 45m)<span class="zh" lang="zh-Hans">12月31日抵达沙坝，全程7小时45分钟</span></span></div>
+<p>Pickup point — Ann La House<span class="zh" lang="zh-Hans">接人地点：Ann La House</span></p>
+<p>Arrangement — Wait at hotel<span class="zh" lang="zh-Hans">在酒店等候接车</span></p>
+<p>Overnight on sleeper bus<span class="zh" lang="zh-Hans">在卧铺巴士上过夜</span></p>
   </div>
 </details>
 </section>
@@ -348,20 +351,20 @@
 <details>
   <summary>
     <span class="day-heading">
-      <span class="date">Day 9  /  Thursday, 31 Dec 2026</span>
-      <span class="day-title">Sapa – Fansipan &amp; New Year&#x27;s Eve</span>
+      <span class="date">Day 9  /  Thursday, 31 Dec 2026 <span lang="zh-Hans">· 第9天，2026年12月31日，星期四</span></span>
+      <span class="day-title">Sapa – Fansipan &amp; New Year&#x27;s Eve<span class="zh" lang="zh-Hans">沙坝（Sa Pa）· 番西邦山（Fansipan）与跨年夜</span></span>
     </span>
   </summary>
   <div class="day-content">
 <h3>Sapa Yen Hotel</h3>
-<p>Booked through Trip.com  /  Check-in 31 Dec  /  Check-out 1 Jan  /  1 night</p>
-<div class="entry"><strong>06:00</strong><span>Arrive in Sapa</span></div>
-<div class="entry"><strong>06:30</strong><span>Hotel luggage drop-off</span></div>
-<div class="entry"><strong>07:00</strong><span>Breakfast</span></div>
-<div class="entry"><strong>08:30–09:30</strong><span>Begin Fansipan visit <a class="admission-tag admission-paid" href="https://www.klook.com/en-US/activity/11904-fansipan-cable-car-ticket-transfers-sapa/" target="_blank" rel="noopener">Cable car ticket needed</a></span></div>
-<div class="entry"><strong>Afternoon</strong><span>Hotel check-in and rest</span></div>
-<div class="entry"><strong>Evening</strong><span>Sapa town sightseeing</span></div>
-<div class="entry"><strong>Night</strong><span>New Year&#x27;s Eve celebration</span></div>
+<p>Booked through Trip.com  /  Check-in 31 Dec  /  Check-out 1 Jan  /  1 night<span class="zh" lang="zh-Hans">通过 Trip.com 预订 · 12月31日入住 · 1月1日退房 · 1晚</span></p>
+<div class="entry"><strong>06:00</strong><span>Arrive in Sapa<span class="zh" lang="zh-Hans">抵达沙坝</span></span></div>
+<div class="entry"><strong>06:30</strong><span>Hotel luggage drop-off<span class="zh" lang="zh-Hans">在酒店寄存行李</span></span></div>
+<div class="entry"><strong>07:00</strong><span>Breakfast<span class="zh" lang="zh-Hans">早餐</span></span></div>
+<div class="entry"><strong>08:30–09:30</strong><span>Begin Fansipan visit <a class="admission-tag admission-paid" href="https://www.klook.com/en-US/activity/11904-fansipan-cable-car-ticket-transfers-sapa/" target="_blank" rel="noopener">Cable car ticket needed <span lang="zh-Hans">需缆车票</span></a><span class="zh" lang="zh-Hans">开始游览番西邦山（Fansipan）</span></span></div>
+<div class="entry"><strong>Afternoon<span class="zh" lang="zh-Hans">下午</span></strong><span>Hotel check-in and rest<span class="zh" lang="zh-Hans">入住酒店并休息</span></span></div>
+<div class="entry"><strong>Evening<span class="zh" lang="zh-Hans">晚上</span></strong><span>Sapa town sightseeing<span class="zh" lang="zh-Hans">沙坝镇观光</span></span></div>
+<div class="entry"><strong>Night<span class="zh" lang="zh-Hans">夜间</span></strong><span>New Year&#x27;s Eve celebration<span class="zh" lang="zh-Hans">跨年庆祝活动</span></span></div>
   </div>
 </details>
 </section>
@@ -369,18 +372,18 @@
 <details>
   <summary>
     <span class="day-heading">
-      <span class="date">Day 10  /  Friday, 1 Jan 2027</span>
-      <span class="day-title">Sapa – New Year&#x27;s Day</span>
+      <span class="date">Day 10  /  Friday, 1 Jan 2027 <span lang="zh-Hans">· 第10天，2027年1月1日，星期五</span></span>
+      <span class="day-title">Sapa – New Year&#x27;s Day<span class="zh" lang="zh-Hans">沙坝（Sa Pa）· 元旦</span></span>
     </span>
   </summary>
   <div class="day-content">
-<div class="entry"><strong>Morning</strong><span>Breakfast at Sapa Yen Hotel</span></div>
-<div class="entry"><strong>Morning</strong><span>Hotel check-out</span></div>
-<div class="entry"><strong>Daytime</strong><span>Cat Cat Village (tentative) <a class="admission-tag admission-paid" href="https://www.vietnamairlines.com/at/en/plan-book/travel/travel-guide/cat-cat-village" target="_blank" rel="noopener">Entry ticket at the gate</a></span></div>
-<div class="entry"><strong>Afternoon</strong><span>Transfer to Samu Haus</span></div>
-<div class="entry"><strong>Evening</strong><span>Mountain scenery and relaxation</span></div>
+<div class="entry"><strong>Morning<span class="zh" lang="zh-Hans">上午</span></strong><span>Breakfast at Sapa Yen Hotel<span class="zh" lang="zh-Hans">在 Sapa Yen Hotel 吃早餐</span></span></div>
+<div class="entry"><strong>Morning<span class="zh" lang="zh-Hans">上午</span></strong><span>Hotel check-out<span class="zh" lang="zh-Hans">酒店退房</span></span></div>
+<div class="entry"><strong>Daytime<span class="zh" lang="zh-Hans">白天</span></strong><span>Cat Cat Village (tentative) <a class="admission-tag admission-paid" href="https://www.vietnamairlines.com/at/en/plan-book/travel/travel-guide/cat-cat-village" target="_blank" rel="noopener">Entry ticket at the gate <span lang="zh-Hans">现场购票</span></a><span class="zh" lang="zh-Hans">猫猫村（Bản Cát Cát，暂定）</span></span></div>
+<div class="entry"><strong>Afternoon<span class="zh" lang="zh-Hans">下午</span></strong><span>Transfer to Samu Haus<span class="zh" lang="zh-Hans">前往 Samu Haus</span></span></div>
+<div class="entry"><strong>Evening<span class="zh" lang="zh-Hans">晚上</span></strong><span>Mountain scenery and relaxation<span class="zh" lang="zh-Hans">欣赏山景，休息放松</span></span></div>
 <h3>Samu Haus – Homestay &amp; Mountain Retreat</h3>
-<p>Booked through Trip.com  /  Check-in 1 Jan  /  Check-out 2 Jan  /  1 night</p>
+<p>Booked through Trip.com  /  Check-in 1 Jan  /  Check-out 2 Jan  /  1 night<span class="zh" lang="zh-Hans">通过 Trip.com 预订 · 1月1日入住 · 1月2日退房 · 1晚</span></p>
   </div>
 </details>
 </section>
@@ -388,22 +391,22 @@
 <details>
   <summary>
     <span class="day-heading">
-      <span class="date">Day 11  /  Saturday, 2 Jan 2027</span>
-      <span class="day-title">Sapa → Hanoi</span>
+      <span class="date">Day 11  /  Saturday, 2 Jan 2027 <span lang="zh-Hans">· 第11天，2027年1月2日，星期六</span></span>
+      <span class="day-title">Sapa → Hanoi<span class="zh" lang="zh-Hans">沙坝（Sa Pa）→ 河内（Hà Nội）</span></span>
     </span>
   </summary>
   <div class="day-content">
-<div class="entry"><strong>Morning</strong><span>Breakfast and hotel check-out</span></div>
-<div class="entry"><strong>Daytime</strong><span>Free-and-easy sightseeing</span></div>
-<div class="entry"><strong>Evening</strong><span>Dinner</span></div>
-<div class="entry"><strong>22:00</strong><span>Report to the bus boarding point</span></div>
-<h3>S Trip Sleeper Bus</h3>
-<p>Booked through Vexere</p>
-<div class="entry"><strong>23:00</strong><span>Depart Sapa on 2 Jan</span></div>
-<div class="entry"><strong>05:30</strong><span>Arrive in Hanoi on 3 Jan (6h 30m)</span></div>
-<p>Boarding — Bus Sapa, 697 Dien Bien Phu</p>
-<p>Drop-off — Hong Tien Office</p>
-<p>Overnight on sleeper bus</p>
+<div class="entry"><strong>Morning<span class="zh" lang="zh-Hans">上午</span></strong><span>Breakfast and hotel check-out<span class="zh" lang="zh-Hans">早餐后办理酒店退房</span></span></div>
+<div class="entry"><strong>Daytime<span class="zh" lang="zh-Hans">白天</span></strong><span>Free-and-easy sightseeing<span class="zh" lang="zh-Hans">自由观光</span></span></div>
+<div class="entry"><strong>Evening<span class="zh" lang="zh-Hans">晚上</span></strong><span>Dinner<span class="zh" lang="zh-Hans">晚餐</span></span></div>
+<div class="entry"><strong>22:00</strong><span>Report to the bus boarding point<span class="zh" lang="zh-Hans">到巴士上车点报到</span></span></div>
+<h3>S Trip Sleeper Bus<span class="zh" lang="zh-Hans">S Trip 卧铺巴士</span></h3>
+<p>Booked through Vexere<span class="zh" lang="zh-Hans">通过 Vexere 预订</span></p>
+<div class="entry"><strong>23:00</strong><span>Depart Sapa on 2 Jan<span class="zh" lang="zh-Hans">1月2日从沙坝出发</span></span></div>
+<div class="entry"><strong>05:30</strong><span>Arrive in Hanoi on 3 Jan (6h 30m)<span class="zh" lang="zh-Hans">1月3日抵达河内，全程6小时30分钟</span></span></div>
+<p>Boarding — Bus Sapa, 697 Dien Bien Phu<span class="zh" lang="zh-Hans">上车地点：Bus Sapa，697 Điện Biên Phủ</span></p>
+<p>Drop-off — Hong Tien Office<span class="zh" lang="zh-Hans">下车地点：Hong Tien Office</span></p>
+<p>Overnight on sleeper bus<span class="zh" lang="zh-Hans">在卧铺巴士上过夜</span></p>
   </div>
 </details>
 </section>
@@ -411,19 +414,19 @@
 <details>
   <summary>
     <span class="day-heading">
-      <span class="date">Day 12  /  Sunday, 3 Jan 2027</span>
-      <span class="day-title">Hanoi</span>
+      <span class="date">Day 12  /  Sunday, 3 Jan 2027 <span lang="zh-Hans">· 第12天，2027年1月3日，星期日</span></span>
+      <span class="day-title">Hanoi<span class="zh" lang="zh-Hans">河内（Hà Nội）</span></span>
     </span>
   </summary>
   <div class="day-content">
 <h3>Luxury Old Quarter Hotel &amp; Gym</h3>
-<p>Booked through AirAsia  /  Check-in 3 Jan  /  Check-out 5 Jan  /  2 nights</p>
-<div class="entry"><strong>05:30</strong><span>Arrive at Hong Tien Office</span></div>
-<div class="entry"><strong>Morning</strong><span>Transfer to hotel and luggage drop-off</span></div>
-<div class="entry"><strong>Morning</strong><span>Breakfast</span></div>
-<div class="entry"><strong>Daytime</strong><span>Hanoi sightseeing</span></div>
-<div class="entry"><strong>Afternoon</strong><span>Hotel check-in</span></div>
-<div class="entry"><strong>Evening</strong><span>Dinner and rest</span></div>
+<p>Booked through AirAsia  /  Check-in 3 Jan  /  Check-out 5 Jan  /  2 nights<span class="zh" lang="zh-Hans">通过 AirAsia 预订 · 1月3日入住 · 1月5日退房 · 2晚</span></p>
+<div class="entry"><strong>05:30</strong><span>Arrive at Hong Tien Office<span class="zh" lang="zh-Hans">抵达 Hong Tien Office</span></span></div>
+<div class="entry"><strong>Morning<span class="zh" lang="zh-Hans">上午</span></strong><span>Transfer to hotel and luggage drop-off<span class="zh" lang="zh-Hans">前往酒店寄存行李</span></span></div>
+<div class="entry"><strong>Morning<span class="zh" lang="zh-Hans">上午</span></strong><span>Breakfast<span class="zh" lang="zh-Hans">早餐</span></span></div>
+<div class="entry"><strong>Daytime<span class="zh" lang="zh-Hans">白天</span></strong><span>Hanoi sightseeing<span class="zh" lang="zh-Hans">河内观光</span></span></div>
+<div class="entry"><strong>Afternoon<span class="zh" lang="zh-Hans">下午</span></strong><span>Hotel check-in<span class="zh" lang="zh-Hans">酒店入住</span></span></div>
+<div class="entry"><strong>Evening<span class="zh" lang="zh-Hans">晚上</span></strong><span>Dinner and rest<span class="zh" lang="zh-Hans">晚餐及休息</span></span></div>
   </div>
 </details>
 </section>
@@ -431,13 +434,13 @@
 <details>
   <summary>
     <span class="day-heading">
-      <span class="date">Day 13  /  Monday, 4 Jan 2027</span>
-      <span class="day-title">Hanoi</span>
+      <span class="date">Day 13  /  Monday, 4 Jan 2027 <span lang="zh-Hans">· 第13天，2027年1月4日，星期一</span></span>
+      <span class="day-title">Hanoi<span class="zh" lang="zh-Hans">河内（Hà Nội）</span></span>
     </span>
   </summary>
   <div class="day-content">
-<p>Free-and-easy sightseeing, shopping, souvenirs, local food and cafés.</p>
-<p>Stay — Luxury Old Quarter Hotel &amp; Gym</p>
+<p>Free-and-easy sightseeing, shopping, souvenirs, local food and cafés.<span class="zh" lang="zh-Hans">自由观光、购物、选购纪念品，品尝当地美食和咖啡。</span></p>
+<p>Stay — Luxury Old Quarter Hotel &amp; Gym<span class="zh" lang="zh-Hans">住宿：Luxury Old Quarter Hotel &amp; Gym</span></p>
   </div>
 </details>
 </section>
@@ -445,21 +448,21 @@
 <details>
   <summary>
     <span class="day-heading">
-      <span class="date">Day 14  /  Tuesday, 5 Jan 2027</span>
-      <span class="day-title">Hanoi → Kuala Lumpur</span>
+      <span class="date">Day 14  /  Tuesday, 5 Jan 2027 <span lang="zh-Hans">· 第14天，2027年1月5日，星期二</span></span>
+      <span class="day-title">Hanoi → Kuala Lumpur<span class="zh" lang="zh-Hans">河内（Hà Nội）→ 吉隆坡</span></span>
     </span>
   </summary>
   <div class="day-content">
-<p>Hotel check-out and transfer to Noi Bai International Airport.</p>
-<h3>International return flight</h3>
-<p>Airline, flight number and departure time — TBC</p>
+<p>Hotel check-out and transfer to Noi Bai International Airport.<span class="zh" lang="zh-Hans">酒店退房后前往内排国际机场（Sân bay quốc tế Nội Bài）。</span></p>
+<h3>International return flight<span class="zh" lang="zh-Hans">国际返程航班</span></h3>
+<p>Airline, flight number and departure time — TBC<span class="zh" lang="zh-Hans">航空公司、航班号及起飞时间待确认</span></p>
   </div>
 </details>
 </section>
 <footer>
-<h2>Timing and sources</h2>
-<p>All domestic times are Vietnam local time (GMT+7). Transport schedules follow the trip spreadsheet. Sightseeing timings and early luggage drop-off arrangements are proposed. TBC flags details awaiting confirmation.</p>
-<p><a href="https://docs.google.com/spreadsheets/d/1unzbSphQTgT2jYPPHQornodg05DU2MDy1Dp0EZgrODU/edit">Vietnam Trip Google Sheet</a> and handwritten itinerary</p>
+<h2>Timing and sources<span class="zh" lang="zh-Hans">时间说明及资料来源</span></h2>
+<p>All domestic times are Vietnam local time (GMT+7). Transport schedules follow the trip spreadsheet. Sightseeing timings and early luggage drop-off arrangements are proposed. TBC flags details awaiting confirmation.<span class="zh" lang="zh-Hans">越南境内时间均为当地时间（GMT+7）。交通时刻以行程表为准。观光时间及提前寄存行李为建议安排。TBC 表示待确认。</span></p>
+<p><a href="https://docs.google.com/spreadsheets/d/1unzbSphQTgT2jYPPHQornodg05DU2MDy1Dp0EZgrODU/edit">Vietnam Trip Google Sheet <span lang="zh-Hans">越南旅行表格</span></a> and handwritten itinerary <span lang="zh-Hans">及手写行程</span></p>
 </footer>
 </main>
 <script>
@@ -469,7 +472,7 @@
   const disclosures = Array.from(document.querySelectorAll('section details'));
 
   function updateToggle() {
-    toggle.textContent = disclosures.every(day => day.open) ? 'Collapse all' : 'Expand all';
+    toggle.textContent = disclosures.every(day => day.open) ? 'Collapse all / 收起全部' : 'Expand all / 展开全部';
   }
 
   function showLinkedDay() {
