@@ -17,7 +17,12 @@
   p { margin: .25rem 0; }
   a { color: #23594a; text-underline-offset: .15em; }
   :is(a, button, select, summary):focus-visible { outline: 2px solid #23594a; outline-offset: 3px; }
-  .day-controls { padding: 1rem 0 1.4rem; }
+  .day-controls {
+    position: sticky; top: 0; z-index: 10;
+    padding: .55rem 0 .65rem; background: #f9faf7;
+    border-bottom: 1px solid var(--line);
+  }
+  .day-controls:not([hidden]) ~ section { scroll-margin-top: 6.5rem; }
   .day-controls label { display: block; margin-bottom: .35rem; font-weight: 650; }
   .control-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem; }
   select, button {
