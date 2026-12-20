@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vietnam Trip 2026 – Detailed Travel Timeline</title>
+<style>
+  :root { color-scheme: light; --ink: #192e29; --muted: #405d55; --line: #a6c1b7; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f9faf7; color: var(--ink); font: 1rem/1.55 system-ui, sans-serif; }
+  main { max-width: 52rem; margin: auto; padding: clamp(1rem, 5vw, 3.5rem); }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 1.25rem; }
+  h1, h2 { font-family: Georgia, serif; line-height: 1.15; }
+  h1 { font-size: clamp(2rem, 6vw, 3.2rem); margin: 0 0 1rem; }
+  h2 { font-size: clamp(1.4rem, 4vw, 1.9rem); margin: 0 0 .7rem; }
+  h3 { font-size: 1rem; margin: .95rem 0 .15rem; }
+  p { margin: .25rem 0; }
+  a { color: #23594a; text-underline-offset: .15em; }
+  :is(a, button, select, summary):focus-visible { outline: 2px solid #23594a; outline-offset: 3px; }
+  .day-controls { padding: 1rem 0 1.4rem; }
+  .day-controls label { display: block; margin-bottom: .35rem; font-weight: 650; }
+  .control-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem; }
+  select, button {
+    min-width: 0; min-height: 44px; padding: .5rem .65rem; border: 1px solid #729389;
+    border-radius: .4rem; background: white; color: var(--ink); font: inherit;
+  }
+  button { cursor: pointer; }
+  section { border-top: 1px solid var(--line); scroll-margin-top: 1rem; }
+  section:last-of-type { border-bottom: 1px solid var(--line); }
+  summary {
+    display: flex; align-items: center; justify-content: space-between; gap: .75rem;
+    min-height: 44px; padding: .85rem .25rem; list-style: none; cursor: pointer;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: ""; flex: 0 0 .55rem; height: .55rem; margin-right: .35rem;
+    border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted);
+    transform: translateY(-.15rem) rotate(45deg);
+  }
+  details[open] > summary::after { transform: translateY(.1rem) rotate(225deg); }
+  section:target summary { background: #e5eee8; }
+  .date { display: block; color: var(--muted); font-size: .875rem; font-weight: 700; }
+  .day-title {
+    display: block; margin-top: .2rem; font: 700 clamp(1.25rem, 4vw, 1.65rem)/1.2 Georgia, serif;
+  }
+  .day-content { padding: 0 .25rem 1rem; }
+  .entry { display: grid; grid-template-columns: 7.25rem minmax(0, 1fr); gap: .5rem; margin: .32rem 0; }
+  .entry strong { font-variant-numeric: tabular-nums; }
+  footer { margin-top: 1.5rem; color: var(--muted); }
+  @media (max-width: 28rem) {
+    .entry { grid-template-columns: 6.65rem minmax(0, 1fr); gap: .35rem; }
+  }
+  @media print {
+    body { background: white; }
+    main { padding: 0; }
+    .day-controls, summary::after { display: none; }
+    details::details-content { content-visibility: visible; display: block; }
+    summary { padding-top: .45rem; }
+    .entry { break-inside: avoid; }
+  }
+
+  .day-map-links { display: flex; flex-wrap: wrap; gap: .45rem; margin: .8rem 0; }
+  .day-map-links a {
+    display: inline-flex; align-items: center; min-height: 44px;
+    padding: .35rem .65rem; border: 1px solid #729389; border-radius: .4rem;
+  }
+  .market-food-guide { margin: 1.25rem 0; padding: 1rem 0; border-block: 1px solid var(--line); }
+  .market-food-guide h3 { margin-top: 0; font: 700 1.35rem/1.25 Georgia, serif; }
+  .market-food-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+    gap: .8rem; margin: .8rem 0; padding: 0; list-style: none;
+  }
+  .market-food { overflow: hidden; border: 1px solid var(--line); border-radius: .55rem; background: white; }
+  .market-food img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #e5eee8; }
+  .market-food-copy { padding: .65rem .75rem .3rem; }
+  .market-food-copy h4 { margin: 0; font-size: 1rem; }
+  .market-food-copy a { display: inline-flex; align-items: center; min-height: 44px; font-size: .875rem; }
+  .market-food-credits { color: var(--muted); font-size: .875rem; }
+  @media print { .market-food { break-inside: avoid; } }
+  .admission-tag {
+    display: inline-block; max-width: 100%; padding: .12rem .42rem; border-radius: .28rem;
+    font-size: .82rem; font-weight: 650; line-height: 1.35; vertical-align: baseline;
+  }
+  .admission-paid { background: #f5ead6; color: #573b17; }
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Vietnam Trip 2026 – Detailed Travel Timeline</h1>
+<p>23 December 2026 – 5 January 2027  /  14 days, 13 nights, 2 travellers</p>
+<p>Kuala Lumpur → Ho Chi Minh City → Da Lat → Da Nang → Hanoi → Sapa → Hanoi → Kuala Lumpur</p>
+</header>
+<nav class="day-controls" aria-label="Timeline controls" hidden>
+  <label for="day-picker">Jump to day</label>
+  <div class="control-row">
+    <select id="day-picker">
+        <option value="">Choose a date</option>
+        <option value="day-1">23 Dec 2026 · Kuala Lumpur → Ho Chi Minh City</option>
+        <option value="day-2">24 Dec 2026 · Ho Chi Minh City</option>
+        <option value="day-3">25 Dec 2026 · Ho Chi Minh → Da Lat</option>
+        <option value="day-4">26 Dec 2026 · Da Lat</option>
+        <option value="day-5">27 Dec 2026 · Da Lat → Da Nang</option>
+        <option value="day-6">28 Dec 2026 · Da Nang – Ba Na Hills</option>
+        <option value="day-7">29 Dec 2026 · Da Nang → Hanoi</option>
+        <option value="day-8">30 Dec 2026 · Hanoi → Sapa</option>
+        <option value="day-9">31 Dec 2026 · Sapa – Fansipan &amp; New Year&#x27;s Eve</option>
+        <option value="day-10">1 Jan 2027 · Sapa – New Year&#x27;s Day</option>
+        <option value="day-11">2 Jan 2027 · Sapa → Hanoi</option>
+        <option value="day-12">3 Jan 2027 · Hanoi</option>
+        <option value="day-13">4 Jan 2027 · Hanoi</option>
+        <option value="day-14">5 Jan 2027 · Hanoi → Kuala Lumpur</option>
+    </select>
+    <button id="toggle-days" type="button">Expand all</button>
+  </div>
+</nav>
+<section id="day-1" aria-label="Day 1">
+<details open>
+  <summary>
+    <span class="day-heading">
+      <span class="date">Day 1  /  Wednesday, 23 Dec 2026</span>
+      <span class="day-title">Kuala Lumpur → Ho Chi Minh City</span>
+    </span>
+  </summary>
+  <div class="day-content">
+<p>International flight to Vietnam.</p>
+<h3>Cubicity Nguyen Truong To</h3>
+<p>Booked through Trip.com  /  Check-in 23 Dec  /  Check-out 25 Dec  /  2 nights</p>
+<p>Shopping, Bánh mì brunch and Café Apartment.</p>
+  </div>
+</details>
+</section>
+<section id="day-2" aria-label="Day 2">
+<details>
+  <summary>
+    <span class="day-heading">
+      <span class="date">Day 2  /  Thursday, 24 Dec 2026</span>
+      <span class="day-title">Ho Chi Minh City</span>
+    </span>
+  </summary>
+  <div class="day-content">
+<p>City sightseeing, shopping and local food.</p>
+<p>Stay — Cubicity Nguyen Truong To</p>
+  </div>
+</details>
+</section>
+<section id="day-3" aria-label="Day 3">
+<details>
+  <summary>
+    <span class="day-heading">
+      <span class="date">Day 3  /  Friday, 25 Dec 2026</span>
+      <span class="day-title">Ho Chi Minh → Da Lat</span>
+    </span>
+  </summary>
+  <div class="day-content">
+<p>Hotel check-out and free-and-easy sightseeing.</p>
+<h3>Trong Minh Sleeper Bus</h3>
+<p>Booked through Vexere</p>
+<div class="entry"><strong>21:30</strong><span>Reporting time</span></div>
+<div class="entry"><strong>22:30</strong><span>Depart Ho Chi Minh on 25 Dec</span></div>
+<div class="entry"><strong>07:10</strong><span>Arrive in Da Lat on 26 Dec (8h 40m)</span></div>
+<p>Boarding — Western Bus Station (Bến xe Miền Tây)</p>
+<p>Drop-off — Crazy House, Lam Dong</p>
+<p>Overnight on sleeper bus</p>
+  </div>
+</details>
+</section>
+<section id="day-4" aria-label="Day 4">
+<details>
+  <summary>
+    <span class="day-heading">
+      <span class="date">Day 4  /  Saturday, 26 Dec 2026</span>
+      <span class="day-title">Da Lat</span>
+    </span>
+  </summary>
+  <div class="day-content">
+<h3>Crazy House</h3>
+<p>Booked through AirAsia  /  Check-in 26 Dec  /  Check-out 27 Dec  /  1 night</p>
+<div class="day-map-links" aria-label="Day 4 map routes">
+  <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Crazy+House%2C+3+Hu%E1%BB%B3nh+Th%C3%BAc+Kh%C3%A1ng%2C+%C4%90%C3%A0+L%E1%BA%A1t&amp;destination=Crazy+House%2C+3+Hu%E1%BB%B3nh+Th%C3%BAc+Kh%C3%A1ng%2C+%C4%90%C3%A0+L%E1%BA%A1t&amp;travelmode=driving&amp;waypoints=%C4%90%C6%B0%E1%BB%9Dng+H%E1%BA%A7m+%C4%90%E1%BA%A5t+S%C3%A9t%2C+H%E1%BB%93+Tuy%E1%BB%81n+L%C3%A2m%2C+%C4%90%C3%A0+L%E1%BA%A1t%7CKhu+Du+L%E1%BB%8Bch+Sinh+Th%C3%A1i+Cao+Nguy%C3%AAn+Hoa+%C4%90%C3%A0+L%E1%BA%A1t%2C+%C4%90%C3%A8o+T%C3%A0+Nung%7CN%C3%B4ng+Tr%E1%BA%A1i+C%C3%BAn+Puppy+Farm%2C+Cam+Ly%2C+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener">Daytime route in Google Maps</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Crazy+House%2C+3+Hu%E1%BB%B3nh+Th%C3%BAc+Kh%C3%A1ng%2C+%C4%90%C3%A0+L%E1%BA%A1t&amp;destination=100+Roof+Bar%2C+57+Phan+B%E1%BB%99i+Ch%C3%A2u%2C+%C4%90%C3%A0+L%E1%BA%A1t&amp;travelmode=walking&amp;waypoints=Ch%E1%BB%A3+%C4%90%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t%2C+Nguy%E1%BB%85n+Th%E1%BB%8B+Minh+Khai%2C+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener">Evening walk in Google Maps</a>
+</div>
+<div class="entry"><strong>07:10</strong><span>Scheduled sleeper-bus arrival at Crazy House. Drop off luggage if arranged, then have breakfast.</span></div>
+<div class="entry"><strong>08:25–09:00</strong><span>GrabCar from Crazy House to Clay Tunnel.</span></div>
+<div class="entry"><strong>09:00–10:15</strong><span>Clay Tunnel &amp; Infinity Lake <a class="admission-tag admission-paid" href="https://www.klook.com/en-MY/activity/28137-clay-sculpture-tunnel-ticket-da-lat/" target="_blank" rel="noopener">Entry ticket needed</a>.</span></div>
+<div class="entry"><strong>10:15–11:15</strong><span>GrabCar from Clay Tunnel to Flower Highland. Allow extra time for pickup.</span></div>
+<div class="entry"><strong>11:15–13:35</strong><span>Flower Highland &amp; Greenline Luge <a class="admission-tag admission-paid" href="https://www.klook.com/en-MY/activity/104858-dalat-flower-highland-ticket/" target="_blank" rel="noopener">Admission + luge ticket</a>, with a lunch break.</span></div>
+<div class="entry"><strong>13:35–14:15</strong><span>GrabCar from Flower Highland to Puppy Farm.</span></div>
+<div class="entry"><strong>14:15–16:30</strong><span>Puppy Farm <a class="admission-tag admission-paid" href="https://www.nongtraicun.com/en" target="_blank" rel="noopener">Day ticket at the gate</a>. Visit the dog and animal areas first.</span></div>
+<div class="entry"><strong>16:30–17:15</strong><span>GrabCar from Puppy Farm back to Crazy House.</span></div>
+<div class="entry"><strong>17:15</strong><span>Target hotel check-in. Aim to arrive by 18:00 at the latest for this plan.</span></div>
+<div class="entry"><strong>Evening</strong><span>Da Lat Night Market &amp; Maze Bar, after checking in.</span></div>
+<aside class="market-food-guide" aria-labelledby="day-4-food">
+  <h3 id="day-4-food">Da Lat Night Market food recommendations</h3>
+  <p>Start with one bánh tráng nướng and one dâu lắc to share. Try the sticky-rice doughnut if you spot it.</p>
+  <ul class="market-food-grid">
+    <li class="market-food">
+      <img src="https://photo.znews.vn/Uploaded/qhj_pwqvdvicbu/2019_03_21/chensdevour.jpg" alt="Grilled rice paper with egg and toppings" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      <div class="market-food-copy">
+        <h4 lang="vi">Bánh tráng nướng</h4>
+        <p>Charcoal-grilled rice paper with egg, scallions, and savoury toppings. Ask for one fresh off the grill.</p>
+        <a href="https://www.google.com/search?tbm=isch&amp;q=B%C3%A1nh+tr%C3%A1ng+n%C6%B0%E1%BB%9Bng+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Bánh tráng nướng on Google Images">More photos on Google Images</a>
+      </div>
+    </li>
+    <li class="market-food">
+      <img src="https://photo.znews.vn/Uploaded/qhj_pwqvdvicbu/2019_03_21/ly_0511.jpg" alt="Cup of seasoned strawberries" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      <div class="market-food-copy">
+        <h4 lang="vi">Dâu lắc</h4>
+        <p>Fresh strawberries shaken with sugar and chilli salt or shrimp salt. Sweet, tangy, and a little spicy.</p>
+        <a href="https://www.google.com/search?tbm=isch&amp;q=D%C3%A2u+l%E1%BA%AFc+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Dâu lắc on Google Images">More photos on Google Images</a>
+      </div>
+    </li>
+    <li class="market-food">
+      <img src="https://photo.znews.vn/Uploaded/qhj_pwqvdvicbu/2019_03_21/truc2407.jpg" alt="Hot soy milk at the night market" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      <div class="market-food-copy">
+        <h4 lang="vi">Sữa đậu nành nóng</h4>
+        <p>Hot soy milk for a cool evening. Pair it with bánh su kem, a small cream puff.</p>
+        <a href="https://www.google.com/search?tbm=isch&amp;q=S%E1%BB%AFa+%C4%91%E1%BA%ADu+n%C3%A0nh+n%C3%B3ng+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Sữa đậu nành nóng on Google Images">More photos on Google Images</a>
+      </div>
+    </li>
+    <li class="market-food">
+      <img src="https://photo.znews.vn/Uploaded/qhj_pwqvdvicbu/2019_03_21/hukhafoodaholic.jpg" alt="Small round bánh căn rice cakes" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      <div class="market-food-copy">
+        <h4 lang="vi">Bánh căn trứng cút</h4>
+        <p>Small rice cakes cooked in round moulds with quail eggs and served with dipping sauce.</p>
+        <a href="https://www.google.com/search?tbm=isch&amp;q=B%C3%A1nh+c%C4%83n+tr%E1%BB%A9ng+c%C3%BAt+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Bánh căn trứng cút on Google Images">More photos on Google Images</a>
+      </div>
+    </li>
+    <li class="market-food">
+      <img src="https://photo.znews.vn/Uploaded/qhj_pwqvdvicbu/2019_03_21/bachua.jpg" alt="A serving of Vietnamese crab soup" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      <div class="market-food-copy">
+        <h4 lang="vi">Súp cua</h4>
+        <p>Thick, hot crab soup served by the cup or bowl.</p>
+        <a href="https://www.google.com/search?tbm=isch&amp;q=S%C3%BAp+cua+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Súp cua on Google Images">More photos on Google Images</a>
+      </div>
+    </li>
+    <li class="market-food">
+      <img src="https://danviet.ex-cdn.com/files/f1/2021/4/2/cho-dem-dl12-1617326449562340452078.jpg" alt="Sesame doughnut filled with sticky rice" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      <div class="market-food-copy">
+        <h4 lang="vi">Xôi bọc bánh tiêu</h4>
+        <p>Sticky rice tucked inside a hollow sesame doughnut. Try this if you want something less familiar.</p>
+        <a href="https://www.google.com/search?tbm=isch&amp;q=X%C3%B4i+b%E1%BB%8Dc+b%C3%A1nh+ti%C3%AAu+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Xôi bọc bánh tiêu on Google Images">More photos on Google Images</a>
+      </div>
+    </li>
+  </ul>
+  <p class="market-food-credits">Photo sources <a href="https://znews.vn/dau-lac-sup-cua-va-nhung-mon-ngon-gay-thuong-nho-o-cho-dem-da-lat-post927723.html" target="_blank" rel="noopener">Znews</a> and <a href="https://danviet.vn/du-lich-da-lat-cho-dem-nhieu-mon-an-hang-qua-hap-dan-20210402084302672-d941764.html" target="_blank" rel="noopener">Dân Việt</a>.</p>
+</aside>
+<p>Proposed local times. Crazy House starts check-in at 14:00. Confirm luggage drop-off and the latest check-in time for your reservation with <a href="https://crazyhouse.vn/en/contact">Crazy House reception</a>.</p>
+  </div>
+</details>
+</section>
+<section id="day-5" aria-label="Day 5">
+<details>
+  <summary>
+    <span class="day-heading">
+      <span class="date">Day 5  /  Sunday, 27 Dec 2026</span>
+      <span class="day-title">Da Lat → Da Nang</span>
+    </span>
+  </summary>
+  <div class="day-content">
+<div class="entry"><strong>Morning</strong><span>Explore Crazy House</span></div>
+<div class="entry"><strong>Morning</strong><span>Hotel check-out</span></div>
+<div class="entry"><strong>Lunch</strong><span>Gà Nướng – Cơm Lam</span></div>
+<div class="entry"><strong>Afternoon</strong><span>Da Lat Railway Station <a class="admission-tag admission-paid" href="https://dalatdiary.com/en/da-lat-railway-station/" target="_blank" rel="noopener">Sightseeing ticket at the gate</a></span></div>
+<div class="entry"><strong>16:00</strong><span>Tiệm Cà Phê Dốc Thị <a class="admission-tag admission-paid" href="https://langthangdalat.com/dia-diem/tiem-ca-phe-doc-thi/" target="_blank" rel="noopener">Entry ticket includes a drink</a></span></div>
+<div class="entry"><strong>Before 18:00</strong><span>Early dinner</span></div>
+<h3>Da Lat → Da Nang Sleeper Bus</h3>
+<p>Bus operator and booking platform — TBC</p>
+<div class="entry"><strong>18:00</strong><span>Bus pickup</span></div>
+<div class="entry"><strong>19:00</strong><span>Depart Da Lat on 27 Dec</span></div>
+<div class="entry"><strong>06:45</strong><span>Arrive in Da Nang on 28 Dec (11h 45m)</span></div>
+<p>Pickup location — TBC</p>
+<p>Overnight on sleeper bus</p>
+  </div>
+</details>
+</section>
+<section id="day-6" aria-label="Day 6">
+<details>
+  <summary>
+    <span class="day-heading">
+      <span class="date">Day 6  /  Monday, 28 Dec 2026</span>
+      <span class="day-title">Da Nang – Ba Na Hills</span>
+    </span>
+  </summary>
+  <div class="day-content">
+<h3>Grand Tourane Hotel Danang</h3>
+<p>Booked through Trip.com  /  Check-in 28 Dec  /  Check-out 29 Dec  /  1 night</p>
+<div class="entry"><strong>06:45</strong><span>Arrive in Da Nang</span></div>
+<div class="entry"><strong>07:15</strong><span>Grab to Grand Tourane Hotel</span></div>
+<div class="entry"><strong>07:30</strong><span>Luggage drop-off and breakfast</span></div>
+<div class="entry"><strong>08:00</strong><span>Depart for Ba Na Hills</span></div>
+<div class="entry"><strong>09:00</strong><span>Arrive at Ba Na Hills</span></div>
+<div class="entry"><strong>09:00–17:00</strong><span>Ba Na Hills sightseeing <a class="admission-tag admission-paid" href="https://www.klook.com/en-MY/activity/13283-ba-na-hills-ticket-da-nang/" target="_blank" rel="noopener">Admission + round-trip cable car</a></span></div>
+<div class="entry"><strong>17:15</strong><span>Depart Ba Na Hills</span></div>
+<div class="entry"><strong>18:15</strong><span>Hotel check-in</span></div>
+<div class="entry"><strong>Evening</strong><span>Dinner and rest</span></div>
+  </div>
+</details>
+</section>
+<section id="day-7" aria-label="Day 7">
+<details>
+  <summary>
+    <span class="day-heading">
+      <span class="date">Day 7  /  Tuesday, 29 Dec 2026</span>
+      <span class="day-title">Da Nang → Hanoi</span>
+    </span>
+  </summary>
+  <div class="day-content">
+<div class="entry"><strong>Morning</strong><span>Breakfast and hotel check-out</span></div>
+<div class="entry"><strong>Daytime</strong><span>Da Nang city sightseeing</span></div>
+<div class="entry"><strong>16:00</strong><span>Arrive at airport</span></div>
+<h3>Domestic Flight</h3>
+<p>Booked through Trip.com</p>
+<div class="entry"><strong>18:05</strong><span>Depart Da Nang on 29 Dec</span></div>
+<div class="entry"><strong>19:30</strong><span>Arrive in Hanoi on 29 Dec (1h 25m)</span></div>
+<p>Departure — Da Nang International Airport</p>
+<p>Arrival — Noi Bai International Airport</p>
+<p>Transfer — Grab to Ann La House</p>
+<h3>Ann La House</h3>
+<p>Booked through Trip.com  /  Check-in 29 Dec  /  Check-out 30 Dec  /  1 night</p>
+  </div>
+</details>
+</section>
+<section id="day-8" aria-label="Day 8">
+<details>
+  <summary>
+    <span class="day-heading">
+      <span class="date">Day 8  /  Wednesday, 30 Dec 2026</span>
+      <span class="day-title">Hanoi → Sapa</span>
+    </span>
+  </summary>
+  <div class="day-content">
+<div class="entry"><strong>Morning</strong><span>Breakfast and hotel check-out</span></div>
+<div class="entry"><strong>Daytime</strong><span>Hanoi sightseeing</span></div>
+<div class="entry"><strong>Evening</strong><span>Dinner</span></div>
+<div class="entry"><strong>Before 22:15</strong><span>Return to Ann La House</span></div>
+<h3>HK Busline Sleeper Bus</h3>
+<p>Booked through Klook</p>
+<div class="entry"><strong>22:15</strong><span>Depart Hanoi on 30 Dec</span></div>
+<div class="entry"><strong>06:00</strong><span>Arrive in Sapa on 31 Dec (7h 45m)</span></div>
+<p>Pickup point — Ann La House</p>
+<p>Arrangement — Wait at hotel</p>
+<p>Overnight on sleeper bus</p>
+  </div>
+</details>
+</section>
+<section id="day-9" aria-label="Day 9">
+<details>
+  <summary>
+    <span class="day-heading">
+      <span class="date">Day 9  /  Thursday, 31 Dec 2026</span>
+      <span class="day-title">Sapa – Fansipan &amp; New Year&#x27;s Eve</span>
+    </span>
+  </summary>
+  <div class="day-content">
+<h3>Sapa Yen Hotel</h3>
+<p>Booked through Trip.com  /  Check-in 31 Dec  /  Check-out 1 Jan  /  1 night</p>
+<div class="entry"><strong>06:00</strong><span>Arrive in Sapa</span></div>
+<div class="entry"><strong>06:30</strong><span>Hotel luggage drop-off</span></div>
+<div class="entry"><strong>07:00</strong><span>Breakfast</span></div>
+<div class="entry"><strong>08:30–09:30</strong><span>Begin Fansipan visit <a class="admission-tag admission-paid" href="https://www.klook.com/en-US/activity/11904-fansipan-cable-car-ticket-transfers-sapa/" target="_blank" rel="noopener">Cable car ticket needed</a></span></div>
+<div class="entry"><strong>Afternoon</strong><span>Hotel check-in and rest</span></div>
+<div class="entry"><strong>Evening</strong><span>Sapa town sightseeing</span></div>
+<div class="entry"><strong>Night</strong><span>New Year&#x27;s Eve celebration</span></div>
+  </div>
+</details>
+</section>
+<section id="day-10" aria-label="Day 10">
+<details>
+  <summary>
+    <span class="day-heading">
+      <span class="date">Day 10  /  Friday, 1 Jan 2027</span>
+      <span class="day-title">Sapa – New Year&#x27;s Day</span>
+    </span>
+  </summary>
+  <div class="day-content">
+<div class="entry"><strong>Morning</strong><span>Breakfast at Sapa Yen Hotel</span></div>
+<div class="entry"><strong>Morning</strong><span>Hotel check-out</span></div>
+<div class="entry"><strong>Daytime</strong><span>Cat Cat Village (tentative) <a class="admission-tag admission-paid" href="https://www.vietnamairlines.com/at/en/plan-book/travel/travel-guide/cat-cat-village" target="_blank" rel="noopener">Entry ticket at the gate</a></span></div>
+<div class="entry"><strong>Afternoon</strong><span>Transfer to Samu Haus</span></div>
+<div class="entry"><strong>Evening</strong><span>Mountain scenery and relaxation</span></div>
+<h3>Samu Haus – Homestay &amp; Mountain Retreat</h3>
+<p>Booked through Trip.com  /  Check-in 1 Jan  /  Check-out 2 Jan  /  1 night</p>
+  </div>
+</details>
+</section>
+<section id="day-11" aria-label="Day 11">
+<details>
+  <summary>
+    <span class="day-heading">
+      <span class="date">Day 11  /  Saturday, 2 Jan 2027</span>
+      <span class="day-title">Sapa → Hanoi</span>
+    </span>
+  </summary>
+  <div class="day-content">
+<div class="entry"><strong>Morning</strong><span>Breakfast and hotel check-out</span></div>
+<div class="entry"><strong>Daytime</strong><span>Free-and-easy sightseeing</span></div>
+<div class="entry"><strong>Evening</strong><span>Dinner</span></div>
+<div class="entry"><strong>22:00</strong><span>Report to the bus boarding point</span></div>
+<h3>S Trip Sleeper Bus</h3>
+<p>Booked through Vexere</p>
+<div class="entry"><strong>23:00</strong><span>Depart Sapa on 2 Jan</span></div>
+<div class="entry"><strong>05:30</strong><span>Arrive in Hanoi on 3 Jan (6h 30m)</span></div>
+<p>Boarding — Bus Sapa, 697 Dien Bien Phu</p>
+<p>Drop-off — Hong Tien Office</p>
+<p>Overnight on sleeper bus</p>
+  </div>
+</details>
+</section>
+<section id="day-12" aria-label="Day 12">
+<details>
+  <summary>
+    <span class="day-heading">
+      <span class="date">Day 12  /  Sunday, 3 Jan 2027</span>
+      <span class="day-title">Hanoi</span>
+    </span>
+  </summary>
+  <div class="day-content">
+<h3>Luxury Old Quarter Hotel &amp; Gym</h3>
+<p>Booked through AirAsia  /  Check-in 3 Jan  /  Check-out 5 Jan  /  2 nights</p>
+<div class="entry"><strong>05:30</strong><span>Arrive at Hong Tien Office</span></div>
+<div class="entry"><strong>Morning</strong><span>Transfer to hotel and luggage drop-off</span></div>
+<div class="entry"><strong>Morning</strong><span>Breakfast</span></div>
+<div class="entry"><strong>Daytime</strong><span>Hanoi sightseeing</span></div>
+<div class="entry"><strong>Afternoon</strong><span>Hotel check-in</span></div>
+<div class="entry"><strong>Evening</strong><span>Dinner and rest</span></div>
+  </div>
+</details>
+</section>
+<section id="day-13" aria-label="Day 13">
+<details>
+  <summary>
+    <span class="day-heading">
+      <span class="date">Day 13  /  Monday, 4 Jan 2027</span>
+      <span class="day-title">Hanoi</span>
+    </span>
+  </summary>
+  <div class="day-content">
+<p>Free-and-easy sightseeing, shopping, souvenirs, local food and cafés.</p>
+<p>Stay — Luxury Old Quarter Hotel &amp; Gym</p>
+  </div>
+</details>
+</section>
+<section id="day-14" aria-label="Day 14">
+<details>
+  <summary>
+    <span class="day-heading">
+      <span class="date">Day 14  /  Tuesday, 5 Jan 2027</span>
+      <span class="day-title">Hanoi → Kuala Lumpur</span>
+    </span>
+  </summary>
+  <div class="day-content">
+<p>Hotel check-out and transfer to Noi Bai International Airport.</p>
+<h3>International return flight</h3>
+<p>Airline, flight number and departure time — TBC</p>
+  </div>
+</details>
+</section>
+<footer>
+<h2>Timing and sources</h2>
+<p>All domestic times are Vietnam local time (GMT+7). Transport schedules follow the trip spreadsheet. Sightseeing timings and early luggage drop-off arrangements are proposed. TBC flags details awaiting confirmation.</p>
+<p><a href="https://docs.google.com/spreadsheets/d/1unzbSphQTgT2jYPPHQornodg05DU2MDy1Dp0EZgrODU/edit">Vietnam Trip Google Sheet</a> and handwritten itinerary</p>
+</footer>
+</main>
+<script>
+  const controls = document.querySelector('.day-controls');
+  const picker = document.querySelector('#day-picker');
+  const toggle = document.querySelector('#toggle-days');
+  const disclosures = Array.from(document.querySelectorAll('section details'));
+
+  function updateToggle() {
+    toggle.textContent = disclosures.every(day => day.open) ? 'Collapse all' : 'Expand all';
+  }
+
+  function showLinkedDay() {
+    const id = location.hash.slice(1);
+    const section = document.getElementById(id);
+    const day = section?.querySelector('details');
+    if (!day) {
+      picker.value = '';
+      return;
+    }
+    day.open = true;
+    picker.value = id;
+    section.scrollIntoView({ block: 'start' });
+  }
+
+  picker.addEventListener('change', () => {
+    if (!picker.value) return;
+    if (location.hash === '#' + picker.value) showLinkedDay();
+    else location.hash = picker.value;
+  });
+
+  toggle.addEventListener('click', () => {
+    const expand = disclosures.some(day => !day.open);
+    disclosures.forEach(day => { day.open = expand; });
+    updateToggle();
+  });
+
+  disclosures.forEach(day => day.addEventListener('toggle', updateToggle));
+  window.addEventListener('hashchange', showLinkedDay);
+  controls.hidden = false;
+  showLinkedDay();
+
+  let printState;
+  window.addEventListener('beforeprint', () => {
+    printState ??= disclosures.map(day => day.open);
+    disclosures.forEach(day => { day.open = true; });
+  });
+  window.addEventListener('afterprint', () => {
+    if (!printState) return;
+    disclosures.forEach((day, index) => { day.open = printState[index]; });
+    printState = undefined;
+  });
+</script>
+</body>
+</html>
