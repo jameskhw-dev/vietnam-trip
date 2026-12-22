@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vietnam Trip – Detailed Travel Timeline</title>
+<title>Vietnam Trip</title>
 <style>
   :root { color-scheme: light; --ink: #192e29; --muted: #405d55; --line: #a6c1b7; }
   * { box-sizing: border-box; }
@@ -43,7 +43,7 @@
     transform: translateY(-.15rem) rotate(45deg);
   }
   details[open] > summary::after { transform: translateY(.1rem) rotate(225deg); }
-  section:target summary { background: #e5eee8; }
+  section:target > details > summary { background: #e5eee8; }
   .date { display: block; color: var(--muted); font-size: .875rem; font-weight: 700; }
   .day-title {
     display: block; margin-top: .2rem; font: 700 clamp(1.25rem, 4vw, 1.65rem)/1.2 Georgia, serif;
@@ -69,8 +69,8 @@
     display: inline-flex; align-items: center; min-height: 44px;
     padding: .35rem .65rem; border: 1px solid #729389; border-radius: .4rem;
   }
-  .market-food-guide { margin: 1.25rem 0; padding: 1rem 0; border-block: 1px solid var(--line); }
-  .market-food-guide h3 { margin-top: 0; font: 700 1.35rem/1.25 Georgia, serif; }
+  .market-food-guide { margin-top: .55rem; border-top: 1px solid var(--line); }
+  .market-food-guide > summary { padding: .45rem .25rem; font-weight: 700; }
   .market-food-grid {
     display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
     gap: .8rem; margin: .8rem 0; padding: 0; list-style: none;
@@ -111,9 +111,8 @@
     <option value="en" lang="en">English</option>
     <option value="zh-Hans">简体中文</option>
   </select>
-</div><h1><span lang="en" class="en-copy">Vietnam Trip – Detailed Travel Timeline</span><span class="zh" lang="zh-Hans">越南旅行详细行程</span></h1>
-<p><span lang="en" class="en-copy">14 days, 13 nights, 2 travellers</span><span class="zh" lang="zh-Hans">14天13晚 · 2人</span></p>
-<p><span lang="en" class="en-copy">Kuala Lumpur / 吉隆坡 → Ho Chi Minh City / 胡志明市 / Thành phố Hồ Chí Minh → Da Lat / 大叻 / Đà Lạt → Da Nang / 岘港 / Đà Nẵng → Hanoi / 河内 / Hà Nội → Sapa / 沙坝 / Sa Pa → Hanoi / 河内 / Hà Nội → Kuala Lumpur / 吉隆坡</span><span class="zh" lang="zh-Hans">Kuala Lumpur / 吉隆坡 → Ho Chi Minh City / 胡志明市 / Thành phố Hồ Chí Minh → Da Lat / 大叻 / Đà Lạt → Da Nang / 岘港 / Đà Nẵng → Hanoi / 河内 / Hà Nội → Sapa / 沙坝 / Sa Pa → Hanoi / 河内 / Hà Nội → Kuala Lumpur / 吉隆坡</span></p>
+</div><h1><span lang="en" class="en-copy">Vietnam Trip</span><span class="zh" lang="zh-Hans">越南行程</span></h1>
+<p><span lang="en" class="en-copy">14 days · 13 nights</span><span class="zh" lang="zh-Hans">14天13晚</span></p>
 </header>
 <nav class="day-controls" aria-label="Timeline controls" hidden>
   <label for="day-picker"><span lang="en" class="en-copy">Jump to day </span><span lang="zh-Hans">跳到指定天数</span></label>
@@ -147,32 +146,30 @@
     </span>
   </summary>
   <div class="day-content">
-<p><span lang="en" class="en-copy">International flight to Vietnam.</span><span class="zh" lang="zh-Hans">搭乘国际航班前往越南。</span></p>
+<p><span lang="en" class="en-copy">Flight to Vietnam.</span><span class="zh" lang="zh-Hans">飞往越南。</span></p>
 <h3><span lang="en" class="en-copy">Cubicity Nguyen Truong To / Cubicity 阮长祚酒店 / Cubicity Nguyễn Trường Tộ</span><span class="zh" lang="zh-Hans">Cubicity Nguyen Truong To / Cubicity 阮长祚酒店 / Cubicity Nguyễn Trường Tộ</span></h3>
-<p><span lang="en" class="en-copy">Booked through Trip.com  /  Check-in Day 1  /  Check-out Day 3  /  2 nights</span><span class="zh" lang="zh-Hans">通过 Trip.com 预订 · 第1天入住 · 第3天退房 · 2晚</span></p>
+<p><span lang="en" class="en-copy">Via Trip.com  /  Check-in Day 1  /  Check-out Day 3  /  2 nights</span><span class="zh" lang="zh-Hans">通过 Trip.com 预订 · 第1天入住 · 第3天退房 · 2晚</span></p>
 <p><span lang="en" class="en-copy">Shopping, Bánh mì brunch and Café Apartment / 咖啡公寓 / Chung cư 42 Nguyễn Huệ.</span><span class="zh" lang="zh-Hans">购物、吃越式法棍三明治（Bánh mì）当早午餐，逛Café Apartment / 咖啡公寓 / Chung cư 42 Nguyễn Huệ。</span></p>
-<aside class="market-food-guide" aria-labelledby="day-1-attractions">
-  <h3 id="day-1-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></h3>
+<details class="market-food-guide"><summary id="day-1-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://images.vietnam.travel/inline-images/1016%20AJS%20Vietnam%20TAB%20Ho%20Chi%20Minh%20City-36.jpg" alt="City Hall at the end of Nguyễn Huệ Walking Street" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>Café Apartment &amp; Nguyễn Huệ Walking Street / 咖啡公寓与阮惠步行街 / Chung cư 42 Nguyễn Huệ và Phố đi bộ Nguyễn Huệ</h4>
-        <p><span lang="en" class="en-copy">After check-in, pick a balcony café and take a short evening walk toward City Hall if your arrival time allows.</span><span lang="zh-Hans" class="zh">入住后，如果时间充裕，可找一家阳台咖啡馆，再沿步行街散步到市政厅。</span></p>
+        <p><span lang="en" class="en-copy">Balcony café and City Hall walk after check-in.</span><span lang="zh-Hans" class="zh">入住后喝阳台咖啡，散步到市政厅。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/" target="_blank" rel="noopener">Aaron Joel Santos / Vietnam Tourism</a></p>
       </div>
     </li>
   </ul>
-</aside>
-<aside class="market-food-guide" aria-labelledby="day-1-meal-guide">
-  <h3 id="day-1-meal-guide"><span lang="en" class="en-copy">Food recommendations</span><span lang="zh-Hans" class="zh">美食推荐</span></h3>
+</details>
+<details class="market-food-guide"><summary id="day-1-meal-guide"><span lang="en" class="en-copy">Food</span><span lang="zh-Hans" class="zh">美食</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://images.vietnam.travel/styles/card_wide_1200w/s3/2026-12/94-B%C3%A1nh%20m%C3%AC%20S%C3%A0i%20G%C3%B2n.jpg?itok=pDNFCnm5" alt="Saigon bánh mì" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Breakfast</span><span lang="zh-Hans" class="zh">早餐</span></h4>
         <p><strong>Vietnamese baguette / 越式法棍 / Bánh mì</strong></p>
-        <p><span lang="en" class="en-copy">Make the planned sandwich stop your brunch. Try roast pork or pâté, with iced milk coffee if you need a pick-me-up.</span><span lang="zh-Hans" class="zh">把行程中的法棍当作早午餐，可选烤猪肉或肉酱，再配一杯冰奶咖啡。</span></p>
+        <p><span lang="en" class="en-copy">Roast pork or pâté, with iced milk coffee.</span><span lang="zh-Hans" class="zh">烤猪肉或肉酱，配冰奶咖啡。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://vietnam.travel/places-to-go/southern-vietnam/ho-chi-minh-city" target="_blank" rel="noopener">Vietnam Tourism</a></p>
       </div>
     </li>
@@ -180,11 +177,11 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Dinner</span><span lang="zh-Hans" class="zh">晚餐</span></h4>
         <p><strong>Broken rice / 碎米饭 / Cơm tấm</strong></p>
-        <p><span lang="en" class="en-copy">Try grilled pork with broken rice, or order a bowl of hủ tiếu if you arrive late and want something lighter.</span><span lang="zh-Hans" class="zh">可试烤猪排碎米饭；抵达较晚时，也可吃一碗清淡些的南部粿条汤（hủ tiếu）。</span></p>
+        <p><span lang="en" class="en-copy">Late arrival? Try hủ tiếu soup.</span><span lang="zh-Hans" class="zh">抵达较晚可吃南部粿条汤。</span></p>
       </div>
     </li>
   </ul>
-</aside>
+</details>
   </div>
 </details>
 </section>
@@ -199,14 +196,13 @@
   <div class="day-content">
 <p><span lang="en" class="en-copy">City sightseeing, shopping and local food.</span><span class="zh" lang="zh-Hans">市区观光、购物，品尝当地美食。</span></p>
 <p><span lang="en" class="en-copy">Stay — Cubicity Nguyen Truong To / Cubicity 阮长祚酒店 / Cubicity Nguyễn Trường Tộ</span><span class="zh" lang="zh-Hans">住宿：Cubicity Nguyen Truong To / Cubicity 阮长祚酒店 / Cubicity Nguyễn Trường Tộ</span></p>
-<aside class="market-food-guide" aria-labelledby="day-2-attractions">
-  <h3 id="day-2-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></h3>
+<details class="market-food-guide"><summary id="day-2-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://images.vietnam.travel/inline-images/1016%20AJS%20Vietnam%20TAB%20Ho%20Chi%20Minh%20City-03.jpg" alt="Saigon Central Post Office" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>Saigon Central Post Office &amp; Book Street / 西贡中央邮局与书街 / Bưu điện Trung tâm Sài Gòn và Đường sách Nguyễn Văn Bình</h4>
-        <p><span lang="en" class="en-copy">Pair the post office’s vaulted hall with the bookshops and cafés on the street next door.</span><span lang="zh-Hans" class="zh">先看邮局的拱形大厅，再逛隔壁书街的小书店和咖啡馆。</span></p>
+        <p><span lang="en" class="en-copy">Vaulted hall and bookshops next door.</span><span lang="zh-Hans" class="zh">看拱形大厅，逛隔壁书店。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/" target="_blank" rel="noopener">Aaron Joel Santos / Vietnam Tourism</a></p>
       </div>
     </li>
@@ -214,27 +210,26 @@
       <img src="https://images.vietnam.travel/inline-images/1016%20AJS%20Vietnam%20TAB%20Ho%20Chi%20Minh%20City-27.jpg" alt="Bến Thành Market" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>Bến Thành Market / 滨城市场 / Chợ Bến Thành</h4>
-        <p><span lang="en" class="en-copy">Browse the covered market for snacks or souvenirs before continuing your shopping plans.</span><span lang="zh-Hans" class="zh">逛室内市场，买点小吃或纪念品，再继续原定的购物行程。</span></p>
+        <p><span lang="en" class="en-copy">Snacks and souvenirs.</span><span lang="zh-Hans" class="zh">小吃和伴手礼。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/" target="_blank" rel="noopener">Aaron Joel Santos / Vietnam Tourism</a></p>
       </div>
     </li>
   </ul>
-</aside>
-<aside class="market-food-guide" aria-labelledby="day-2-meal-guide">
-  <h3 id="day-2-meal-guide"><span lang="en" class="en-copy">Food recommendations</span><span lang="zh-Hans" class="zh">美食推荐</span></h3>
+</details>
+<details class="market-food-guide"><summary id="day-2-meal-guide"><span lang="en" class="en-copy">Food</span><span lang="zh-Hans" class="zh">美食</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Breakfast</span><span lang="zh-Hans" class="zh">早餐</span></h4>
         <p><strong>Southern noodle soup / 南部粿条汤 / Hủ tiếu</strong></p>
-        <p><span lang="en" class="en-copy">Try hủ tiếu with pork and herbs, or go for a quick bánh mì before sightseeing.</span><span lang="zh-Hans" class="zh">可试猪肉香草粿条汤，或买个越式法棍，吃完再去参观。</span></p>
+        <p><span lang="en" class="en-copy">Or grab a bánh mì.</span><span lang="zh-Hans" class="zh">也可外带越式法棍。</span></p>
       </div>
     </li>
     <li class="market-food">
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Lunch</span><span lang="zh-Hans" class="zh">午餐</span></h4>
         <p><strong>Grilled pork vermicelli / 烤肉米线 / Bún thịt nướng</strong></p>
-        <p><span lang="en" class="en-copy">Try vermicelli with grilled pork and fresh herbs, or have cơm tấm for a rice option.</span><span lang="zh-Hans" class="zh">试试配烤猪肉和香草的米线，想吃米饭也可选碎米饭。</span></p>
+        <p><span lang="en" class="en-copy">Or order cơm tấm (broken rice).</span><span lang="zh-Hans" class="zh">也可吃碎米饭。</span></p>
       </div>
     </li>
     <li class="market-food">
@@ -242,12 +237,12 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Dinner</span><span lang="zh-Hans" class="zh">晚餐</span></h4>
         <p><strong>Crispy sizzling pancake / 越式煎饼 / Bánh xèo</strong></p>
-        <p><span lang="en" class="en-copy">Share a crispy pancake wrapped in greens, or try a bowl of bún bò if you prefer soup noodles.</span><span lang="zh-Hans" class="zh">可分吃用生菜包着的脆煎饼，想喝汤则可选牛肉米线。</span></p>
+        <p><span lang="en" class="en-copy">Or try bún bò (beef noodle soup).</span><span lang="zh-Hans" class="zh">也可试牛肉米线。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://danangfantasticity.com/en/how-to-indulge-your-passion-for-food" target="_blank" rel="noopener">Da Nang Tourism</a></p>
       </div>
     </li>
   </ul>
-</aside>
+</details>
   </div>
 </details>
 </section>
@@ -260,38 +255,36 @@
     </span>
   </summary>
   <div class="day-content">
-<p><span lang="en" class="en-copy">Hotel check-out and free-and-easy sightseeing.</span><span class="zh" lang="zh-Hans">酒店退房后自由观光。</span></p>
+<p><span lang="en" class="en-copy">Check out and free-and-easy sightseeing.</span><span class="zh" lang="zh-Hans">酒店退房后自由观光。</span></p>
 <h3><span lang="en" class="en-copy">Trong Minh Sleeper Bus</span><span class="zh" lang="zh-Hans">Trong Minh 卧铺巴士</span></h3>
-<p><span lang="en" class="en-copy">Booked through Vexere</span><span class="zh" lang="zh-Hans">通过 Vexere 预订</span></p>
+<p><span lang="en" class="en-copy">Via Vexere</span><span class="zh" lang="zh-Hans">通过 Vexere 预订</span></p>
 <div class="entry"><strong>21:30</strong><span><span lang="en" class="en-copy">Reporting time</span><span class="zh" lang="zh-Hans">报到时间</span></span></div>
 <div class="entry"><strong>22:30</strong><span><span lang="en" class="en-copy">Depart Ho Chi Minh City / 胡志明市 / Thành phố Hồ Chí Minh on Day 3</span><span class="zh" lang="zh-Hans">第3天从Ho Chi Minh City / 胡志明市 / Thành phố Hồ Chí Minh出发</span></span></div>
 <div class="entry"><strong>07:10</strong><span><span lang="en" class="en-copy">Arrive in Da Lat / 大叻 / Đà Lạt on Day 4 (8h 40m)</span><span class="zh" lang="zh-Hans">第4天抵达Da Lat / 大叻 / Đà Lạt，全程8小时40分钟</span></span></div>
 <p><span lang="en" class="en-copy">Boarding — Western Bus Station / 西部汽车站 / Bến xe Miền Tây</span><span class="zh" lang="zh-Hans">上车地点：Western Bus Station / 西部汽车站 / Bến xe Miền Tây</span></p>
 <p><span lang="en" class="en-copy">Drop-off — Crazy House / 疯狂屋 / Biệt thự Hằng Nga, Lam Dong / 林同省 / Lâm Đồng</span><span class="zh" lang="zh-Hans">下车地点：Lam Dong / 林同省 / Lâm ĐồngCrazy House / 疯狂屋 / Biệt thự Hằng Nga（Crazy House / 疯狂屋 / Biệt thự Hằng Nga，Crazy House / 疯狂屋 / Biệt thự Hằng Nga）</span></p>
 <p><span lang="en" class="en-copy">Overnight on sleeper bus</span><span class="zh" lang="zh-Hans">在卧铺巴士上过夜</span></p>
-<aside class="market-food-guide" aria-labelledby="day-3-attractions">
-  <h3 id="day-3-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></h3>
+<details class="market-food-guide"><summary id="day-3-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://images.vietnam.travel/inline-images/1016%20AJS%20Vietnam%20TAB%20Ho%20Chi%20Minh%20City-24.jpg" alt="War Remnants Museum" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>War Remnants Museum / 战争遗迹博物馆 / Bảo tàng Chứng tích Chiến tranh</h4>
-        <p><span lang="en" class="en-copy">Ticket required. Visit after checkout if you want one substantial stop. Leave time to collect bags and reach the Western Bus Station by 21:30.</span><span lang="zh-Hans" class="zh">需门票。退房后若想认真逛一个景点，可选这里。记得预留取行李和前往西部汽车站的时间，21:30前报到。</span></p>
+        <p><span lang="en" class="en-copy">Ticket required. Allow time for bags and the 21:30 bus check-in.</span><span lang="zh-Hans" class="zh">需门票。留出取行李及21:30巴士报到时间。</span></p>
         <a class="admission-tag admission-paid" href="https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/" target="_blank" rel="noopener"><span lang="en" class="en-copy">Admission details</span><span lang="zh-Hans" class="zh">门票详情</span></a>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/" target="_blank" rel="noopener">Aaron Joel Santos / Vietnam Tourism</a></p>
       </div>
     </li>
   </ul>
-</aside>
-<aside class="market-food-guide" aria-labelledby="day-3-meal-guide">
-  <h3 id="day-3-meal-guide"><span lang="en" class="en-copy">Food recommendations</span><span lang="zh-Hans" class="zh">美食推荐</span></h3>
+</details>
+<details class="market-food-guide"><summary id="day-3-meal-guide"><span lang="en" class="en-copy">Food</span><span lang="zh-Hans" class="zh">美食</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://images.vietnam.travel/styles/card_wide_1200w/s3/2026-12/94-B%C3%A1nh%20m%C3%AC%20S%C3%A0i%20G%C3%B2n.jpg?itok=pDNFCnm5" alt="Saigon bánh mì" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Breakfast</span><span lang="zh-Hans" class="zh">早餐</span></h4>
         <p><strong>Iced milk coffee &amp; baguette / 冰奶咖啡与越式法棍 / Cà phê sữa đá và bánh mì</strong></p>
-        <p><span lang="en" class="en-copy">Have a quick café breakfast, or sit down for hủ tiếu if you have time before checkout.</span><span lang="zh-Hans" class="zh">可吃法棍配冰奶咖啡；退房前有空，也可坐下来吃一碗南部粿条汤。</span></p>
+        <p><span lang="en" class="en-copy">Or try hủ tiếu soup.</span><span lang="zh-Hans" class="zh">也可吃南部粿条汤。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://vietnam.travel/places-to-go/southern-vietnam/ho-chi-minh-city" target="_blank" rel="noopener">Vietnam Tourism</a></p>
       </div>
     </li>
@@ -299,18 +292,18 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Lunch</span><span lang="zh-Hans" class="zh">午餐</span></h4>
         <p><strong>Pork vermicelli or rice / 烤肉米线或碎米饭 / Bún thịt nướng hoặc cơm tấm</strong></p>
-        <p><span lang="en" class="en-copy">Choose an easy lunch near your daytime stop so you can pick up your bags on schedule.</span><span lang="zh-Hans" class="zh">在白天景点附近简单吃一顿，方便按计划取行李。</span></p>
+        <p><span lang="en" class="en-copy">Eat near your daytime stop.</span><span lang="zh-Hans" class="zh">在白天景点附近吃。</span></p>
       </div>
     </li>
     <li class="market-food">
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Dinner</span><span lang="zh-Hans" class="zh">晚餐</span></h4>
         <p><strong>Noodle soup or chicken rice / 汤粉或鸡饭 / Phở hoặc cơm gà</strong></p>
-        <p><span lang="en" class="en-copy">Eat before heading to the bus station and pick up water and a small snack for the overnight ride.</span><span lang="zh-Hans" class="zh">先吃晚餐再去汽车站，顺手买水和一点夜车零食。</span></p>
+        <p><span lang="en" class="en-copy">Eat before the bus. Bring water and a snack.</span><span lang="zh-Hans" class="zh">上车前吃饭，带水和零食。</span></p>
       </div>
     </li>
   </ul>
-</aside>
+</details>
   </div>
 </details>
 </section>
@@ -324,14 +317,14 @@
   </summary>
   <div class="day-content">
 <h3><span lang="en" class="en-copy">Crazy House / 疯狂屋 / Biệt thự Hằng Nga</span><span class="zh" lang="zh-Hans">Crazy House / 疯狂屋 / Biệt thự Hằng Nga</span></h3>
-<p><span lang="en" class="en-copy">Booked through AirAsia  /  Check-in Day 4  /  Check-out Day 5  /  1 night</span><span class="zh" lang="zh-Hans">通过 AirAsia 预订 · 第4天入住 · 第5天退房 · 1晚</span></p>
+<p><span lang="en" class="en-copy">Via AirAsia  /  Check-in Day 4  /  Check-out Day 5  /  1 night</span><span class="zh" lang="zh-Hans">通过 AirAsia 预订 · 第4天入住 · 第5天退房 · 1晚</span></p>
 <div class="day-map-links" aria-label="Day 4 map routes">
   <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Crazy+House%2C+3+Hu%E1%BB%B3nh+Th%C3%BAc+Kh%C3%A1ng%2C+%C4%90%C3%A0+L%E1%BA%A1t&amp;destination=Crazy+House%2C+3+Hu%E1%BB%B3nh+Th%C3%BAc+Kh%C3%A1ng%2C+%C4%90%C3%A0+L%E1%BA%A1t&amp;travelmode=driving&amp;waypoints=%C4%90%C6%B0%E1%BB%9Dng+H%E1%BA%A7m+%C4%90%E1%BA%A5t+S%C3%A9t%2C+H%E1%BB%93+Tuy%E1%BB%81n+L%C3%A2m%2C+%C4%90%C3%A0+L%E1%BA%A1t%7CKhu+Du+L%E1%BB%8Bch+Sinh+Th%C3%A1i+Cao+Nguy%C3%AAn+Hoa+%C4%90%C3%A0+L%E1%BA%A1t%2C+%C4%90%C3%A8o+T%C3%A0+Nung%7CN%C3%B4ng+Tr%E1%BA%A1i+C%C3%BAn+Puppy+Farm%2C+Cam+Ly%2C+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener"><span lang="en" class="en-copy">Daytime route in Google Maps </span><span lang="zh-Hans">谷歌地图 · 日间路线</span></a>
   <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Crazy+House%2C+3+Hu%E1%BB%B3nh+Th%C3%BAc+Kh%C3%A1ng%2C+%C4%90%C3%A0+L%E1%BA%A1t&amp;destination=100+Roof+Bar%2C+57+Phan+B%E1%BB%99i+Ch%C3%A2u%2C+%C4%90%C3%A0+L%E1%BA%A1t&amp;travelmode=walking&amp;waypoints=Ch%E1%BB%A3+%C4%90%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t%2C+Nguy%E1%BB%85n+Th%E1%BB%8B+Minh+Khai%2C+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener"><span lang="en" class="en-copy">Evening walk in Google Maps </span><span lang="zh-Hans">谷歌地图 · 晚间步行路线</span></a>
 </div>
 <div class="entry"><strong>07:10</strong><span><span lang="en" class="en-copy">Scheduled sleeper-bus arrival at Crazy House / 疯狂屋 / Biệt thự Hằng Nga. Drop off luggage if arranged, then have breakfast.</span><span class="zh" lang="zh-Hans">卧铺巴士预计抵达Crazy House / 疯狂屋 / Biệt thự Hằng Nga。如已安排，可寄存行李，然后吃早餐。</span></span></div>
 <div class="entry"><strong>08:25–09:00</strong><span><span lang="en" class="en-copy">GrabCar from Crazy House / 疯狂屋 / Biệt thự Hằng Nga to Clay Tunnel / 泥塑隧道 / Đường hầm Đất Sét.</span><span class="zh" lang="zh-Hans">搭乘 GrabCar 从Crazy House / 疯狂屋 / Biệt thự Hằng Nga前往Clay Tunnel / 泥塑隧道 / Đường hầm Đất Sét。</span></span></div>
-<div class="entry"><strong>09:00–10:15</strong><span><span lang="en" class="en-copy">Clay Tunnel / 泥塑隧道 / Đường hầm Đất Sét &amp; Infinity Lake / 无边湖 / Hồ Vô Cực </span><span class="zh" lang="zh-Hans">Clay Tunnel / 泥塑隧道 / Đường hầm Đất Sét和Infinity Lake / 无边湖 / Hồ Vô Cực</span><a class="admission-tag admission-paid" href="https://www.klook.com/en-MY/activity/28137-clay-sculpture-tunnel-ticket-da-lat/" target="_blank" rel="noopener"><span lang="en" class="en-copy">Entry ticket needed </span><span lang="zh-Hans">需门票</span></a><span lang="en" class="en-copy">.</span></span></div>
+<div class="entry"><strong>09:00–10:15</strong><span><span lang="en" class="en-copy">Clay Tunnel / 泥塑隧道 / Đường hầm Đất Sét &amp; Infinity Lake / 无边湖 / Hồ Vô Cực </span><span class="zh" lang="zh-Hans">Clay Tunnel / 泥塑隧道 / Đường hầm Đất Sét和Infinity Lake / 无边湖 / Hồ Vô Cực</span><a class="admission-tag admission-paid" href="https://www.klook.com/en-MY/activity/28137-clay-sculpture-tunnel-ticket-da-lat/" target="_blank" rel="noopener"><span lang="en" class="en-copy">Ticket required </span><span lang="zh-Hans">需门票</span></a><span lang="en" class="en-copy">.</span></span></div>
 <div class="entry"><strong>10:15–11:15</strong><span><span lang="en" class="en-copy">GrabCar from Clay Tunnel / 泥塑隧道 / Đường hầm Đất Sét to Flower Highland / 大叻花卉高原 / Cao nguyên hoa Đà Lạt. Allow extra time for pickup.</span><span class="zh" lang="zh-Hans">搭乘 GrabCar 从Clay Tunnel / 泥塑隧道 / Đường hầm Đất Sét前往Flower Highland / 大叻花卉高原 / Cao nguyên hoa Đà Lạt，预留等车时间。</span></span></div>
 <div class="entry"><strong>11:15–13:35</strong><span><span lang="en" class="en-copy">Flower Highland / 大叻花卉高原 / Cao nguyên hoa Đà Lạt &amp; Greenline Luge </span><span class="zh" lang="zh-Hans">Flower Highland / 大叻花卉高原 / Cao nguyên hoa Đà Lạt和 Greenline 滑车</span><a class="admission-tag admission-paid" href="https://www.klook.com/en-MY/activity/104858-dalat-flower-highland-ticket/" target="_blank" rel="noopener"><span lang="en" class="en-copy">Admission + luge ticket </span><span lang="zh-Hans">门票＋滑车票</span></a><span lang="en" class="en-copy">, with a lunch break.</span></span></div>
 <div class="entry"><strong>13:35–14:15</strong><span><span lang="en" class="en-copy">GrabCar from Flower Highland / 大叻花卉高原 / Cao nguyên hoa Đà Lạt to Puppy Farm / 小狗农场 / Nông Trại Cún.</span><span class="zh" lang="zh-Hans">搭乘 GrabCar 从Flower Highland / 大叻花卉高原 / Cao nguyên hoa Đà Lạt前往Puppy Farm / 小狗农场 / Nông Trại Cún。</span></span></div>
@@ -340,13 +333,12 @@
 <div class="entry"><strong>17:15</strong><span><span lang="en" class="en-copy">Target hotel check-in. Aim to arrive by 18:00 at the latest for this plan.</span><span class="zh" lang="zh-Hans">计划办理入住，尽量在18:00前抵达。</span></span></div>
 <div class="entry"><strong><span lang="en" class="en-copy">Evening</span><span class="zh" lang="zh-Hans">晚上</span></strong><span><span lang="en" class="en-copy">Da Lat Night Market / 大叻夜市 / Chợ đêm Đà Lạt &amp; Maze Bar / 迷宫酒吧 / Đường Lên Trăng, after checking in.</span><span class="zh" lang="zh-Hans">入住后逛Da Lat Night Market / 大叻夜市 / Chợ đêm Đà Lạt，再去Maze Bar / 迷宫酒吧 / Đường Lên Trăng。</span></span></div>
 <p><span lang="en" class="en-copy">Proposed local times. Crazy House / 疯狂屋 / Biệt thự Hằng Nga starts check-in at 14:00. Confirm luggage drop-off and the latest check-in time for your reservation with </span><a href="https://crazyhouse.vn/en/contact"><span lang="en" class="en-copy">Crazy House / 疯狂屋 / Biệt thự Hằng Nga reception </span><span lang="zh-Hans">Crazy House / 疯狂屋 / Biệt thự Hằng Nga前台</span></a><span lang="en" class="en-copy">.</span><span class="zh" lang="zh-Hans">以上为当地建议时间。Crazy House / 疯狂屋 / Biệt thự Hằng Nga14:00开始办理入住，请向前台确认行李寄存和最晚入住时间。</span></p>
-<aside class="market-food-guide" aria-labelledby="day-4-attractions">
-  <h3 id="day-4-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></h3>
+<details class="market-food-guide"><summary id="day-4-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <div class="market-food-copy">
         <h4>C’razy House / 疯狂屋 / Biệt thự Hằng Nga</h4>
-        <p><span lang="en" class="en-copy">Ticket required. Use the early stop to explore the winding stairs and elevated walkways before leaving for the Clay Tunnel.</span><span lang="zh-Hans" class="zh">需门票。趁早上逛曲折楼梯和高处步道，再前往泥雕公园。</span></p>
+        <p><span lang="en" class="en-copy">Ticket required. Winding stairs and raised walkways.</span><span lang="zh-Hans" class="zh">需门票。可看曲折楼梯和高处步道。</span></p>
         <a class="admission-tag admission-paid" href="https://crazyhouse.vn/en" target="_blank" rel="noopener"><span lang="en" class="en-copy">Admission details</span><span lang="zh-Hans" class="zh">门票详情</span></a>
       </div>
     </li>
@@ -354,7 +346,7 @@
       <img src="https://www.vietnamairlines.com/content/dam/legacy-site-assets/SEO-images/2025%20SEO/Traffic%20TV/da-lat-co-gi-choi/luu-giu-nhieu-khoanh-khac-doc-dao-cung-gia-dinh-ban-be-ben-nhung-tieu-canh-la-mat-tai-duong-ham-dat-set.jpg" alt="Da Lat Clay Tunnel sculptures" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>Clay Tunnel / 泥雕公园 / Đường hầm Điêu khắc</h4>
-        <p><span lang="en" class="en-copy">Ticket required. Focus on the clay landmarks and Infinity Lake before the Flower Highland drive.</span><span lang="zh-Hans" class="zh">需门票。重点看泥雕地标和无边湖，再出发去花卉高原。</span></p>
+        <p><span lang="en" class="en-copy">Ticket required. Clay sculptures and Infinity Lake.</span><span lang="zh-Hans" class="zh">需门票。看泥雕和无边湖。</span></p>
         <a class="admission-tag admission-paid" href="https://www.klook.com/en-MY/activity/28137-clay-sculpture-tunnel-ticket-da-lat/" target="_blank" rel="noopener"><span lang="en" class="en-copy">Admission details</span><span lang="zh-Hans" class="zh">门票详情</span></a>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://www.vietnamairlines.com/kh/en/plan-book/travel/travel-guide/da-lat-co-gi-choi" target="_blank" rel="noopener">Vietnam Airlines</a></p>
       </div>
@@ -362,28 +354,27 @@
     <li class="market-food">
       <div class="market-food-copy">
         <h4>Flower Highland / 花卉高原 / Cao nguyên Hoa Đà Lạt</h4>
-        <p><span lang="en" class="en-copy">Ticket required. Start with the flower gardens. Check whether your ticket includes the luge, and skip the ride if the queue puts Puppy Farm or hotel check-in under pressure.</span><span lang="zh-Hans" class="zh">需门票。先逛花园，再确认门票是否包含滑车。若排队会影响小狗农场或酒店入住，就跳过滑车。</span></p>
+        <p><span lang="en" class="en-copy">Ticket required. Gardens first. Check luge coverage and queue.</span><span lang="zh-Hans" class="zh">需门票。先逛花园，再确认滑车票和排队时间。</span></p>
         <a class="admission-tag admission-paid" href="https://www.klook.com/en-MY/activity/104858-dalat-flower-highland-ticket/" target="_blank" rel="noopener"><span lang="en" class="en-copy">Admission details</span><span lang="zh-Hans" class="zh">门票详情</span></a>
       </div>
     </li>
     <li class="market-food">
       <div class="market-food-copy">
         <h4>Puppy Farm / 小狗农场 / Nông trại Cún Puppy Farm</h4>
-        <p><span lang="en" class="en-copy">Ticket required. Prioritize the puppy area and flower hill, then leave enough time to reach the hotel for the planned 17:15 check-in.</span><span lang="zh-Hans" class="zh">需门票。先看小狗互动区和花坡，留足回酒店的时间，按计划17:15入住。</span></p>
+        <p><span lang="en" class="en-copy">Ticket required. Puppies and flower hill. Aim for 17:15 check-in.</span><span lang="zh-Hans" class="zh">需门票。看小狗和花坡，争取17:15入住。</span></p>
         <a class="admission-tag admission-paid" href="https://www.nongtraicun.com/en" target="_blank" rel="noopener"><span lang="en" class="en-copy">Admission details</span><span lang="zh-Hans" class="zh">门票详情</span></a>
       </div>
     </li>
   </ul>
-</aside>
-<aside class="market-food-guide" aria-labelledby="day-4-meal-guide">
-  <h3 id="day-4-meal-guide"><span lang="en" class="en-copy">Food recommendations</span><span lang="zh-Hans" class="zh">美食推荐</span></h3>
+</details>
+<details class="market-food-guide"><summary id="day-4-meal-guide"><span lang="en" class="en-copy">Food</span><span lang="zh-Hans" class="zh">美食</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://images.vietnam.travel/inline-images/Best%20street%20food%20Dalat-5.jpg" alt="Mini rice pancakes from Da Lat" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Breakfast</span><span lang="zh-Hans" class="zh">早餐</span></h4>
         <p><strong>Mini rice pancakes / 越式米浆小饼 / Bánh căn</strong></p>
-        <p><span lang="en" class="en-copy">If you have time near C’razy House, order bánh căn. A meatball baguette is easier if you need breakfast to go.</span><span lang="zh-Hans" class="zh">疯狂屋附近有时间就试试米浆小饼，赶时间则可外带肉丸法棍。</span></p>
+        <p><span lang="en" class="en-copy">Or grab a meatball baguette to go.</span><span lang="zh-Hans" class="zh">也可外带肉丸法棍。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://vietnam.travel/things-to-do/eating-dalat-chef-peter/" target="_blank" rel="noopener">Vietnam Tourism</a></p>
       </div>
     </li>
@@ -391,73 +382,72 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Lunch</span><span lang="zh-Hans" class="zh">午餐</span></h4>
         <p><strong>Grilled pork rolls or rice / 烤肉米纸卷或米饭 / Nem nướng hoặc cơm</strong></p>
-        <p><span lang="en" class="en-copy">Choose grilled pork rolls or a simple rice lunch on the way to Flower Highland or nearby, allowing time for the 14:15 Puppy Farm stop.</span><span lang="zh-Hans" class="zh">在去花卉高原的路上或景点附近吃烤肉米纸卷或简餐，预留14:15到小狗农场的时间。</span></p>
+        <p><span lang="en" class="en-copy">Eat near Flower Highland before Puppy Farm.</span><span lang="zh-Hans" class="zh">在花卉高原附近吃，再去小狗农场。</span></p>
       </div>
     </li>
     <li class="market-food">
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Dinner</span><span lang="zh-Hans" class="zh">晚餐</span></h4>
         <p><strong>Night market street food / 夜市小吃 / Món ăn chợ đêm</strong></p>
-        <p><span lang="en" class="en-copy">After check-in, share grilled rice paper and hot soy milk. The photo guide below has more choices.</span><span lang="zh-Hans" class="zh">入住后到夜市分吃烤米纸，配一杯热豆浆。下方图文指南还有更多选择。</span></p>
+        <p><span lang="en" class="en-copy">Grilled rice paper and hot soy milk after check-in.</span><span lang="zh-Hans" class="zh">入住后吃烤米纸，喝热豆浆。</span></p>
       </div>
     </li>
   </ul>
-</aside>
-<aside class="market-food-guide" aria-labelledby="day-4-food">
-  <h3 id="day-4-food"><span lang="en" class="en-copy">Da Lat Night Market / 大叻夜市 / Chợ đêm Đà Lạt food recommendations</span><span class="zh" lang="zh-Hans">Da Lat Night Market / 大叻夜市 / Chợ đêm Đà Lạt美食推荐</span></h3>
-  <p><span lang="en" class="en-copy">Start with one bánh tráng nướng and one dâu lắc to share. Try the sticky-rice doughnut if you spot it.</span><span class="zh" lang="zh-Hans">建议两人先分吃一份烤米纸和一杯拌草莓。看到糯米油饼也可以尝尝。</span></p>
+</details>
+<details class="market-food-guide"><summary id="day-4-food"><span lang="en" class="en-copy">Da Lat Night Market / 大叻夜市 / Chợ đêm Đà Lạt</span><span class="zh" lang="zh-Hans">Da Lat Night Market / 大叻夜市 / Chợ đêm Đà Lạt</span></summary>
+
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://photo.znews.vn/Uploaded/qhj_pwqvdvicbu/2019_03_21/chensdevour.jpg" alt="Grilled rice paper with egg and toppings" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4><span lang="vi">Bánh tráng nướng</span><span class="zh" lang="zh-Hans">烤米纸</span></h4>
-        <p><span lang="en" class="en-copy">Charcoal-grilled rice paper with egg, scallions, and savoury toppings. Ask for one fresh off the grill.</span><span class="zh" lang="zh-Hans">炭烤米纸，配鸡蛋、葱花和咸香配料。可以点一份现烤的。</span></p>
-        <a href="https://www.google.com/search?tbm=isch&amp;q=B%C3%A1nh+tr%C3%A1ng+n%C6%B0%E1%BB%9Bng+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Bánh tráng nướng on Google Images"><span lang="en" class="en-copy">More photos on Google Images </span><span lang="zh-Hans">在谷歌图片查看更多</span></a>
+        <p><span lang="en" class="en-copy">Grilled with egg and scallions.</span><span lang="zh-Hans" class="zh">加鸡蛋和葱花烤制。</span></p>
+        <a href="https://www.google.com/search?tbm=isch&amp;q=B%C3%A1nh+tr%C3%A1ng+n%C6%B0%E1%BB%9Bng+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Bánh tráng nướng on Google Images"><span lang="en" class="en-copy">More photos </span><span lang="zh-Hans">更多照片</span></a>
       </div>
     </li>
     <li class="market-food">
       <img src="https://photo.znews.vn/Uploaded/qhj_pwqvdvicbu/2019_03_21/ly_0511.jpg" alt="Cup of seasoned strawberries" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4><span lang="vi">Dâu lắc</span><span class="zh" lang="zh-Hans">酸辣拌草莓</span></h4>
-        <p><span lang="en" class="en-copy">Fresh strawberries shaken with sugar and chilli salt or shrimp salt. Sweet, tangy, and a little spicy.</span><span class="zh" lang="zh-Hans">新鲜草莓拌糖和辣椒盐或虾盐，酸甜微辣。</span></p>
-        <a href="https://www.google.com/search?tbm=isch&amp;q=D%C3%A2u+l%E1%BA%AFc+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Dâu lắc on Google Images"><span lang="en" class="en-copy">More photos on Google Images </span><span lang="zh-Hans">在谷歌图片查看更多</span></a>
+        <p><span lang="en" class="en-copy">Strawberries tossed with chilli or shrimp salt.</span><span lang="zh-Hans" class="zh">草莓拌辣椒盐或虾盐。</span></p>
+        <a href="https://www.google.com/search?tbm=isch&amp;q=D%C3%A2u+l%E1%BA%AFc+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Dâu lắc on Google Images"><span lang="en" class="en-copy">More photos </span><span lang="zh-Hans">更多照片</span></a>
       </div>
     </li>
     <li class="market-food">
       <img src="https://photo.znews.vn/Uploaded/qhj_pwqvdvicbu/2019_03_21/truc2407.jpg" alt="Hot soy milk at the night market" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4><span lang="vi">Sữa đậu nành nóng</span><span class="zh" lang="zh-Hans">热豆浆</span></h4>
-        <p><span lang="en" class="en-copy">Hot soy milk for a cool evening. Pair it with bánh su kem, a small cream puff.</span><span class="zh" lang="zh-Hans">天凉时来杯热豆浆，配一个越式小泡芙（bánh su kem）。</span></p>
-        <a href="https://www.google.com/search?tbm=isch&amp;q=S%E1%BB%AFa+%C4%91%E1%BA%ADu+n%C3%A0nh+n%C3%B3ng+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Sữa đậu nành nóng on Google Images"><span lang="en" class="en-copy">More photos on Google Images </span><span lang="zh-Hans">在谷歌图片查看更多</span></a>
+        <p><span lang="en" class="en-copy">Pair with a small cream puff.</span><span lang="zh-Hans" class="zh">可配小奶油泡芙。</span></p>
+        <a href="https://www.google.com/search?tbm=isch&amp;q=S%E1%BB%AFa+%C4%91%E1%BA%ADu+n%C3%A0nh+n%C3%B3ng+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Sữa đậu nành nóng on Google Images"><span lang="en" class="en-copy">More photos </span><span lang="zh-Hans">更多照片</span></a>
       </div>
     </li>
     <li class="market-food">
       <img src="https://photo.znews.vn/Uploaded/qhj_pwqvdvicbu/2019_03_21/hukhafoodaholic.jpg" alt="Small round bánh căn rice cakes" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4><span lang="vi">Bánh căn trứng cút</span><span class="zh" lang="zh-Hans">鹌鹑蛋米饼</span></h4>
-        <p><span lang="en" class="en-copy">Small rice cakes cooked in round moulds with quail eggs and served with dipping sauce.</span><span class="zh" lang="zh-Hans">圆模烤制的鹌鹑蛋米饼，蘸酱吃。</span></p>
-        <a href="https://www.google.com/search?tbm=isch&amp;q=B%C3%A1nh+c%C4%83n+tr%E1%BB%A9ng+c%C3%BAt+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Bánh căn trứng cút on Google Images"><span lang="en" class="en-copy">More photos on Google Images </span><span lang="zh-Hans">在谷歌图片查看更多</span></a>
+        <p><span lang="en" class="en-copy">Quail-egg rice cakes with dipping sauce.</span><span lang="zh-Hans" class="zh">鹌鹑蛋米饼配蘸汁。</span></p>
+        <a href="https://www.google.com/search?tbm=isch&amp;q=B%C3%A1nh+c%C4%83n+tr%E1%BB%A9ng+c%C3%BAt+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Bánh căn trứng cút on Google Images"><span lang="en" class="en-copy">More photos </span><span lang="zh-Hans">更多照片</span></a>
       </div>
     </li>
     <li class="market-food">
       <img src="https://photo.znews.vn/Uploaded/qhj_pwqvdvicbu/2019_03_21/bachua.jpg" alt="A serving of Vietnamese crab soup" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4><span lang="vi">Súp cua</span><span class="zh" lang="zh-Hans">蟹肉羹</span></h4>
-        <p><span lang="en" class="en-copy">Thick, hot crab soup served by the cup or bowl.</span><span class="zh" lang="zh-Hans">热腾腾的浓稠蟹肉羹，可点一杯或一碗。</span></p>
-        <a href="https://www.google.com/search?tbm=isch&amp;q=S%C3%BAp+cua+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Súp cua on Google Images"><span lang="en" class="en-copy">More photos on Google Images </span><span lang="zh-Hans">在谷歌图片查看更多</span></a>
+        <p><span lang="en" class="en-copy">Hot, thick crab soup.</span><span lang="zh-Hans" class="zh">热腾腾的浓蟹汤。</span></p>
+        <a href="https://www.google.com/search?tbm=isch&amp;q=S%C3%BAp+cua+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Súp cua on Google Images"><span lang="en" class="en-copy">More photos </span><span lang="zh-Hans">更多照片</span></a>
       </div>
     </li>
     <li class="market-food">
       <img src="https://danviet.ex-cdn.com/files/f1/2021/4/2/cho-dem-dl12-1617326449562340452078.jpg" alt="Sesame doughnut filled with sticky rice" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4><span lang="vi">Xôi bọc bánh tiêu</span><span class="zh" lang="zh-Hans">糯米夹芝麻油饼</span></h4>
-        <p><span lang="en" class="en-copy">Sticky rice tucked inside a hollow sesame doughnut. Try this if you want something less familiar.</span><span class="zh" lang="zh-Hans">空心芝麻油饼里夹糯米饭，想尝点特别的可以选这个。</span></p>
-        <a href="https://www.google.com/search?tbm=isch&amp;q=X%C3%B4i+b%E1%BB%8Dc+b%C3%A1nh+ti%C3%AAu+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Xôi bọc bánh tiêu on Google Images"><span lang="en" class="en-copy">More photos on Google Images </span><span lang="zh-Hans">在谷歌图片查看更多</span></a>
+        <p><span lang="en" class="en-copy">Sticky rice inside a sesame doughnut.</span><span lang="zh-Hans" class="zh">芝麻油饼夹糯米饭。</span></p>
+        <a href="https://www.google.com/search?tbm=isch&amp;q=X%C3%B4i+b%E1%BB%8Dc+b%C3%A1nh+ti%C3%AAu+ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%C3%A0+L%E1%BA%A1t" target="_blank" rel="noopener" aria-label="See more photos of Xôi bọc bánh tiêu on Google Images"><span lang="en" class="en-copy">More photos </span><span lang="zh-Hans">更多照片</span></a>
       </div>
     </li>
   </ul>
   <p class="market-food-credits"><span lang="en" class="en-copy">Photo sources / </span><span lang="zh-Hans">图片来源</span> <a href="https://znews.vn/dau-lac-sup-cua-va-nhung-mon-ngon-gay-thuong-nho-o-cho-dem-da-lat-post927723.html" target="_blank" rel="noopener">Znews</a><span lang="en" class="en-copy"> and </span><a href="https://danviet.vn/du-lich-da-lat-cho-dem-nhieu-mon-an-hang-qua-hap-dan-20210402084302672-d941764.html" target="_blank" rel="noopener">Dân Việt</a><span lang="en" class="en-copy">.</span></p>
-</aside>
+</details>
   </div>
 </details>
 </section>
@@ -471,7 +461,7 @@
   </summary>
   <div class="day-content">
 <div class="entry"><strong><span lang="en" class="en-copy">Morning</span><span class="zh" lang="zh-Hans">上午</span></strong><span><span lang="en" class="en-copy">Explore Crazy House / 疯狂屋 / Biệt thự Hằng Nga</span><span class="zh" lang="zh-Hans">参观Crazy House / 疯狂屋 / Biệt thự Hằng Nga</span></span></div>
-<div class="entry"><strong><span lang="en" class="en-copy">Morning</span><span class="zh" lang="zh-Hans">上午</span></strong><span><span lang="en" class="en-copy">Hotel check-out</span><span class="zh" lang="zh-Hans">酒店退房</span></span></div>
+<div class="entry"><strong><span lang="en" class="en-copy">Morning</span><span class="zh" lang="zh-Hans">上午</span></strong><span><span lang="en" class="en-copy">Check out</span><span class="zh" lang="zh-Hans">酒店退房</span></span></div>
 <div class="entry"><strong><span lang="en" class="en-copy">Lunch</span><span class="zh" lang="zh-Hans">午餐</span></strong><span><span lang="en" class="en-copy">Gà Nướng – Cơm Lam</span><span class="zh" lang="zh-Hans">越式烤鸡配竹筒饭</span></span></div>
 <div class="entry"><strong><span lang="en" class="en-copy">Afternoon</span><span class="zh" lang="zh-Hans">下午</span></strong><span><span lang="en" class="en-copy">Da Lat Railway Station / 大叻火车站 / Ga Đà Lạt </span><span class="zh" lang="zh-Hans">Da Lat Railway Station / 大叻火车站 / Ga Đà Lạt</span><a class="admission-tag admission-paid" href="https://dalatdiary.com/en/da-lat-railway-station/" target="_blank" rel="noopener"><span lang="en" class="en-copy">Sightseeing ticket at the gate </span><span lang="zh-Hans">现场购买参观票</span></a></span></div>
 <div class="entry"><strong>16:00</strong><span><span lang="en" class="en-copy">Dốc Thị Coffee Shop / Dốc Thị 咖啡馆 / Tiệm Cà Phê Dốc Thị </span><span class="zh" lang="zh-Hans">Dốc Thị Coffee Shop / Dốc Thị 咖啡馆 / Tiệm Cà Phê Dốc Thị</span><a class="admission-tag admission-paid" href="https://langthangdalat.com/dia-diem/tiem-ca-phe-doc-thi/" target="_blank" rel="noopener"><span lang="en" class="en-copy">Entry ticket includes a drink </span><span lang="zh-Hans">门票含饮品</span></a></span></div>
@@ -483,15 +473,14 @@
 <div class="entry"><strong>06:45</strong><span><span lang="en" class="en-copy">Arrive in Da Nang / 岘港 / Đà Nẵng on Day 6 (11h 45m)</span><span class="zh" lang="zh-Hans">第6天抵达Da Nang / 岘港 / Đà Nẵng，全程11小时45分钟</span></span></div>
 <p><span lang="en" class="en-copy">Pickup location — TBC</span><span class="zh" lang="zh-Hans">接人地点待确认</span></p>
 <p><span lang="en" class="en-copy">Overnight on sleeper bus</span><span class="zh" lang="zh-Hans">在卧铺巴士上过夜</span></p>
-<aside class="market-food-guide" aria-labelledby="day-5-photo-guide">
-  <h3 id="day-5-photo-guide"><span class="en-copy" lang="en">Attractions</span><span class="zh" lang="zh-Hans">景点推荐</span></h3>
-  <p><span class="en-copy" lang="en">Start at Crazy House around 08:30. After checkout, pick either the palace or the cathedral before lunch. Ask reception whether sightseeing admission is included with your stay.</span><span class="zh" lang="zh-Hans">建议08:30左右开始游览疯狂屋。退房后，午餐前可选保大夏宫或大叻主教座堂其中一处。请向前台确认住宿是否包含参观门票。</span></p>
+<details class="market-food-guide"><summary id="day-5-photo-guide"><span class="en-copy" lang="en">Attractions</span><span class="zh" lang="zh-Hans">景点推荐</span></summary>
+  <p><span lang="en" class="en-copy">Start around 08:30. Ask if your stay includes admission.</span><span lang="zh-Hans" class="zh">约08:30开始，确认住宿是否含门票。</span></p>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Crazy_House_in_Da_Lat_-_panoramio.jpg/960px-Crazy_House_in_Da_Lat_-_panoramio.jpg" alt="Crazy House tree houses &amp; garden / 疯狂屋树屋与花园 / Biệt thự Hằng Nga" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>Crazy House tree houses &amp; garden / 疯狂屋树屋与花园 / Biệt thự Hằng Nga</h4>
-        <p><span class="en-copy" lang="en">Cross the elevated walkways for rooftop views, then look for the spiderweb details in the garden. Ask reception which themed rooms are open to visitors.</span><span class="zh" lang="zh-Hans">走过高架步道欣赏屋顶景色，再到花园找蜘蛛网造型。可向前台询问哪些主题客房开放参观。</span></p>
+        <p><span lang="en" class="en-copy">Rooftop walks, garden spiderwebs and open themed rooms.</span><span lang="zh-Hans" class="zh">看屋顶步道、花园蜘蛛网和开放的主题客房。</span></p>
         <a href="https://commons.wikimedia.org/wiki/File:Crazy_House_in_Da_Lat_-_panoramio.jpg" target="_blank" rel="noopener">Michael Karavanov · CC BY-SA 3.0</a>
       </div>
     </li>
@@ -499,7 +488,7 @@
       <img src="https://crazyhouse.vn/uploads/thuy-cung-tang-2/20210123-134510.jpg" alt="Aquarium Room / 海洋展厅 / Phòng Thủy Cung" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>Aquarium Room / 海洋展厅 / Phòng Thủy Cung</h4>
-        <p><span class="en-copy" lang="en">Look for the sea-creature murals and the lower level designed to feel like the ocean floor.</span><span class="zh" lang="zh-Hans">看看海洋生物壁画，再走到底层，感受身处海底的设计。</span></p>
+        <p><span lang="en" class="en-copy">Sea-creature murals and an ocean-floor room.</span><span lang="zh-Hans" class="zh">看海洋生物壁画和海底展厅。</span></p>
         <a href="https://crazyhouse.vn/en/qr-thuy-cung-phong-trung-bay" target="_blank" rel="noopener">Crazy House</a>
       </div>
     </li>
@@ -507,7 +496,7 @@
       <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Bao_Dai%27s_Summer_Palace_01.jpg" alt="Bao Dai’s Summer Palace / 保大夏宫 / Dinh III Bảo Đại" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>Bao Dai’s Summer Palace / 保大夏宫 / Dinh III Bảo Đại</h4>
-        <p><span class="en-copy" lang="en">If you have time before lunch, explore the former royal residence and gardens. Admission ticket needed.</span><span class="zh" lang="zh-Hans">如果午餐前时间充裕，可以参观昔日的皇家住所和花园。需门票。</span></p>
+        <p><span lang="en" class="en-copy">Ticket required. Tour the residence and gardens.</span><span lang="zh-Hans" class="zh">需门票。参观旧居和花园。</span></p>
         <a href="https://commons.wikimedia.org/wiki/File:Bao_Dai%27s_Summer_Palace_01.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>
       </div>
     </li>
@@ -515,27 +504,26 @@
       <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Cathedral_of_Da_Lat_01.JPG" alt="Da Lat Cathedral / 大叻主教座堂 / Nhà thờ Con Gà" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>Da Lat Cathedral / 大叻主教座堂 / Nhà thờ Con Gà</h4>
-        <p><span class="en-copy" lang="en">Choose this for a shorter stop. See the pink exterior and look for the rooster on the bell tower.</span><span class="zh" lang="zh-Hans">时间较紧时可以选这里。看看粉色外墙，找找钟楼顶端的公鸡雕像。</span></p>
+        <p><span lang="en" class="en-copy">Pink exterior and bell-tower rooster.</span><span lang="zh-Hans" class="zh">看粉色外墙和钟楼公鸡。</span></p>
         <a href="https://commons.wikimedia.org/wiki/File:Cathedral_of_Da_Lat_01.JPG" target="_blank" rel="noopener">Diane Selwyn · public domain</a>
       </div>
     </li>
   </ul>
-</aside>
-<aside class="market-food-guide" aria-labelledby="day-5-food">
-  <h3 id="day-5-food"><span class="en-copy" lang="en">Food recommendations</span><span class="zh" lang="zh-Hans">美食推荐</span></h3>
+</details>
+<details class="market-food-guide"><summary id="day-5-food"><span class="en-copy" lang="en">Food</span><span class="zh" lang="zh-Hans">美食</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://images.vietnam.travel/inline-images/Best%20street%20food%20Dalat-5.jpg" alt="Quail-egg rice cakes cooked in round moulds" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4><span class="en-copy" lang="en">Breakfast</span><span class="zh" lang="zh-Hans">早餐</span></h4>
         <p><strong>Quail-egg rice cakes / 鹌鹑蛋米饼 / Bánh căn trứng cút</strong></p>
-        <p><span class="en-copy" lang="en">Try Bánh Căn Nhà Chung (1 Nhà Chung) before Crazy House. Order the quail-egg cakes with the dipping broth.</span><span class="zh" lang="zh-Hans">去疯狂屋前，可到 Bánh Căn Nhà Chung（1 Nhà Chung）吃鹌鹑蛋米饼，搭配蘸汁。</span></p>
+        <p><span lang="en" class="en-copy">Try Bánh Căn Nhà Chung (1 Nhà Chung).</span><span lang="zh-Hans" class="zh">可去 Bánh Căn Nhà Chung（1 Nhà Chung）。</span></p>
         <a href="https://www.vietnamcoracle.com/dalat-food-guide/" target="_blank" rel="noopener"><span class="en-copy" lang="en">Food guide</span><span class="zh" lang="zh-Hans">美食指南</span></a>
       </div>
       <img src="https://www.expatolife.com/wp-content/uploads/2020/08/Banh-mi-xiu-mai.jpg" alt="Meatball baguette / 越式肉丸法棍 / Bánh mì xíu mại" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <p><strong>Meatball baguette / 越式肉丸法棍 / Bánh mì xíu mại</strong></p>
-        <p><span class="en-copy" lang="en">Dip pieces of crispy baguette into a warm bowl of pork meatballs and broth. A good alternative to rice cakes before Crazy House.</span><span class="zh" lang="zh-Hans">掰开酥脆的法棍，蘸着热腾腾的猪肉丸汤吃。去疯狂屋前，也可以选这道早餐。</span></p>
+        <p><span lang="en" class="en-copy">Dip the baguette in hot meatball broth.</span><span lang="zh-Hans" class="zh">用法棍蘸热肉丸汤。</span></p>
       </div>
     </li>
     <li class="market-food">
@@ -543,13 +531,13 @@
       <div class="market-food-copy">
         <h4><span class="en-copy" lang="en">Lunch</span><span class="zh" lang="zh-Hans">午餐</span></h4>
         <p><strong>Grilled chicken and bamboo rice / 烤鸡配竹筒饭 / Gà nướng – cơm lam</strong></p>
-        <p><span class="en-copy" lang="en">Keep the grilled chicken and bamboo sticky rice in your plan. Share a portion after the morning attractions, before heading to the railway station.</span><span class="zh" lang="zh-Hans">保留原计划中的烤鸡配竹筒糯米饭。上午游览结束后，两人分着吃，再前往火车站。</span></p>
+        <p><span lang="en" class="en-copy">Share before the railway station.</span><span lang="zh-Hans" class="zh">去火车站前可分着吃。</span></p>
         <a href="https://heritagevietnamairlines.com/wp-content/uploads/2025/10/HGLamDong.1015.Eng_.pdf#page=14" target="_blank" rel="noopener"><span class="en-copy" lang="en">Food guide</span><span class="zh" lang="zh-Hans">美食指南</span></a>
       </div>
       <img src="https://www.expatolife.com/wp-content/uploads/2020/08/banh-uot-long-ga.jpg" alt="Steamed rice sheets with chicken / 鸡肉鸡杂蒸米皮 / Bánh ướt lòng gà" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <p><strong>Steamed rice sheets with chicken / 鸡肉鸡杂蒸米皮 / Bánh ướt lòng gà</strong></p>
-        <p><span class="en-copy" lang="en">Soft rice sheets with shredded chicken, herbs, and tangy fish sauce. Ask whether the serving includes chicken offal.</span><span class="zh" lang="zh-Hans">软滑米皮配手撕鸡、香草和酸甜鱼露。点餐时可以询问是否含鸡杂。</span></p>
+        <p><span lang="en" class="en-copy">Ask if it contains chicken offal.</span><span lang="zh-Hans" class="zh">可询问是否含鸡杂。</span></p>
       </div>
     </li>
     <li class="market-food">
@@ -557,18 +545,18 @@
       <div class="market-food-copy">
         <h4><span class="en-copy" lang="en">Early dinner</span><span class="zh" lang="zh-Hans">提早吃晚餐</span></h4>
         <p><strong>Chicken and herb hotpot / 香草鸡肉火锅 / Lẩu gà lá é</strong></p>
-        <p><span class="en-copy" lang="en">Share a small hotpot if you have time after Dốc Thị. If the afternoon runs late, pick up bánh mì xíu mại (bread with meatballs) and prioritise the 18:00 bus pickup.</span><span class="zh" lang="zh-Hans">离开 Dốc Thị 咖啡馆后，如果时间充裕，可以两人分一份小锅香草鸡肉火锅。若下午行程延误，可改吃肉丸法棍（bánh mì xíu mại），优先赶上18:00的巴士接送。</span></p>
+        <p><span lang="en" class="en-copy">Short on time? Grab a bánh mì before the 18:00 pickup.</span><span lang="zh-Hans" class="zh">赶时间可外带法棍，18:00前上车。</span></p>
         <a href="https://www.vietnamcoracle.com/dalat-food-guide/" target="_blank" rel="noopener"><span class="en-copy" lang="en">Food guide</span><span class="zh" lang="zh-Hans">美食指南</span></a>
       </div>
       <img src="https://www.expatolife.com/wp-content/uploads/2020/08/nem-nuong-Dalat-Vietnam.jpg" alt="Grilled pork rolls / 越式烤猪肉卷 / Nem nướng" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <p><strong>Grilled pork rolls / 越式烤猪肉卷 / Nem nướng</strong></p>
-        <p><span class="en-copy" lang="en">Wrap grilled pork, herbs, and crunchy rice paper together. A lighter sit-down option if you want to skip the hotpot before the bus.</span><span class="zh" lang="zh-Hans">把烤猪肉、香草和脆米纸卷起来吃。赶巴士前想吃得轻松一点，可以选这道。</span></p>
+        <p><span lang="en" class="en-copy">A lighter option before the bus.</span><span lang="zh-Hans" class="zh">上车前的清淡选择。</span></p>
       </div>
     </li>
   </ul>
   <p class="market-food-credits"><span class="en-copy" lang="en">Photos: </span><span lang="zh-Hans">图片来源：</span><a href="https://www.expatolife.com/places-to-eat-da-lat-food-vietnam/" target="_blank" rel="noopener">Expatolife</a></p>
-</aside>
+</details>
   </div>
 </details>
 </section>
@@ -582,7 +570,7 @@
   </summary>
   <div class="day-content">
 <h3>Grand Tourane Hotel Danang / 岘港格兰德图兰酒店 / Khách sạn Grand Tourane Đà Nẵng</h3>
-<p><span lang="en" class="en-copy">Booked through Trip.com  /  Check-in Day 6  /  Check-out Day 7  /  1 night</span><span class="zh" lang="zh-Hans">通过 Trip.com 预订 · 第6天入住 · 第7天退房 · 1晚</span></p>
+<p><span lang="en" class="en-copy">Via Trip.com  /  Check-in Day 6  /  Check-out Day 7  /  1 night</span><span class="zh" lang="zh-Hans">通过 Trip.com 预订 · 第6天入住 · 第7天退房 · 1晚</span></p>
 <div class="entry"><strong>06:45</strong><span><span lang="en" class="en-copy">Arrive in Da Nang / 岘港 / Đà Nẵng</span><span class="zh" lang="zh-Hans">抵达Da Nang / 岘港 / Đà Nẵng</span></span></div>
 <div class="entry"><strong>07:15</strong><span><span lang="en" class="en-copy">Grab to Grand Tourane Hotel Danang / 岘港格兰德图兰酒店 / Khách sạn Grand Tourane Đà Nẵng</span><span class="zh" lang="zh-Hans">搭乘 Grab 前往 Grand Tourane Hotel Danang / 岘港格兰德图兰酒店 / Khách sạn Grand Tourane Đà Nẵng</span></span></div>
 <div class="entry"><strong>07:30</strong><span><span lang="en" class="en-copy">Luggage drop-off and breakfast</span><span class="zh" lang="zh-Hans">寄存行李并吃早餐</span></span></div>
@@ -590,16 +578,15 @@
 <div class="entry"><strong>09:00</strong><span><span lang="en" class="en-copy">Arrive at Ba Na Hills / 巴拿山 / Bà Nà Hills</span><span class="zh" lang="zh-Hans">抵达Ba Na Hills / 巴拿山 / Bà Nà Hills</span></span></div>
 <div class="entry"><strong>09:00–17:00</strong><span><span lang="en" class="en-copy">Ba Na Hills / 巴拿山 / Bà Nà Hills sightseeing </span><span class="zh" lang="zh-Hans">游览Ba Na Hills / 巴拿山 / Bà Nà Hills</span><a class="admission-tag admission-paid" href="https://www.klook.com/en-MY/activity/13283-ba-na-hills-ticket-da-nang/" target="_blank" rel="noopener"><span lang="en" class="en-copy">Admission + round-trip cable car </span><span lang="zh-Hans">门票＋往返缆车</span></a></span></div>
 <div class="entry"><strong>17:15</strong><span><span lang="en" class="en-copy">Depart Ba Na Hills / 巴拿山 / Bà Nà Hills</span><span class="zh" lang="zh-Hans">离开Ba Na Hills / 巴拿山 / Bà Nà Hills</span></span></div>
-<div class="entry"><strong>18:15</strong><span><span lang="en" class="en-copy">Hotel check-in</span><span class="zh" lang="zh-Hans">酒店入住</span></span></div>
+<div class="entry"><strong>18:15</strong><span><span lang="en" class="en-copy">Check in</span><span class="zh" lang="zh-Hans">酒店入住</span></span></div>
 <div class="entry"><strong><span lang="en" class="en-copy">Evening</span><span class="zh" lang="zh-Hans">晚上</span></strong><span><span lang="en" class="en-copy">Dinner and rest</span><span class="zh" lang="zh-Hans">晚餐及休息</span></span></div>
-<aside class="market-food-guide" aria-labelledby="day-6-attractions">
-  <h3 id="day-6-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></h3>
+<details class="market-food-guide"><summary id="day-6-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://sun-ecommerce-cdn.azureedge.net/ecommerce/service-sites/asset/SunWorldBaNaHill/google-doc/post_id_31207/AD_4nXdt2AxeSg2bmvffc17T--QHnMLW3nEM_5LgdYLr0uGXgDpLLU1iL2rZ1wnHfxatrbDi9i2Ta4CdiCanQXTlWNCGy5AAd-Fgh_rz7RuTVSyP2jjMXfnpfgRN_2e8z_mSkFW9VgqiMul_cYBy5s8qi0iaghX68-XN_viXghGbFVPL-tWbGsY-%3Ds2048.webp" alt="Golden Bridge &amp; flower gardens / 金桥与爱情花园 / Cầu Vàng và Vườn hoa Le Jardin D’Amour" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>Golden Bridge &amp; flower gardens / 金桥与爱情花园 / Cầu Vàng và Vườn hoa Le Jardin D’Amour</h4>
-        <p><span lang="en" class="en-copy">Take the cable car up and go straight to the Golden Bridge in the morning. If visibility is good, take photos at the stone hands, then explore the nearby flower gardens.</span><span lang="zh-Hans" class="zh">上午乘缆车上山后先去金桥。能见度好时，在巨手旁拍照，再逛附近的爱情花园。</span></p>
+        <p><span lang="en" class="en-copy">Cable car, then Golden Bridge and gardens in clear weather.</span><span lang="zh-Hans" class="zh">乘缆车上山，天气好就逛金桥和花园。</span></p>
         <a href="https://sunworld.vn/en/banahills/sunworld-news/seven-consecutive-years-at-the-top-in-asia-how-sun-world-ba-na-hills-keeps-reinventing-the-experience-to-captivate-countless-visitors-31207" target="_blank" rel="noopener">Sun World</a>
       </div>
     </li>
@@ -607,7 +594,7 @@
       <img src="https://sun-ecommerce-cdn.azureedge.net/ecommerce/service-sites/asset/SunWorldBaNaHill/google-doc/post_id_31207/AD_4nXchDrlTkMb1Z5xeY4C8vGTDk0SKK5iV56YzPGJihlAbQWJKTW4n5y-uoexTPTCoTMJM6dGTvtd7MPMe2wXCbnZhMyKcXMHpl-yjDOkuKXeOpYSXtSyjG2JndkVCYp8EHHhQPm1MUHovg_Yf6W5mynzVwgYR5tSNGAJvC9KjKLZV0mL1P4Ns%3Ds2048.webp" alt="French Village / 法国村 / Làng Pháp" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>French Village / 法国村 / Làng Pháp</h4>
-        <p><span lang="en" class="en-copy">Explore the cobbled lanes, main square, and cathedral façades around lunch. If you have time afterwards, walk through Eclipse Square towards Moon Castle.</span><span lang="zh-Hans" class="zh">午餐前后逛法国村的石板路、主广场和教堂外观。有时间的话，再经日月广场前往月亮城堡。</span></p>
+        <p><span lang="en" class="en-copy">Main square and cathedral. Moon Castle if time allows.</span><span lang="zh-Hans" class="zh">逛广场和教堂，时间够再去月亮城堡。</span></p>
         <a href="https://sunworld.vn/en/banahills/sunworld-news/seven-consecutive-years-at-the-top-in-asia-how-sun-world-ba-na-hills-keeps-reinventing-the-experience-to-captivate-countless-visitors-31207" target="_blank" rel="noopener">Sun World</a>
       </div>
     </li>
@@ -615,27 +602,26 @@
       <img src="https://sun-ecommerce-cdn.azureedge.net/ecommerce/service-sites/asset/SunWorldBaNaHill/google-doc/post_id_31207/AD_4nXf1V_3AyBBBaQMSESISc2tBRp3fE5AsNhsG5aL5Yo6NXPiz-4xO0-C0R941uwRS4n7L4Q3E3uthQv6B8eRv_9ZgHW_5ht8TcC3bmj7K3qtCJpUNAwV9Xfkd8FfLRJXUCAItabH-DMjYHxabInLWUKrDv5Bj2taveSyzSpApZqfRQ9uFNioQ%3Ds2048.webp" alt="Fantasy Park / 梦幻乐园 / Công viên Fantasy Park" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>Fantasy Park / 梦幻乐园 / Công viên Fantasy Park</h4>
-        <p><span lang="en" class="en-copy">Save this indoor stop for the afternoon or a foggy spell. Standard admission covers the main areas above. The Alpine Coaster and some games cost extra. Leave time for the cable car down before your 17:15 departure.</span><span lang="zh-Hans" class="zh">下午或起雾时可来这个室内乐园。标准门票涵盖上述主要区域，高山滑车和部分游戏另收费。17:15出发前，记得预留排队和下山缆车时间。</span></p>
+        <p><span lang="en" class="en-copy">Indoor stop. Coaster and some games cost extra. Descend before 17:15.</span><span lang="zh-Hans" class="zh">室内景点。滑车和部分游戏另收费，17:15前下山。</span></p>
         <a href="https://sunworld.vn/en/banahills/sunworld-news/seven-consecutive-years-at-the-top-in-asia-how-sun-world-ba-na-hills-keeps-reinventing-the-experience-to-captivate-countless-visitors-31207" target="_blank" rel="noopener">Sun World</a>
       </div>
     </li>
   </ul>
-</aside>
-<aside class="market-food-guide" aria-labelledby="day-6-food">
-  <h3 id="day-6-food"><span lang="en" class="en-copy">Food recommendations</span><span lang="zh-Hans" class="zh">美食推荐</span></h3>
+</details>
+<details class="market-food-guide"><summary id="day-6-food"><span lang="en" class="en-copy">Food</span><span lang="zh-Hans" class="zh">美食</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://danangfantasticity.com/wp-content/uploads/2024/04/mi-quang-quang-noodles-am-thuc-danang.jpg" alt="Quang noodles / 广南米粉 / Mì Quảng" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Breakfast</span><span lang="zh-Hans" class="zh">早餐</span></h4>
         <p><strong>Quang noodles / 广南米粉 / Mì Quảng</strong></p>
-        <p><span lang="en" class="en-copy">Try chicken or shrimp Quang noodles near Grand Tourane after dropping your bags. If the 08:00 pickup is tight, grab a bánh mì and Vietnamese coffee to go.</span><span lang="zh-Hans" class="zh">寄存行李后，可在 Grand Tourane 酒店附近吃鸡肉或虾仁广南米粉。如果赶08:00的车，可外带越式法棍和咖啡。</span></p>
+        <p><span lang="en" class="en-copy">Chicken or shrimp. If rushed, grab bánh mì before 08:00.</span><span lang="zh-Hans" class="zh">可选鸡肉或虾。赶时间可在08:00前买法棍。</span></p>
         <a href="https://danangfantasticity.com/en/how-to-indulge-your-passion-for-food" target="_blank" rel="noopener">Da Nang Tourism</a>
       </div>
       <img src="https://danangfantasticity.com/wp-content/uploads/2024/10/bun-cha-ca-da-nang-011-1024x683.jpg" alt="Fish-cake noodle soup / 鱼饼米线汤 / Bún chả cá" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <p><strong>Fish-cake noodle soup / 鱼饼米线汤 / Bún chả cá</strong></p>
-        <p><span class="en-copy" lang="en">If you have time for a bowl before pickup, try Da Nang’s fish-cake soup with rice noodles, herbs, and a light fish broth.</span><span class="zh" lang="zh-Hans">如果接车前有时间，可试试岘港特色鱼饼米线汤，搭配香草和清鲜鱼汤。</span></p>
+
         <a href="https://danangfantasticity.com/en/enjoy-da-nangs-most-famous-noodle-dishes" target="_blank" rel="noopener">Da Nang Tourism</a>
       </div>
     </li>
@@ -644,13 +630,13 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Lunch</span><span lang="zh-Hans" class="zh">午餐</span></h4>
         <p><strong>Four Seasons buffet / 四季自助餐 / Buffet Bốn Mùa</strong></p>
-        <p><span lang="en" class="en-copy">Choose the Four Seasons buffet if you want a sit-down lunch on the mountain. Check that your package includes it or buy it separately. For a lighter meal, order à la carte in the French Village.</span><span lang="zh-Hans" class="zh">想在山上坐下来吃午餐，可选四季自助餐。确认套票是否包含餐券，也可单独购买。想吃得简单些，可在法国村单点。</span></p>
+        <p><span lang="en" class="en-copy">Check buffet coverage, or order à la carte in the French Village.</span><span lang="zh-Hans" class="zh">确认套票是否含自助餐，也可在法国村单点。</span></p>
         <a href="https://sunworld.vn/en/banahills/vouchers/ve-ba-na-hills-buffethtml" target="_blank" rel="noopener">Sun World</a>
       </div>
       <img src="https://sun-ecommerce-cdn.azureedge.net/ecommerce/service-sites/asset/SunWorldBaNaHill/google-doc/post_id_40661/AIpPl2CVLpp5ZguK2GXrPONgvHNBj26ClHMwwBumezu-nUD3Gielhx-4MLlylLqupiBefoN7Yu-oHbyE4O33WoeO3OxjWVBevUAXSXvC7TPA6mlX6T8Ve616QPH1y2ilSQwmX7p-D6aGk-th4Nxgn9sCISQGSrqZMJbucsPf5ZRH5zIl8q2j47FL%3Ds2048.webp" alt="French pastries at Eric Kayser / Eric Kayser 法式点心 / Bánh ngọt Pháp tại Eric Kayser" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <p><strong>French pastries at Eric Kayser / Eric Kayser 法式点心 / Bánh ngọt Pháp tại Eric Kayser</strong></p>
-        <p><span class="en-copy" lang="en">For a light bite between stops, have a croissant or pain au chocolat with coffee at Eric Kayser in the French Village. Save this for an afternoon snack if you choose the buffet.</span><span class="zh" lang="zh-Hans">想在景点之间吃点简单的，可到法国村的 Eric Kayser 点可颂或巧克力酥卷配咖啡。如果午餐吃自助餐，也可以把它留作下午茶。</span></p>
+        <p><span lang="en" class="en-copy">Croissant or pain au chocolat at Eric Kayser.</span><span lang="zh-Hans" class="zh">到 Eric Kayser 吃可颂或巧克力酥。</span></p>
         <a href="https://sunworld.vn/en/banahills/sunworld-news/celebrate-a-european-style-christmas-at-ba-na-hills-step-into-a-fairy-tale-town-and-enjoy-a-five-star-getaway-40661" target="_blank" rel="noopener">Sun World</a>
       </div>
     </li>
@@ -659,18 +645,18 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Dinner</span><span lang="zh-Hans" class="zh">晚餐</span></h4>
         <p><strong>Seafood near My Khe Beach / 美溪海滩附近海鲜 / Hải sản gần biển Mỹ Khê</strong></p>
-        <p><span lang="en" class="en-copy">After checking in, share grilled squid or prawns near My Khe Beach. For a lighter local dinner, try bánh tráng cuốn thịt heo, pork and herbs wrapped in rice paper.</span><span lang="zh-Hans" class="zh">入住后，可在美溪海滩附近分吃烤鱿鱼或烤虾。想吃清淡一点，可以试试越式猪肉米纸卷（bánh tráng cuốn thịt heo）。</span></p>
+        <p><span lang="en" class="en-copy">Grilled squid or prawns. Lighter option: pork rice-paper rolls.</span><span lang="zh-Hans" class="zh">烤鱿鱼或虾。想吃清淡些可选猪肉米纸卷。</span></p>
         <a href="https://danangfantasticity.com/en/how-to-indulge-your-passion-for-food" target="_blank" rel="noopener">Da Nang Tourism</a>
       </div>
       <img src="https://danangfantasticity.com/wp-content/uploads/2024/04/am-thuc-da-nang-crispy-vietnamese-pancake-banh-xeo-01.jpg" alt="Crispy Vietnamese pancake / 越式脆煎饼 / Bánh xèo" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <p><strong>Crispy Vietnamese pancake / 越式脆煎饼 / Bánh xèo</strong></p>
-        <p><span class="en-copy" lang="en">Share a crispy shrimp-and-pork pancake after hotel check-in. Wrap pieces in rice paper with herbs and dip them in sauce.</span><span class="zh" lang="zh-Hans">入住后，两人可分吃一份虾肉脆煎饼。用米纸包上煎饼和香草，再蘸酱吃。</span></p>
+
         <a href="https://danangfantasticity.com/en/how-to-indulge-your-passion-for-food" target="_blank" rel="noopener">Da Nang Tourism</a>
       </div>
     </li>
   </ul>
-</aside>
+</details>
   </div>
 </details>
 </section>
@@ -687,36 +673,34 @@
 <div class="entry"><strong><span lang="en" class="en-copy">Daytime</span><span class="zh" lang="zh-Hans">白天</span></strong><span><span lang="en" class="en-copy">Da Nang / 岘港 / Đà Nẵng city sightseeing</span><span class="zh" lang="zh-Hans">Da Nang / 岘港 / Đà Nẵng市区观光</span></span></div>
 <div class="entry"><strong>16:00</strong><span><span lang="en" class="en-copy">Arrive at airport</span><span class="zh" lang="zh-Hans">抵达机场</span></span></div>
 <h3><span lang="en" class="en-copy">Domestic Flight</span><span class="zh" lang="zh-Hans">越南国内航班</span></h3>
-<p><span lang="en" class="en-copy">Booked through Trip.com</span><span class="zh" lang="zh-Hans">通过 Trip.com 预订</span></p>
+<p><span lang="en" class="en-copy">Via Trip.com</span><span class="zh" lang="zh-Hans">通过 Trip.com 预订</span></p>
 <div class="entry"><strong>18:05</strong><span><span lang="en" class="en-copy">Depart Da Nang / 岘港 / Đà Nẵng on Day 7</span><span class="zh" lang="zh-Hans">第7天从Da Nang / 岘港 / Đà Nẵng起飞</span></span></div>
 <div class="entry"><strong>19:30</strong><span><span lang="en" class="en-copy">Arrive in Hanoi / 河内 / Hà Nội on Day 7 (1h 25m)</span><span class="zh" lang="zh-Hans">第7天抵达Hanoi / 河内 / Hà Nội，飞行1小时25分钟</span></span></div>
 <p><span lang="en" class="en-copy">Departure — Da Nang International Airport / 岘港国际机场 / Sân bay quốc tế Đà Nẵng</span><span class="zh" lang="zh-Hans">出发：Da Nang International Airport / 岘港国际机场 / Sân bay quốc tế Đà Nẵng</span></p>
 <p><span lang="en" class="en-copy">Arrival — Noi Bai International Airport / 内排国际机场 / Sân bay quốc tế Nội Bài</span><span class="zh" lang="zh-Hans">抵达：Noi Bai International Airport / 内排国际机场 / Sân bay quốc tế Nội Bài</span></p>
 <p><span lang="en" class="en-copy">Transfer — Grab to Ann La House / Ann La 之家</span><span class="zh" lang="zh-Hans">搭乘 Grab 前往 Ann La House / Ann La 之家</span></p>
 <h3>Ann La House / Ann La 之家</h3>
-<p><span lang="en" class="en-copy">Booked through Trip.com  /  Check-in Day 7  /  Check-out Day 8  /  1 night</span><span class="zh" lang="zh-Hans">通过 Trip.com 预订 · 第7天入住 · 第8天退房 · 1晚</span></p>
-<aside class="market-food-guide" aria-labelledby="day-7-attractions">
-  <h3 id="day-7-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></h3>
+<p><span lang="en" class="en-copy">Via Trip.com  /  Check-in Day 7  /  Check-out Day 8  /  1 night</span><span class="zh" lang="zh-Hans">通过 Trip.com 预订 · 第7天入住 · 第8天退房 · 1晚</span></p>
+<details class="market-food-guide"><summary id="day-7-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://danangfantasticity.com/wp-content/uploads/2024/03/chiem-nguong-bien-my-khe-1-trong-10-bai-bien-dep-nhat-chau-a-01.jpg" alt="My Khe Beach" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>My Khe Beach / 美溪海滩 / Biển Mỹ Khê</h4>
-        <p><span lang="en" class="en-copy">Fit in a short seafront walk before or around checkout. If you prefer indoor browsing, swap it for Han Market and keep the 16:00 airport arrival.</span><span lang="zh-Hans" class="zh">退房前后可在海边散步。想在室内逛，就改去韩市场，仍按计划16:00到机场。</span></p>
+        <p><span lang="en" class="en-copy">Beach walk or Han Market. Airport by 16:00.</span><span lang="zh-Hans" class="zh">海边散步或逛韩市场，16:00前到机场。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://danangfantasticity.com/en/discovery/my-khe-beach-one-of-the-ten-most-beautiful-beaches-in-asia" target="_blank" rel="noopener">Da Nang Tourism</a></p>
       </div>
     </li>
   </ul>
-</aside>
-<aside class="market-food-guide" aria-labelledby="day-7-meal-guide">
-  <h3 id="day-7-meal-guide"><span lang="en" class="en-copy">Food recommendations</span><span lang="zh-Hans" class="zh">美食推荐</span></h3>
+</details>
+<details class="market-food-guide"><summary id="day-7-meal-guide"><span lang="en" class="en-copy">Food</span><span lang="zh-Hans" class="zh">美食</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://danangfantasticity.com/wp-content/uploads/2024/10/bun-cha-ca-da-nang-011-1024x683.jpg" alt="Da Nang fish cake noodle soup" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Breakfast</span><span lang="zh-Hans" class="zh">早餐</span></h4>
         <p><strong>Fish cake noodles / 鱼饼米线 / Bún chả cá</strong></p>
-        <p><span lang="en" class="en-copy">Try a bowl of fish cake noodles, or choose coffee and a quick baguette if you want more time by the beach.</span><span lang="zh-Hans" class="zh">可吃一碗鱼饼米线。想多留些时间在海边，就选咖啡和法棍。</span></p>
+        <p><span lang="en" class="en-copy">Or grab a baguette and coffee.</span><span lang="zh-Hans" class="zh">也可外带法棍和咖啡。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://danangfantasticity.com/en/how-to-indulge-your-passion-for-food" target="_blank" rel="noopener">Da Nang Tourism</a></p>
       </div>
     </li>
@@ -724,7 +708,7 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Lunch</span><span lang="zh-Hans" class="zh">午餐</span></h4>
         <p><strong>Quang noodles / 广南米粉 / Mì Quảng</strong></p>
-        <p><span lang="en" class="en-copy">Have shrimp or chicken Quang noodles, or share pork and herbs wrapped in rice paper before heading to the airport.</span><span lang="zh-Hans" class="zh">去机场前，可吃虾仁或鸡肉广南米粉，也可分吃猪肉香草米纸卷。</span></p>
+        <p><span lang="en" class="en-copy">Chicken, shrimp or pork rice-paper rolls.</span><span lang="zh-Hans" class="zh">可选鸡肉或虾米粉，也可吃猪肉米纸卷。</span></p>
       </div>
     </li>
     <li class="market-food">
@@ -732,12 +716,12 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Dinner</span><span lang="zh-Hans" class="zh">晚餐</span></h4>
         <p><strong>Beef or chicken phở / 牛肉或鸡肉河粉 / Phở bò hoặc phở gà</strong></p>
-        <p><span lang="en" class="en-copy">Eat a quick airport meal if hungry, or have phở near the Hanoi stay after arrival if a shop is still open.</span><span lang="zh-Hans" class="zh">饿了就在机场简单吃，抵达河内后若住宿附近还有店营业，也可吃一碗河粉。</span></p>
+        <p><span lang="en" class="en-copy">Phở after landing, or a quick airport meal.</span><span lang="zh-Hans" class="zh">抵达后吃河粉，也可在机场简单吃。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://vietnam.travel/places-to-go/northern-vietnam/ha-noi" target="_blank" rel="noopener">Vietnam Tourism</a></p>
       </div>
     </li>
   </ul>
-</aside>
+</details>
   </div>
 </details>
 </section>
@@ -755,20 +739,19 @@
 <div class="entry"><strong><span lang="en" class="en-copy">Evening</span><span class="zh" lang="zh-Hans">晚上</span></strong><span><span lang="en" class="en-copy">Dinner</span><span class="zh" lang="zh-Hans">晚餐</span></span></div>
 <div class="entry"><strong><span lang="en" class="en-copy">Before 22:15</span><span class="zh" lang="zh-Hans">22:15前</span></strong><span><span lang="en" class="en-copy">Return to Ann La House / Ann La 之家</span><span class="zh" lang="zh-Hans">返回 Ann La House / Ann La 之家</span></span></div>
 <h3><span lang="en" class="en-copy">HK Busline Sleeper Bus</span><span class="zh" lang="zh-Hans">HK Busline 卧铺巴士</span></h3>
-<p><span lang="en" class="en-copy">Booked through Klook</span><span class="zh" lang="zh-Hans">通过 Klook 预订</span></p>
+<p><span lang="en" class="en-copy">Via Klook</span><span class="zh" lang="zh-Hans">通过 Klook 预订</span></p>
 <div class="entry"><strong>22:15</strong><span><span lang="en" class="en-copy">Depart Hanoi / 河内 / Hà Nội on Day 8</span><span class="zh" lang="zh-Hans">第8天从Hanoi / 河内 / Hà Nội出发</span></span></div>
 <div class="entry"><strong>06:00</strong><span><span lang="en" class="en-copy">Arrive in Sapa / 沙坝 / Sa Pa on Day 9 (7h 45m)</span><span class="zh" lang="zh-Hans">第9天抵达Sapa / 沙坝 / Sa Pa，全程7小时45分钟</span></span></div>
 <p><span lang="en" class="en-copy">Pickup point — Ann La House / Ann La 之家</span><span class="zh" lang="zh-Hans">接人地点：Ann La House / Ann La 之家</span></p>
 <p><span lang="en" class="en-copy">Arrangement — Wait at hotel</span><span class="zh" lang="zh-Hans">在酒店等候接车</span></p>
 <p><span lang="en" class="en-copy">Overnight on sleeper bus</span><span class="zh" lang="zh-Hans">在卧铺巴士上过夜</span></p>
-<aside class="market-food-guide" aria-labelledby="day-8-attractions">
-  <h3 id="day-8-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></h3>
+<details class="market-food-guide"><summary id="day-8-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://images.vietnam.travel/inline-images/Attractions%20Hanoi%20Vietnam%20Tourism-3_0.jpg" alt="Hoàn Kiếm Lake" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>Hoàn Kiếm Lake &amp; Ngọc Sơn Temple / 还剑湖与玉山祠 / Hồ Hoàn Kiếm và Đền Ngọc Sơn</h4>
-        <p><span lang="en" class="en-copy">Walk by the lake and see the red bridge. A ticket is required to enter the temple.</span><span lang="zh-Hans" class="zh">沿湖散步，看看红桥。参观玉山祠需门票。</span></p>
+        <p><span lang="en" class="en-copy">Lakeside walk. Temple entry requires a ticket.</span><span lang="zh-Hans" class="zh">沿湖散步，进玉山祠需门票。</span></p>
         <a class="admission-tag admission-paid" href="https://vietnam.travel/things-to-do/11-must-see-attractions-ha-noi/" target="_blank" rel="noopener"><span lang="en" class="en-copy">Admission details</span><span lang="zh-Hans" class="zh">门票详情</span></a>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://vietnam.travel/things-to-do/11-must-see-attractions-ha-noi/" target="_blank" rel="noopener">Vietnam Tourism</a></p>
       </div>
@@ -776,20 +759,19 @@
     <li class="market-food">
       <div class="market-food-copy">
         <h4>Old Quarter &amp; water puppets / 老城区与水上木偶戏 / Phố cổ Hà Nội và múa rối nước</h4>
-        <p><span lang="en" class="en-copy">Explore the lanes. A water puppet show requires a ticket and works only if you can still collect your bags and make the 22:15 bus.</span><span lang="zh-Hans" class="zh">逛逛老城区巷弄。水上木偶戏需门票，只有在能及时取行李并赶上22:15巴士的情况下才安排。</span></p>
+        <p><span lang="en" class="en-copy">Puppet show needs a ticket. Allow time for bags and the 22:15 bus.</span><span lang="zh-Hans" class="zh">木偶戏需门票。留出取行李和赶22:15巴士的时间。</span></p>
         <a class="admission-tag admission-paid" href="https://vietnam.travel/things-to-do/11-must-see-attractions-ha-noi/" target="_blank" rel="noopener"><span lang="en" class="en-copy">Admission details</span><span lang="zh-Hans" class="zh">门票详情</span></a>
       </div>
     </li>
   </ul>
-</aside>
-<aside class="market-food-guide" aria-labelledby="day-8-meal-guide">
-  <h3 id="day-8-meal-guide"><span lang="en" class="en-copy">Food recommendations</span><span lang="zh-Hans" class="zh">美食推荐</span></h3>
+</details>
+<details class="market-food-guide"><summary id="day-8-meal-guide"><span lang="en" class="en-copy">Food</span><span lang="zh-Hans" class="zh">美食</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Breakfast</span><span lang="zh-Hans" class="zh">早餐</span></h4>
         <p><strong>Steamed rice rolls / 越式蒸米卷 / Bánh cuốn</strong></p>
-        <p><span lang="en" class="en-copy">Try steamed rice rolls with fried shallots, or order beef phở for a warmer breakfast.</span><span lang="zh-Hans" class="zh">可吃撒了炸红葱头的蒸米卷，想吃热一点可点牛肉河粉。</span></p>
+        <p><span lang="en" class="en-copy">Or try beef phở.</span><span lang="zh-Hans" class="zh">也可吃牛肉河粉。</span></p>
       </div>
     </li>
     <li class="market-food">
@@ -797,7 +779,7 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Lunch</span><span lang="zh-Hans" class="zh">午餐</span></h4>
         <p><strong>Charcoal-grilled pork with vermicelli / 炭烤猪肉米线 / Bún chả</strong></p>
-        <p><span lang="en" class="en-copy">Try bún chả with fried spring rolls, or choose fish noodle soup for a lighter lunch.</span><span lang="zh-Hans" class="zh">可吃烤肉米线配炸春卷，想吃清淡一点可选鱼汤米线。</span></p>
+        <p><span lang="en" class="en-copy">Add spring rolls, or try fish noodle soup.</span><span lang="zh-Hans" class="zh">可配炸春卷，也可换鱼汤米线。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://vietnam.travel/things-to-do/10-must-try-hanoi-dishes/" target="_blank" rel="noopener">Vietnam Tourism</a></p>
       </div>
     </li>
@@ -805,11 +787,11 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Dinner</span><span lang="zh-Hans" class="zh">晚餐</span></h4>
         <p><strong>Phở or chicken sticky rice / 河粉或鸡肉糯米饭 / Phở hoặc xôi gà</strong></p>
-        <p><span lang="en" class="en-copy">Eat early before collecting your luggage. Fit in a cup of egg coffee earlier in the afternoon if you like.</span><span lang="zh-Hans" class="zh">早点吃晚餐再取行李。喜欢的话，下午可以先喝一杯鸡蛋咖啡。</span></p>
+        <p><span lang="en" class="en-copy">Eat before bag pickup. Optional egg coffee earlier.</span><span lang="zh-Hans" class="zh">取行李前先吃饭，下午可喝鸡蛋咖啡。</span></p>
       </div>
     </li>
   </ul>
-</aside>
+</details>
   </div>
 </details>
 </section>
@@ -823,22 +805,21 @@
   </summary>
   <div class="day-content">
 <h3>Sapa Yen Hotel / 沙坝燕酒店</h3>
-<p><span lang="en" class="en-copy">Booked through Trip.com  /  Check-in Day 9  /  Check-out Day 10  /  1 night</span><span class="zh" lang="zh-Hans">通过 Trip.com 预订 · 第9天入住 · 第10天退房 · 1晚</span></p>
+<p><span lang="en" class="en-copy">Via Trip.com  /  Check-in Day 9  /  Check-out Day 10  /  1 night</span><span class="zh" lang="zh-Hans">通过 Trip.com 预订 · 第9天入住 · 第10天退房 · 1晚</span></p>
 <div class="entry"><strong>06:00</strong><span><span lang="en" class="en-copy">Arrive in Sapa / 沙坝 / Sa Pa</span><span class="zh" lang="zh-Hans">抵达Sapa / 沙坝 / Sa Pa</span></span></div>
 <div class="entry"><strong>06:30</strong><span><span lang="en" class="en-copy">Hotel luggage drop-off</span><span class="zh" lang="zh-Hans">在酒店寄存行李</span></span></div>
 <div class="entry"><strong>07:00</strong><span><span lang="en" class="en-copy">Breakfast</span><span class="zh" lang="zh-Hans">早餐</span></span></div>
 <div class="entry"><strong>08:30–09:30</strong><span><span lang="en" class="en-copy">Begin Fansipan / 番西邦山 / Phan Xi Păng visit </span><span class="zh" lang="zh-Hans">开始游览Fansipan / 番西邦山 / Phan Xi Păng</span><a class="admission-tag admission-paid" href="https://www.klook.com/en-US/activity/11904-fansipan-cable-car-ticket-transfers-sapa/" target="_blank" rel="noopener"><span lang="en" class="en-copy">Cable car ticket needed </span><span lang="zh-Hans">需缆车票</span></a></span></div>
-<div class="entry"><strong><span lang="en" class="en-copy">Afternoon</span><span class="zh" lang="zh-Hans">下午</span></strong><span><span lang="en" class="en-copy">Hotel check-in and rest</span><span class="zh" lang="zh-Hans">入住酒店并休息</span></span></div>
+<div class="entry"><strong><span lang="en" class="en-copy">Afternoon</span><span class="zh" lang="zh-Hans">下午</span></strong><span><span lang="en" class="en-copy">Check in and rest</span><span class="zh" lang="zh-Hans">入住酒店并休息</span></span></div>
 <div class="entry"><strong><span lang="en" class="en-copy">Evening</span><span class="zh" lang="zh-Hans">晚上</span></strong><span><span lang="en" class="en-copy">Sapa / 沙坝 / Sa Pa town sightseeing</span><span class="zh" lang="zh-Hans">Sapa / 沙坝 / Sa Pa镇观光</span></span></div>
 <div class="entry"><strong><span lang="en" class="en-copy">Night</span><span class="zh" lang="zh-Hans">夜间</span></strong><span><span lang="en" class="en-copy">New Year's Eve celebration</span><span class="zh" lang="zh-Hans">跨年庆祝活动</span></span></div>
-<aside class="market-food-guide" aria-labelledby="day-9-attractions">
-  <h3 id="day-9-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></h3>
+<details class="market-food-guide"><summary id="day-9-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://www.vietnamairlines.com/content/dam/legacy-site-assets/SEO-images/2025%20SEO/Traffic%20TA/MB/sapa-vietnam/standing%20at%20the%20summit%20is%20a%20moment%20of%20awe%20youll%20never%20forget_1.jpg" alt="View from Fansipan summit" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>Fansipan / 番西邦峰 / Fansipan</h4>
-        <p><span lang="en" class="en-copy">Cable car ticket required. Focus on the summit views and temple terraces if visibility is good. Check whether your ticket includes the monorail or summit funicular before boarding.</span><span lang="zh-Hans" class="zh">缆车需门票。天气晴朗时，重点看峰顶景色和寺庙平台。乘车前确认套票是否含登山列车或峰顶缆索车。</span></p>
+        <p><span lang="en" class="en-copy">Cable car ticket required. Check monorail and summit funicular coverage.</span><span lang="zh-Hans" class="zh">缆车需门票。确认是否包含登山列车和峰顶缆索车。</span></p>
         <a class="admission-tag admission-paid" href="https://sunworld.vn/en/fansipan/travel-guide/your-essential-fansipan--travel-guide-from-a-to-z-most-detailed-2026-23023" target="_blank" rel="noopener"><span lang="en" class="en-copy">Admission details</span><span lang="zh-Hans" class="zh">门票详情</span></a>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://www.vietnamairlines.com/gb/en/plan-book/travel/travel-guide/sapa-vietnam" target="_blank" rel="noopener">Vietnam Airlines</a></p>
       </div>
@@ -846,26 +827,25 @@
     <li class="market-food">
       <div class="market-food-copy">
         <h4>Sa Pa Stone Church &amp; town square / 沙坝石教堂与城镇广场 / Nhà thờ đá Sa Pa và Quảng trường Sa Pa</h4>
-        <p><span lang="en" class="en-copy">After checking in and resting, take a short town-centre loop. Check local notices if you want to catch a New Year’s Eve event.</span><span lang="zh-Hans" class="zh">入住休息后，可在市中心走一小圈。想参加跨年活动，可查看当地公告。</span></p>
+        <p><span lang="en" class="en-copy">Short walk after check-in. Check local countdown notices.</span><span lang="zh-Hans" class="zh">入住后散步，可查看当地跨年活动公告。</span></p>
       </div>
     </li>
   </ul>
-</aside>
-<aside class="market-food-guide" aria-labelledby="day-9-meal-guide">
-  <h3 id="day-9-meal-guide"><span lang="en" class="en-copy">Food recommendations</span><span lang="zh-Hans" class="zh">美食推荐</span></h3>
+</details>
+<details class="market-food-guide"><summary id="day-9-meal-guide"><span lang="en" class="en-copy">Food</span><span lang="zh-Hans" class="zh">美食</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Breakfast</span><span lang="zh-Hans" class="zh">早餐</span></h4>
         <p><strong>Phở or takeaway baguette / 河粉或外带越式法棍 / Phở hoặc bánh mì</strong></p>
-        <p><span lang="en" class="en-copy">Keep the 07:00 breakfast simple after the bus so you can start toward Fansipan on time.</span><span lang="zh-Hans" class="zh">夜车抵达后，07:00简单吃点，方便按时出发去番西邦峰。</span></p>
+        <p><span lang="en" class="en-copy">Quick breakfast at 07:00.</span><span lang="zh-Hans" class="zh">07:00简单吃个早餐。</span></p>
       </div>
     </li>
     <li class="market-food">
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Lunch</span><span lang="zh-Hans" class="zh">午餐</span></h4>
         <p><strong>Hot noodle soup or chicken rice / 热汤粉或鸡饭 / Phở hoặc cơm gà</strong></p>
-        <p><span lang="en" class="en-copy">Take a warm lunch at the cable car complex if you stay on the mountain, or eat after returning to town.</span><span lang="zh-Hans" class="zh">若还在山上，就在缆车景区吃顿热午餐；也可回镇后再吃。</span></p>
+        <p><span lang="en" class="en-copy">Eat at the cable car complex or back in town.</span><span lang="zh-Hans" class="zh">可在缆车景区吃，也可回镇上吃。</span></p>
       </div>
     </li>
     <li class="market-food">
@@ -873,12 +853,12 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Dinner</span><span lang="zh-Hans" class="zh">晚餐</span></h4>
         <p><strong>Local salmon hotpot / 沙坝三文鱼火锅 / Lẩu cá hồi Sa Pa</strong></p>
-        <p><span lang="en" class="en-copy">Share a local salmon hotpot or try grilled skewers with bamboo sticky rice. Check table availability early for New Year’s Eve.</span><span lang="zh-Hans" class="zh">可分吃当地三文鱼火锅，或试烤串配竹筒糯米饭。跨年夜可早点问餐厅是否有位。</span></p>
+        <p><span lang="en" class="en-copy">Or try skewers and bamboo rice. Check New Year’s Eve tables early.</span><span lang="zh-Hans" class="zh">也可吃烤串配竹筒饭。提早问跨年夜是否有位。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://www.vietnamairlines.com/gb/en/plan-book/travel/travel-guide/sapa-vietnam" target="_blank" rel="noopener">Vietnam Airlines</a></p>
       </div>
     </li>
   </ul>
-</aside>
+</details>
   </div>
 </details>
 </section>
@@ -892,19 +872,18 @@
   </summary>
   <div class="day-content">
 <div class="entry"><strong><span lang="en" class="en-copy">Morning</span><span class="zh" lang="zh-Hans">上午</span></strong><span><span lang="en" class="en-copy">Breakfast at Sapa Yen Hotel / 沙坝燕酒店</span><span class="zh" lang="zh-Hans">在 Sapa Yen Hotel / 沙坝燕酒店 吃早餐</span></span></div>
-<div class="entry"><strong><span lang="en" class="en-copy">Morning</span><span class="zh" lang="zh-Hans">上午</span></strong><span><span lang="en" class="en-copy">Hotel check-out</span><span class="zh" lang="zh-Hans">酒店退房</span></span></div>
+<div class="entry"><strong><span lang="en" class="en-copy">Morning</span><span class="zh" lang="zh-Hans">上午</span></strong><span><span lang="en" class="en-copy">Check out</span><span class="zh" lang="zh-Hans">酒店退房</span></span></div>
 <div class="entry"><strong><span lang="en" class="en-copy">Daytime</span><span class="zh" lang="zh-Hans">白天</span></strong><span><span lang="en" class="en-copy">Cat Cat Village / 猫猫村 / Bản Cát Cát (tentative) </span><span class="zh" lang="zh-Hans">Cat Cat Village / 猫猫村 / Bản Cát Cát（Cat Cat Village / 猫猫村 / Bản Cát Cát，暂定）</span><a class="admission-tag admission-paid" href="https://www.vietnamairlines.com/at/en/plan-book/travel/travel-guide/cat-cat-village" target="_blank" rel="noopener"><span lang="en" class="en-copy">Entry ticket at the gate </span><span lang="zh-Hans">现场购票</span></a></span></div>
 <div class="entry"><strong><span lang="en" class="en-copy">Afternoon</span><span class="zh" lang="zh-Hans">下午</span></strong><span><span lang="en" class="en-copy">Transfer to Samu Haus / Samu Haus 民宿</span><span class="zh" lang="zh-Hans">前往 Samu Haus / Samu Haus 民宿</span></span></div>
 <div class="entry"><strong><span lang="en" class="en-copy">Evening</span><span class="zh" lang="zh-Hans">晚上</span></strong><span><span lang="en" class="en-copy">Mountain scenery and relaxation</span><span class="zh" lang="zh-Hans">欣赏山景，休息放松</span></span></div>
 <h3>Samu Haus / Samu Haus 民宿 – Homestay &amp; Mountain Retreat</h3>
-<p><span lang="en" class="en-copy">Booked through Trip.com  /  Check-in Day 10  /  Check-out Day 11  /  1 night</span><span class="zh" lang="zh-Hans">通过 Trip.com 预订 · 第10天入住 · 第11天退房 · 1晚</span></p>
-<aside class="market-food-guide" aria-labelledby="day-10-attractions">
-  <h3 id="day-10-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></h3>
+<p><span lang="en" class="en-copy">Via Trip.com  /  Check-in Day 10  /  Check-out Day 11  /  1 night</span><span class="zh" lang="zh-Hans">通过 Trip.com 预订 · 第10天入住 · 第11天退房 · 1晚</span></p>
+<details class="market-food-guide"><summary id="day-10-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <div class="market-food-copy">
         <h4>Cát Cát Village / 吉吉村 / Bản Cát Cát</h4>
-        <p><span lang="en" class="en-copy">Ticket required. If this tentative visit goes ahead, pick the main village path and waterfall area. Allow extra time for the stairs and the afternoon transfer.</span><span lang="zh-Hans" class="zh">需门票。若暂定行程成行，可走主路线到瀑布区。上下台阶和下午转车都要留足时间。</span></p>
+        <p><span lang="en" class="en-copy">Tentative. Ticket required. Allow time for waterfall stairs and transfer.</span><span lang="zh-Hans" class="zh">暂定，需门票。预留瀑布台阶和转车时间。</span></p>
         <a class="admission-tag admission-paid" href="https://www.vietnamairlines.com/gb/en/plan-book/travel/travel-guide/sapa-vietnam" target="_blank" rel="noopener"><span lang="en" class="en-copy">Admission details</span><span lang="zh-Hans" class="zh">门票详情</span></a>
       </div>
     </li>
@@ -912,20 +891,19 @@
       <img src="https://www.vietnamairlines.com/content/dam/legacy-site-assets/SEO-images/2025%20SEO/Traffic%20TA/MB/sapa-vietnam/mng%20hoa%20valley%20stretches%20gracefully%20beneath%20sapas%20misty%20peaks_1.jpg" alt="Mường Hoa Valley scenery near Sa Pa" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>Samu Haus &amp; valley downtime / Samu Haus 住宿与山谷休息时间 / Samu Haus</h4>
-        <p><span lang="en" class="en-copy">Keep the afternoon flexible. If the weather is clear, enjoy the valley views around the stay after arrival.</span><span lang="zh-Hans" class="zh">下午灵活安排。天气好时，抵达后可在住宿周边看看山谷景色。</span></p>
+        <p><span lang="en" class="en-copy">Valley views if clear.</span><span lang="zh-Hans" class="zh">天气好可看山谷景色。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://www.vietnamairlines.com/gb/en/plan-book/travel/travel-guide/sapa-vietnam" target="_blank" rel="noopener">Vietnam Airlines</a></p>
       </div>
     </li>
   </ul>
-</aside>
-<aside class="market-food-guide" aria-labelledby="day-10-meal-guide">
-  <h3 id="day-10-meal-guide"><span lang="en" class="en-copy">Food recommendations</span><span lang="zh-Hans" class="zh">美食推荐</span></h3>
+</details>
+<details class="market-food-guide"><summary id="day-10-meal-guide"><span lang="en" class="en-copy">Food</span><span lang="zh-Hans" class="zh">美食</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Breakfast</span><span lang="zh-Hans" class="zh">早餐</span></h4>
         <p><strong>Breakfast at Sapa Yen / Sapa Yen 早餐 / Bữa sáng tại Sapa Yen</strong></p>
-        <p><span lang="en" class="en-copy">Use the planned hotel breakfast before checkout. If you eat in town instead, try phở or a baguette.</span><span lang="zh-Hans" class="zh">退房前按计划在酒店吃早餐。若改到镇上吃，可选河粉或法棍。</span></p>
+        <p><span lang="en" class="en-copy">In town: phở or bánh mì.</span><span lang="zh-Hans" class="zh">在镇上可吃河粉或法棍。</span></p>
       </div>
     </li>
     <li class="market-food">
@@ -933,7 +911,7 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Lunch</span><span lang="zh-Hans" class="zh">午餐</span></h4>
         <p><strong>Bamboo sticky rice &amp; grilled pork / 竹筒糯米饭与烤猪肉 / Cơm lam và thịt lợn nướng</strong></p>
-        <p><span lang="en" class="en-copy">Try this pairing in town before the afternoon transfer, or choose noodle soup for a quicker stop.</span><span lang="zh-Hans" class="zh">下午转车前可在镇上试这两样；赶时间就吃一碗汤粉。</span></p>
+        <p><span lang="en" class="en-copy">Eat before the transfer, or opt for noodle soup.</span><span lang="zh-Hans" class="zh">转车前吃，也可选汤粉。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://www.vietnamairlines.com/gb/en/plan-book/travel/travel-guide/sapa-vietnam" target="_blank" rel="noopener">Vietnam Airlines</a></p>
       </div>
     </li>
@@ -941,11 +919,11 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Dinner</span><span lang="zh-Hans" class="zh">晚餐</span></h4>
         <p><strong>Highland family-style meal / 山区家常餐 / Cơm nhà vùng cao</strong></p>
-        <p><span lang="en" class="en-copy">Ask Samu Haus ahead whether dinner can be arranged. If offered, try local greens and grilled pork or a shared hotpot.</span><span lang="zh-Hans" class="zh">提前问 Samu Haus 能否安排晚餐。有的话，可试当地青菜配烤猪肉，或一起吃火锅。</span></p>
+        <p><span lang="en" class="en-copy">Ask Samu Haus about dinner. Try local greens, grilled pork or hotpot.</span><span lang="zh-Hans" class="zh">提前问 Samu Haus 能否安排晚餐，可选当地青菜、烤猪肉或火锅。</span></p>
       </div>
     </li>
   </ul>
-</aside>
+</details>
   </div>
 </details>
 </section>
@@ -963,33 +941,31 @@
 <div class="entry"><strong><span lang="en" class="en-copy">Evening</span><span class="zh" lang="zh-Hans">晚上</span></strong><span><span lang="en" class="en-copy">Dinner</span><span class="zh" lang="zh-Hans">晚餐</span></span></div>
 <div class="entry"><strong>22:00</strong><span><span lang="en" class="en-copy">Report to the bus boarding point</span><span class="zh" lang="zh-Hans">到巴士上车点报到</span></span></div>
 <h3><span lang="en" class="en-copy">S Trip Sleeper Bus</span><span class="zh" lang="zh-Hans">S Trip 卧铺巴士</span></h3>
-<p><span lang="en" class="en-copy">Booked through Vexere</span><span class="zh" lang="zh-Hans">通过 Vexere 预订</span></p>
+<p><span lang="en" class="en-copy">Via Vexere</span><span class="zh" lang="zh-Hans">通过 Vexere 预订</span></p>
 <div class="entry"><strong>23:00</strong><span><span lang="en" class="en-copy">Depart Sapa / 沙坝 / Sa Pa on Day 11</span><span class="zh" lang="zh-Hans">第11天从Sapa / 沙坝 / Sa Pa出发</span></span></div>
 <div class="entry"><strong>05:30</strong><span><span lang="en" class="en-copy">Arrive in Hanoi / 河内 / Hà Nội on Day 12 (6h 30m)</span><span class="zh" lang="zh-Hans">第12天抵达Hanoi / 河内 / Hà Nội，全程6小时30分钟</span></span></div>
 <p><span lang="en" class="en-copy">Boarding — Bus Sapa / 沙坝 / Sa Pa, 697 Dien Bien Phu</span><span class="zh" lang="zh-Hans">上车地点：Bus Sapa / 沙坝 / Sa Pa，697 Điện Biên Phủ</span></p>
 <p><span lang="en" class="en-copy">Drop-off — Hong Tien Office</span><span class="zh" lang="zh-Hans">下车地点：Hong Tien Office</span></p>
 <p><span lang="en" class="en-copy">Overnight on sleeper bus</span><span class="zh" lang="zh-Hans">在卧铺巴士上过夜</span></p>
-<aside class="market-food-guide" aria-labelledby="day-11-attractions">
-  <h3 id="day-11-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></h3>
+<details class="market-food-guide"><summary id="day-11-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://www.vietnamairlines.com/content/dam/legacy-site-assets/SEO-images/2025%20SEO/Traffic%20TA/MB/sapa-vietnam/sapas%20traditional%20market%20bursts%20to%20life%20with%20vibrant%20textiles%20mountain%20produce1.jpg" alt="Sa Pa market stalls" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>Sa Pa Market &amp; Sa Pa Lake / 沙坝市场与沙坝湖 / Chợ Sa Pa và Hồ Sa Pa</h4>
-        <p><span lang="en" class="en-copy">Browse local snacks and textiles, then take a short lakeside walk. Leave time to collect bags and report by 22:00 for the night bus.</span><span lang="zh-Hans" class="zh">先逛当地小吃和织品，再到湖边走走。留出取行李的时间，22:00前报到搭夜车。</span></p>
+        <p><span lang="en" class="en-copy">Market and lake walk. Report for the bus by 22:00.</span><span lang="zh-Hans" class="zh">逛市场和湖边，22:00前巴士报到。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://www.vietnamairlines.com/gb/en/plan-book/travel/travel-guide/sapa-vietnam" target="_blank" rel="noopener">Vietnam Airlines</a></p>
       </div>
     </li>
   </ul>
-</aside>
-<aside class="market-food-guide" aria-labelledby="day-11-meal-guide">
-  <h3 id="day-11-meal-guide"><span lang="en" class="en-copy">Food recommendations</span><span lang="zh-Hans" class="zh">美食推荐</span></h3>
+</details>
+<details class="market-food-guide"><summary id="day-11-meal-guide"><span lang="en" class="en-copy">Food</span><span lang="zh-Hans" class="zh">美食</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Breakfast</span><span lang="zh-Hans" class="zh">早餐</span></h4>
         <p><strong>Homestay breakfast or phở / 民宿早餐或河粉 / Bữa sáng homestay hoặc phở</strong></p>
-        <p><span lang="en" class="en-copy">Eat at the stay if arranged, or have phở in town after checkout.</span><span lang="zh-Hans" class="zh">若住宿可安排早餐，就在那里吃；也可退房后到镇上吃河粉。</span></p>
+
       </div>
     </li>
     <li class="market-food">
@@ -997,7 +973,7 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Lunch</span><span lang="zh-Hans" class="zh">午餐</span></h4>
         <p><strong>Highland grilled pork / 山区烤猪肉 / Thịt lợn bản nướng</strong></p>
-        <p><span lang="en" class="en-copy">Try grilled pork with bamboo sticky rice, or choose chicken noodle soup if you want a lighter meal.</span><span lang="zh-Hans" class="zh">可吃山区烤猪肉配竹筒糯米饭，想清淡些就选鸡肉汤粉。</span></p>
+        <p><span lang="en" class="en-copy">Bamboo rice on the side, or chicken noodle soup instead.</span><span lang="zh-Hans" class="zh">可配竹筒饭，也可换鸡肉汤粉。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://www.vietnamairlines.com/gb/en/plan-book/travel/travel-guide/sapa-vietnam" target="_blank" rel="noopener">Vietnam Airlines</a></p>
       </div>
     </li>
@@ -1005,11 +981,11 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Dinner</span><span lang="zh-Hans" class="zh">晚餐</span></h4>
         <p><strong>Early hotpot or chicken rice / 提早吃火锅或鸡饭 / Lẩu hoặc cơm gà</strong></p>
-        <p><span lang="en" class="en-copy">Share hotpot early if you have time. Otherwise choose chicken rice and pick up water for the overnight ride.</span><span lang="zh-Hans" class="zh">时间够就早点吃火锅，否则可选鸡饭，再买水上夜车。</span></p>
+        <p><span lang="en" class="en-copy">Eat early and bring water for the bus.</span><span lang="zh-Hans" class="zh">早点吃，带水上车。</span></p>
       </div>
     </li>
   </ul>
-</aside>
+</details>
   </div>
 </details>
 </section>
@@ -1023,21 +999,20 @@
   </summary>
   <div class="day-content">
 <h3>Luxury Old Quarter Hotel &amp; Gym / 河内老城区豪华酒店及健身房</h3>
-<p><span lang="en" class="en-copy">Booked through AirAsia  /  Check-in Day 12  /  Check-out Day 14  /  2 nights</span><span class="zh" lang="zh-Hans">通过 AirAsia 预订 · 第12天入住 · 第14天退房 · 2晚</span></p>
+<p><span lang="en" class="en-copy">Via AirAsia  /  Check-in Day 12  /  Check-out Day 14  /  2 nights</span><span class="zh" lang="zh-Hans">通过 AirAsia 预订 · 第12天入住 · 第14天退房 · 2晚</span></p>
 <div class="entry"><strong>05:30</strong><span><span lang="en" class="en-copy">Arrive at Hong Tien Office</span><span class="zh" lang="zh-Hans">抵达 Hong Tien Office</span></span></div>
 <div class="entry"><strong><span lang="en" class="en-copy">Morning</span><span class="zh" lang="zh-Hans">上午</span></strong><span><span lang="en" class="en-copy">Transfer to hotel and luggage drop-off</span><span class="zh" lang="zh-Hans">前往酒店寄存行李</span></span></div>
 <div class="entry"><strong><span lang="en" class="en-copy">Morning</span><span class="zh" lang="zh-Hans">上午</span></strong><span><span lang="en" class="en-copy">Breakfast</span><span class="zh" lang="zh-Hans">早餐</span></span></div>
 <div class="entry"><strong><span lang="en" class="en-copy">Daytime</span><span class="zh" lang="zh-Hans">白天</span></strong><span><span lang="en" class="en-copy">Hanoi / 河内 / Hà Nội sightseeing</span><span class="zh" lang="zh-Hans">Hanoi / 河内 / Hà Nội观光</span></span></div>
-<div class="entry"><strong><span lang="en" class="en-copy">Afternoon</span><span class="zh" lang="zh-Hans">下午</span></strong><span><span lang="en" class="en-copy">Hotel check-in</span><span class="zh" lang="zh-Hans">酒店入住</span></span></div>
+<div class="entry"><strong><span lang="en" class="en-copy">Afternoon</span><span class="zh" lang="zh-Hans">下午</span></strong><span><span lang="en" class="en-copy">Check in</span><span class="zh" lang="zh-Hans">酒店入住</span></span></div>
 <div class="entry"><strong><span lang="en" class="en-copy">Evening</span><span class="zh" lang="zh-Hans">晚上</span></strong><span><span lang="en" class="en-copy">Dinner and rest</span><span class="zh" lang="zh-Hans">晚餐及休息</span></span></div>
-<aside class="market-food-guide" aria-labelledby="day-12-attractions">
-  <h3 id="day-12-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></h3>
+<details class="market-food-guide"><summary id="day-12-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://images.vietnam.travel/inline-images/Temple%20of%20Literature%20Hanoi.jpg" alt="Temple of Literature in Hanoi" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>Temple of Literature / 河内文庙 / Văn Miếu – Quốc Tử Giám</h4>
-        <p><span lang="en" class="en-copy">Ticket required. After dropping bags, choose this as your main visit, or save it for another day if the overnight bus left you tired.</span><span lang="zh-Hans" class="zh">需门票。寄存行李后可把这里作为主要景点。若坐夜车后太累，也可改天再去。</span></p>
+        <p><span lang="en" class="en-copy">Ticket required. Visit after dropping bags if you feel rested.</span><span lang="zh-Hans" class="zh">需门票。寄存行李后，体力允许就去。</span></p>
         <a class="admission-tag admission-paid" href="https://vietnam.travel/things-to-do/11-must-see-attractions-ha-noi/" target="_blank" rel="noopener"><span lang="en" class="en-copy">Admission details</span><span lang="zh-Hans" class="zh">门票详情</span></a>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://vietnam.travel/things-to-do/11-must-see-attractions-ha-noi/" target="_blank" rel="noopener">Vietnam Tourism</a></p>
       </div>
@@ -1045,20 +1020,19 @@
     <li class="market-food">
       <div class="market-food-copy">
         <h4>St. Joseph’s Cathedral / 圣若瑟主教座堂 / Nhà thờ Lớn Hà Nội</h4>
-        <p><span lang="en" class="en-copy">For a shorter outing, see the exterior and take a café break nearby before hotel check-in.</span><span lang="zh-Hans" class="zh">想轻松一点，就看看教堂外观，在附近喝杯咖啡，再回酒店办入住。</span></p>
+        <p><span lang="en" class="en-copy">Exterior and a nearby café before check-in.</span><span lang="zh-Hans" class="zh">入住前看教堂外观，在附近喝咖啡。</span></p>
       </div>
     </li>
   </ul>
-</aside>
-<aside class="market-food-guide" aria-labelledby="day-12-meal-guide">
-  <h3 id="day-12-meal-guide"><span lang="en" class="en-copy">Food recommendations</span><span lang="zh-Hans" class="zh">美食推荐</span></h3>
+</details>
+<details class="market-food-guide"><summary id="day-12-meal-guide"><span lang="en" class="en-copy">Food</span><span lang="zh-Hans" class="zh">美食</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://images.vietnam.travel/styles/card_wide_1200w/s3/2026-12/DSC-0923-pho.jpg?itok=dzytIHW-" alt="A bowl of Hanoi phở" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Breakfast</span><span lang="zh-Hans" class="zh">早餐</span></h4>
         <p><strong>Early phở or rice rolls / 清晨河粉或蒸米卷 / Phở hoặc bánh cuốn</strong></p>
-        <p><span lang="en" class="en-copy">After dropping luggage, have a warm bowl of phở or steamed rice rolls at an open shop.</span><span lang="zh-Hans" class="zh">寄存行李后，找已营业的小店吃碗热河粉或蒸米卷。</span></p>
+
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://vietnam.travel/places-to-go/northern-vietnam/ha-noi" target="_blank" rel="noopener">Vietnam Tourism</a></p>
       </div>
     </li>
@@ -1066,18 +1040,18 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Lunch</span><span lang="zh-Hans" class="zh">午餐</span></h4>
         <p><strong>Grilled pork or fish noodles / 烤肉米线或鱼汤米线 / Bún chả hoặc bún cá</strong></p>
-        <p><span lang="en" class="en-copy">Try bún chả if you missed it on Day 8, or choose bún cá for a change.</span><span lang="zh-Hans" class="zh">第8天没吃烤肉米线的话，今天可以补上，也可换成鱼汤米线。</span></p>
+
       </div>
     </li>
     <li class="market-food">
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Dinner</span><span lang="zh-Hans" class="zh">晚餐</span></h4>
         <p><strong>Turmeric fish with dill / 姜黄莳萝煎鱼 / Chả cá</strong></p>
-        <p><span lang="en" class="en-copy">Share turmeric fish cooked with dill and served with vermicelli. If you are tired after the night bus, have a bowl of chicken phở near the hotel.</span><span lang="zh-Hans" class="zh">可分吃配米线的姜黄莳萝煎鱼。夜车后如果太累，就在酒店附近吃鸡肉河粉。</span></p>
+        <p><span lang="en" class="en-copy">Dill fish with vermicelli, or chicken phở near the hotel.</span><span lang="zh-Hans" class="zh">莳萝煎鱼配米线，或在酒店附近吃鸡肉河粉。</span></p>
       </div>
     </li>
   </ul>
-</aside>
+</details>
   </div>
 </details>
 </section>
@@ -1092,13 +1066,12 @@
   <div class="day-content">
 <p><span lang="en" class="en-copy">Free-and-easy sightseeing, shopping, souvenirs, local food and cafés.</span><span class="zh" lang="zh-Hans">自由观光、购物、选购纪念品，品尝当地美食和咖啡。</span></p>
 <p><span lang="en" class="en-copy">Stay — Luxury Old Quarter Hotel &amp; Gym / 河内老城区豪华酒店及健身房</span><span class="zh" lang="zh-Hans">住宿：Luxury Old Quarter Hotel &amp; Gym / 河内老城区豪华酒店及健身房</span></p>
-<aside class="market-food-guide" aria-labelledby="day-13-attractions">
-  <h3 id="day-13-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></h3>
+<details class="market-food-guide"><summary id="day-13-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <div class="market-food-copy">
         <h4>Hỏa Lò Prison / 火炉监狱历史遗址 / Di tích Nhà tù Hỏa Lò</h4>
-        <p><span lang="en" class="en-copy">Ticket required. Make the museum your main visit if you want time for the exhibits before shopping or cafés.</span><span lang="zh-Hans" class="zh">需门票。想慢慢看展览，可把这里作为当天主要景点，再去购物或喝咖啡。</span></p>
+        <p><span lang="en" class="en-copy">Ticket required. Allow time for the exhibits.</span><span lang="zh-Hans" class="zh">需门票，留出看展时间。</span></p>
         <a class="admission-tag admission-paid" href="https://hoalo.vn/" target="_blank" rel="noopener"><span lang="en" class="en-copy">Admission details</span><span lang="zh-Hans" class="zh">门票详情</span></a>
       </div>
     </li>
@@ -1106,20 +1079,19 @@
       <img src="https://images.vietnam.travel/inline-images/Attractions%20Hanoi%20Vietnam%20Tourism-4.jpg" alt="Hanoi Old Quarter near Đồng Xuân Market" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>Đồng Xuân Market / 同春市场 / Chợ Đồng Xuân</h4>
-        <p><span lang="en" class="en-copy">Browse the market and Old Quarter for gifts. If you skipped the water puppet show on Day 8, this is another chance to book a show.</span><span lang="zh-Hans" class="zh">到市场和老城区选购伴手礼。第8天错过水上木偶戏的话，今天也可订票观看。</span></p>
+        <p><span lang="en" class="en-copy">Gift shopping. Optional ticketed puppet show.</span><span lang="zh-Hans" class="zh">买伴手礼，也可购票看水上木偶戏。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://vietnam.travel/things-to-do/11-must-see-attractions-ha-noi/" target="_blank" rel="noopener">Vietnam Tourism</a></p>
       </div>
     </li>
   </ul>
-</aside>
-<aside class="market-food-guide" aria-labelledby="day-13-meal-guide">
-  <h3 id="day-13-meal-guide"><span lang="en" class="en-copy">Food recommendations</span><span lang="zh-Hans" class="zh">美食推荐</span></h3>
+</details>
+<details class="market-food-guide"><summary id="day-13-meal-guide"><span lang="en" class="en-copy">Food</span><span lang="zh-Hans" class="zh">美食</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Breakfast</span><span lang="zh-Hans" class="zh">早餐</span></h4>
         <p><strong>Sticky rice or steamed rice rolls / 糯米饭或蒸米卷 / Xôi hoặc bánh cuốn</strong></p>
-        <p><span lang="en" class="en-copy">Try sticky rice topped with mung bean and fried shallots, or steamed rice rolls for a lighter start.</span><span lang="zh-Hans" class="zh">可试绿豆碎和炸红葱头拌糯米饭，想清淡一点就吃蒸米卷。</span></p>
+
       </div>
     </li>
     <li class="market-food">
@@ -1127,7 +1099,7 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Lunch</span><span lang="zh-Hans" class="zh">午餐</span></h4>
         <p><strong>Hanoi chicken vermicelli soup / 河内鸡丝米线 / Bún thang</strong></p>
-        <p><span lang="en" class="en-copy">Try the clear broth with shredded chicken and sliced omelette, or have bún chả. Save room for egg coffee in the afternoon.</span><span lang="zh-Hans" class="zh">试试鸡丝和蛋皮配清汤米线，也可吃烤肉米线。下午留点胃口喝鸡蛋咖啡。</span></p>
+        <p><span lang="en" class="en-copy">Or try bún chả. Egg coffee in the afternoon.</span><span lang="zh-Hans" class="zh">也可吃烤肉米线，下午喝鸡蛋咖啡。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://vietnam.travel/things-to-do/10-must-try-hanoi-dishes/" target="_blank" rel="noopener">Vietnam Tourism</a></p>
       </div>
     </li>
@@ -1135,11 +1107,11 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Dinner</span><span lang="zh-Hans" class="zh">晚餐</span></h4>
         <p><strong>Turmeric fish or beef noodle soup / 姜黄煎鱼或牛肉河粉 / Chả cá hoặc phở bò</strong></p>
-        <p><span lang="en" class="en-copy">Choose whichever Hanoi dish you have yet to try. For a quicker dinner, opt for phở near your accommodation.</span><span lang="zh-Hans" class="zh">选一道还没试过的河内菜。如果想快点吃完，可在住宿附近吃河粉。</span></p>
+
       </div>
     </li>
   </ul>
-</aside>
+</details>
   </div>
 </details>
 </section>
@@ -1152,31 +1124,29 @@
     </span>
   </summary>
   <div class="day-content">
-<p><span lang="en" class="en-copy">Hotel check-out and transfer to Noi Bai International Airport / 内排国际机场 / Sân bay quốc tế Nội Bài.</span><span class="zh" lang="zh-Hans">酒店退房后前往Noi Bai International Airport / 内排国际机场 / Sân bay quốc tế Nội Bài。</span></p>
+<p><span lang="en" class="en-copy">Check out and transfer to Noi Bai International Airport / 内排国际机场 / Sân bay quốc tế Nội Bài.</span><span class="zh" lang="zh-Hans">酒店退房后前往Noi Bai International Airport / 内排国际机场 / Sân bay quốc tế Nội Bài。</span></p>
 <h3><span lang="en" class="en-copy">International return flight</span><span class="zh" lang="zh-Hans">国际返程航班</span></h3>
 <p><span lang="en" class="en-copy">Airline, flight number and departure time — TBC</span><span class="zh" lang="zh-Hans">航空公司、航班号及起飞时间待确认</span></p>
-<aside class="market-food-guide" aria-labelledby="day-14-attractions">
-  <h3 id="day-14-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></h3>
+<details class="market-food-guide"><summary id="day-14-attractions"><span lang="en" class="en-copy">Attractions</span><span lang="zh-Hans" class="zh">景点推荐</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://images.vietnam.travel/inline-images/Attractions%20Hanoi%20Vietnam%20Tourism-3_0.jpg" alt="Hoàn Kiếm Lake" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4>Optional Hoàn Kiếm Lake stroll / 可选还剑湖散步 / Dạo quanh Hồ Hoàn Kiếm</h4>
-        <p><span lang="en" class="en-copy">Leave sightseeing open while the flight time is TBC. Once confirmed, take a short walk or café stop only if checkout and the Nội Bài airport transfer allow it.</span><span lang="zh-Hans" class="zh">航班时间待定，先保留弹性。时间确认后，若退房和前往内排机场的安排允许，再短暂散步或喝咖啡。</span></p>
+        <p><span lang="en" class="en-copy">Flight time TBC. Walk or stop for coffee only if there’s time before the airport transfer.</span><span lang="zh-Hans" class="zh">航班时间待定，去机场前时间充裕才散步或喝咖啡。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://vietnam.travel/things-to-do/11-must-see-attractions-ha-noi/" target="_blank" rel="noopener">Vietnam Tourism</a></p>
       </div>
     </li>
   </ul>
-</aside>
-<aside class="market-food-guide" aria-labelledby="day-14-meal-guide">
-  <h3 id="day-14-meal-guide"><span lang="en" class="en-copy">Food recommendations</span><span lang="zh-Hans" class="zh">美食推荐</span></h3>
+</details>
+<details class="market-food-guide"><summary id="day-14-meal-guide"><span lang="en" class="en-copy">Food</span><span lang="zh-Hans" class="zh">美食</span></summary>
   <ul class="market-food-grid">
     <li class="market-food">
       <img src="https://images.vietnam.travel/styles/card_wide_1200w/s3/2026-12/94-B%C3%A1nh%20m%C3%AC%20S%C3%A0i%20G%C3%B2n.jpg?itok=pDNFCnm5" alt="Saigon bánh mì" loading="lazy" decoding="async" referrerpolicy="no-referrer">
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Breakfast</span><span lang="zh-Hans" class="zh">早餐</span></h4>
         <p><strong>Takeaway baguette or sticky rice / 外带法棍或糯米饭 / Bánh mì hoặc xôi</strong></p>
-        <p><span lang="en" class="en-copy">Pick up breakfast near the stay, or eat at the airport if departure is early.</span><span lang="zh-Hans" class="zh">可在住宿附近买早餐外带。若是早班机，可到机场再吃。</span></p>
+        <p><span lang="en" class="en-copy">Take away or eat at the airport.</span><span lang="zh-Hans" class="zh">外带或到机场吃。</span></p>
         <p class="market-food-credits"><span lang="en" class="en-copy">Photo</span><span lang="zh-Hans" class="zh">图片</span> · <a href="https://vietnam.travel/places-to-go/southern-vietnam/ho-chi-minh-city" target="_blank" rel="noopener">Vietnam Tourism</a></p>
       </div>
     </li>
@@ -1184,17 +1154,17 @@
       <div class="market-food-copy">
         <h4><span lang="en" class="en-copy">Lunch</span><span lang="zh-Hans" class="zh">午餐</span></h4>
         <p><strong>Airport lunch if timing allows / 有时间就在机场用午餐 / Bữa trưa tại sân bay</strong></p>
-        <p><span lang="en" class="en-copy">If the flight falls around lunchtime, pick up a simple rice or noodle meal after airport formalities. Otherwise plan lunch after arrival.</span><span lang="zh-Hans" class="zh">若航班在午餐时段，可办完机场手续后吃份简餐或汤粉，否则抵达后再吃。</span></p>
+        <p><span lang="en" class="en-copy">Rice or noodles at the airport or after landing.</span><span lang="zh-Hans" class="zh">在机场或抵达后吃简餐或汤粉。</span></p>
       </div>
     </li>
   </ul>
-</aside>
+</details>
   </div>
 </details>
 </section>
 <footer>
-<h2><span lang="en" class="en-copy">Timing and sources</span><span class="zh" lang="zh-Hans">时间说明及资料来源</span></h2>
-<p><span lang="en" class="en-copy">All domestic times are Vietnam local time (GMT+7). Transport schedules follow the trip spreadsheet. Sightseeing timings and early luggage drop-off arrangements are proposed. TBC flags details awaiting confirmation.</span><span class="zh" lang="zh-Hans">越南境内时间均为当地时间（GMT+7）。交通时刻以行程表为准。观光时间及提前寄存行李为建议安排。TBC 表示待确认。</span></p>
+<h2><span lang="en" class="en-copy">Trip notes</span><span class="zh" lang="zh-Hans">行程备注</span></h2>
+<p><span lang="en" class="en-copy">Vietnam times are GMT+7. Sightseeing and early bag drop are tentative. TBC = to be confirmed.</span><span class="zh" lang="zh-Hans">越南时间为 GMT+7。游览和提前寄存行李暂定。TBC＝待确认。</span></p>
 <p><a href="https://docs.google.com/spreadsheets/d/1unzbSphQTgT2jYPPHQornodg05DU2MDy1Dp0EZgrODU/edit"><span lang="en" class="en-copy">Vietnam Trip Google Sheet </span><span lang="zh-Hans">越南旅行表格</span></a><span lang="en" class="en-copy"> and handwritten itinerary </span><span lang="zh-Hans">及手写行程</span></p>
 </footer>
 </main>
@@ -1202,7 +1172,7 @@
   const controls = document.querySelector('.day-controls');
   const picker = document.querySelector('#day-picker');
   const toggle = document.querySelector('#toggle-days');
-  const disclosures = Array.from(document.querySelectorAll('section details'));
+  const disclosures = Array.from(document.querySelectorAll('section > details'));
 
   function updateToggle() {
     const expanded = disclosures.every(day => day.open);
@@ -1261,14 +1231,15 @@
   controls.hidden = false;
   showLinkedDay();
 
+  const printDisclosures = [...disclosures, ...document.querySelectorAll('.market-food-guide')];
   let printState;
   window.addEventListener('beforeprint', () => {
-    printState ??= disclosures.map(day => day.open);
-    disclosures.forEach(day => { day.open = true; });
+    printState ??= printDisclosures.map(day => day.open);
+    printDisclosures.forEach(day => { day.open = true; });
   });
   window.addEventListener('afterprint', () => {
     if (!printState) return;
-    disclosures.forEach((day, index) => { day.open = printState[index]; });
+    printDisclosures.forEach((day, index) => { day.open = printState[index]; });
     printState = undefined;
   });
 </script>
