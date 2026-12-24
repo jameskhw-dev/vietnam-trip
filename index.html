@@ -114,6 +114,9 @@
   }
   .city-guide { padding: 1rem .25rem; }
   .city-guide-links li { margin-block: .55rem; }
+  .journey-stop { display: flex; align-items: flex-start; gap: .55rem; }
+  .journey-photo { flex: 0 0 clamp(4.75rem, 24vw, 10rem); }
+  .journey-photo img { display: block; width: 100%; height: auto; border-radius: .4rem; }
 </style>
 <script>try {
   if (localStorage.getItem('vietnam-trip-language') === 'zh-Hans') {
@@ -251,16 +254,16 @@
 <p><span lang="en" class="en-copy">Flight to Vietnam.</span><span class="zh" lang="zh-Hans">飞往越南。</span></p>
 <h3><span lang="en" class="en-copy">Cubicity Nguyen Truong To / Cubicity 阮长祚酒店 / Cubicity Nguyễn Trường Tộ</span><span class="zh" lang="zh-Hans">Cubicity Nguyen Truong To / Cubicity 阮长祚酒店 / Cubicity Nguyễn Trường Tộ</span></h3>
 <p><span lang="en" class="en-copy">Via Trip.com  /  Check-in Day 1  /  Check-out Day 3  /  2 nights</span><span class="zh" lang="zh-Hans">通过 Trip.com 预订 · 第1天入住 · 第3天退房 · 2晚</span></p>
-<div class="entry"><strong><span class="en-copy" lang="en">Arrival</span><span class="zh" lang="zh-Hans">抵达</span></strong><span><span class="en-copy" lang="en">Grab from the airport to Cubicity.</span><span class="zh" lang="zh-Hans">从机场搭 Grab 到 Cubicity。</span></span></div>
+<p class="market-food-credits"><span class="en-copy" lang="en">Times shown are chat log times in Vietnam local time.</span><span class="zh" lang="zh-Hans">所列时间为聊天记录时间，采用越南当地时间。</span></p>
+<div class="entry"><strong><span class="en-copy" lang="en">Morning</span><span class="zh" lang="zh-Hans">上午</span></strong><span><span class="en-copy" lang="en">Grab from the airport to Cubicity. Logged at 11:53.</span><span class="zh" lang="zh-Hans">从机场搭 Grab 到 Cubicity，11:53 记录。</span></span></div>
 <div class="entry"><strong><span class="en-copy" lang="en">Breakfast</span><span class="zh" lang="zh-Hans">早餐</span></strong><span><span class="en-copy" lang="en">Bò né (Vietnamese sizzling beef).</span><span class="zh" lang="zh-Hans">Bò né（越式铁板牛肉）。</span></span></div>
-<div class="entry"><strong><span class="en-copy" lang="en">Afternoon</span><span class="zh" lang="zh-Hans">下午</span></strong><span><span class="en-copy" lang="en">Orange drink at Good Day, truffle popcorn, and shopping at Ripoff and The Merx.</span><span class="zh" lang="zh-Hans">在 Good Day 喝橙味饮料、吃松露爆米花，并逛 Ripoff 和 The Merx。</span></span></div>
-<div class="entry"><strong><span class="en-copy" lang="en">Dinner</span><span class="zh" lang="zh-Hans">晚餐</span></strong><span><span class="en-copy" lang="en">Pizza 4P’s, then <a href="https://www.google.com/maps/search/?api=1&amp;query=Ph%E1%BB%9F+Cao+V%C3%A2n+25+M%E1%BA%A1c+%C4%90%C4%A9nh+Chi+Ho+Chi+Minh+City" target="_blank" rel="noopener">Phở Cao Vân</a>.</span><span class="zh" lang="zh-Hans">吃 Pizza 4P’s，之后去 <a href="https://www.google.com/maps/search/?api=1&amp;query=Ph%E1%BB%9F+Cao+V%C3%A2n+25+M%E1%BA%A1c+%C4%90%C4%A9nh+Chi+Ho+Chi+Minh+City" target="_blank" rel="noopener">Phở Cao Vân</a> 吃河粉。</span></span></div>
-<div class="entry"><strong><span class="en-copy" lang="en">Evening</span><span class="zh" lang="zh-Hans">晚上</span></strong><span><span class="en-copy" lang="en">FamilyMart stop and Grab back to Cubicity.</span><span class="zh" lang="zh-Hans">去 FamilyMart 便利店，再搭 Grab 回 Cubicity。</span></span></div>
-<details class="market-food-guide"><summary><span class="en-copy" lang="en">Trip photo</span><span class="zh" lang="zh-Hans">旅途照片</span></summary>
-<ul class="market-food-grid"><li class="market-food">
-<a href="trip-photos/pho-cao-van.jpg"><img src="trip-photos/pho-cao-van.jpg" width="900" height="1200" alt="Phở Cao Vân" loading="lazy" decoding="async" style="object-fit: contain"></a>
-<div class="market-food-copy"><p><span class="en-copy" lang="en">Phở Cao Vân</span><span class="zh" lang="zh-Hans">Phở Cao Vân 店面</span></p></div>
-</li></ul></details>
+<div class="entry"><strong>14:08</strong><span><span class="en-copy" lang="en">Orange drink at Good Day.</span><span class="zh" lang="zh-Hans">在 Good Day 喝橙味饮料。</span></span></div>
+<div class="entry"><strong>15:08</strong><span><span class="en-copy" lang="en">Truffle popcorn.</span><span class="zh" lang="zh-Hans">松露爆米花。</span></span></div>
+<div class="entry"><strong>15:40</strong><span><span class="en-copy" lang="en">Shopping at Ripoff.</span><span class="zh" lang="zh-Hans">在 Ripoff 购物。</span></span></div>
+<div class="entry"><strong>16:33</strong><span><span class="en-copy" lang="en">Trousers from The Merx.</span><span class="zh" lang="zh-Hans">在 The Merx 买裤子。</span></span></div>
+<div class="entry"><strong>18:13</strong><span><span class="en-copy" lang="en">Dinner at Pizza 4P’s.</span><span class="zh" lang="zh-Hans">在 Pizza 4P’s 吃晚餐。</span></span></div>
+<div class="entry"><strong>19:11</strong><div class="journey-stop"><span><span class="en-copy" lang="en">Beef noodle soup at <a href="https://www.google.com/maps/search/?api=1&amp;query=Ph%E1%BB%9F+Cao+V%C3%A2n+25+M%E1%BA%A1c+%C4%90%C4%A9nh+Chi+Ho+Chi+Minh+City" target="_blank" rel="noopener">Phở Cao Vân</a>.</span><span class="zh" lang="zh-Hans">在 <a href="https://www.google.com/maps/search/?api=1&amp;query=Ph%E1%BB%9F+Cao+V%C3%A2n+25+M%E1%BA%A1c+%C4%90%C4%A9nh+Chi+Ho+Chi+Minh+City" target="_blank" rel="noopener">Phở Cao Vân</a> 吃牛肉河粉。</span></span><a class="journey-photo" href="trip-photos/pho-cao-van.jpg"><img src="trip-photos/pho-cao-van.jpg" width="900" height="1200" alt="Phở Cao Vân" loading="lazy" decoding="async"></a></div></div>
+<div class="entry"><strong>19:53</strong><span><span class="en-copy" lang="en">FamilyMart, then Grab back to Cubicity.</span><span class="zh" lang="zh-Hans">去 FamilyMart 便利店，再搭 Grab 回 Cubicity。</span></span></div>
   </div>
 </details>
 </section>
@@ -274,17 +277,9 @@
   </summary>
   <div class="day-content">
 <p><span lang="en" class="en-copy">Stay — Cubicity Nguyen Truong To / Cubicity 阮长祚酒店 / Cubicity Nguyễn Trường Tộ</span><span class="zh" lang="zh-Hans">住宿：Cubicity Nguyen Truong To / Cubicity 阮长祚酒店 / Cubicity Nguyễn Trường Tộ</span></p>
-<div class="entry"><strong><span class="en-copy" lang="en">Morning</span><span class="zh" lang="zh-Hans">上午</span></strong><span><span class="en-copy" lang="en">Grab into the city. Salted egg croissant and hot chocolate at <a href="https://www.google.com/maps/search/?api=1&amp;query=Caramew+Cafe+Ho+Chi+Minh+City" target="_blank" rel="noopener">Caramew Cafe</a>.</span><span class="zh" lang="zh-Hans">搭 Grab 进市区，在 <a href="https://www.google.com/maps/search/?api=1&amp;query=Caramew+Cafe+Ho+Chi+Minh+City" target="_blank" rel="noopener">Caramew Cafe</a> 吃咸蛋可颂、喝热巧克力。</span></span></div>
-<div class="entry"><strong><span class="en-copy" lang="en">Lunch</span><span class="zh" lang="zh-Hans">午餐</span></strong><span><span class="en-copy" lang="en"><a href="https://www.google.com/maps/search/?api=1&amp;query=B%C3%A1nh+Canh+C%C3%A0ng+C%C3%BAm+Ho+Chi+Minh+City" target="_blank" rel="noopener">Bánh Canh Càng Cúm</a> for crab-claw thick noodle soup.</span><span class="zh" lang="zh-Hans">在 <a href="https://www.google.com/maps/search/?api=1&amp;query=B%C3%A1nh+Canh+C%C3%A0ng+C%C3%BAm+Ho+Chi+Minh+City" target="_blank" rel="noopener">Bánh Canh Càng Cúm</a> 吃蟹钳粗粉。</span></span></div>
-<details class="market-food-guide"><summary><span class="en-copy" lang="en">Trip photo</span><span class="zh" lang="zh-Hans">旅途照片</span></summary>
-<ul class="market-food-grid"><li class="market-food">
-<a href="trip-photos/banh-canh-cang-cum.jpg"><img src="trip-photos/banh-canh-cang-cum.jpg" width="900" height="1200" alt="Bánh Canh Càng Cúm" loading="lazy" decoding="async" style="object-fit: contain"></a>
-<div class="market-food-copy"><p><span class="en-copy" lang="en">Bánh Canh Càng Cúm</span><span class="zh" lang="zh-Hans">Bánh Canh Càng Cúm 店面</span></p></div>
-</li></ul></details>
-<details class="market-food-guide"><summary><span class="en-copy" lang="en">Optional sightseeing</span><span class="zh" lang="zh-Hans">可选景点</span></summary>
-<div class="entry"><strong><span class="en-copy" lang="en">Morning</span><span class="zh" lang="zh-Hans">上午</span></strong><span><span class="en-copy" lang="en">Start at <a href="https://www.google.com/maps/search/?api=1&amp;query=Saigon+Central+Post+Office%2C+Ho+Chi+Minh+City" target="_blank" rel="noopener">Saigon Central Post Office / 西贡中央邮局 / Bưu điện Trung tâm Sài Gòn</a>, then see <a href="https://www.google.com/maps/search/?api=1&amp;query=Notre-Dame+Cathedral+Basilica+of+Saigon+1+C%C3%B4ng+x%C3%A3+Paris%2C+Ho+Chi+Minh+City" target="_blank" rel="noopener">Saigon Notre-Dame Cathedral / 西贡圣母大教堂 / Nhà thờ Đức Bà Sài Gòn</a> from the square next door.</span><span class="zh" lang="zh-Hans">先逛 <a href="https://www.google.com/maps/search/?api=1&amp;query=Saigon+Central+Post+Office%2C+Ho+Chi+Minh+City" target="_blank" rel="noopener">Saigon Central Post Office / 西贡中央邮局 / Bưu điện Trung tâm Sài Gòn</a>，再到隔壁广场看 <a href="https://www.google.com/maps/search/?api=1&amp;query=Notre-Dame+Cathedral+Basilica+of+Saigon+1+C%C3%B4ng+x%C3%A3+Paris%2C+Ho+Chi+Minh+City" target="_blank" rel="noopener">Saigon Notre-Dame Cathedral / 西贡圣母大教堂 / Nhà thờ Đức Bà Sài Gòn</a> 的外观。</span></span></div>
-<div class="entry"><strong><span class="en-copy" lang="en">Afternoon</span><span class="zh" lang="zh-Hans">下午</span></strong><span><span class="en-copy" lang="en">Browse local fashion at <a href="https://www.google.com/maps/search/?api=1&amp;query=The+New+Playground+26+L%C3%BD+T%E1%BB%B1+Tr%E1%BB%8Dng%2C+Ho+Chi+Minh+City" target="_blank" rel="noopener">The New Playground</a> on Lý Tự Trọng.</span><span class="zh" lang="zh-Hans">到 Lý Tự Trọng 街的 <a href="https://www.google.com/maps/search/?api=1&amp;query=The+New+Playground+26+L%C3%BD+T%E1%BB%B1+Tr%E1%BB%8Dng%2C+Ho+Chi+Minh+City" target="_blank" rel="noopener">The New Playground</a> 逛本地服装品牌。</span></span></div>
-</details>
+<p class="market-food-credits"><span class="en-copy" lang="en">Times shown are chat log times in Vietnam local time.</span><span class="zh" lang="zh-Hans">所列时间为聊天记录时间，采用越南当地时间。</span></p>
+<div class="entry"><strong>09:38</strong><span><span class="en-copy" lang="en">Grab into the city, then salted egg croissant and hot chocolate at <a href="https://www.google.com/maps/search/?api=1&amp;query=Caramew+Cafe+Ho+Chi+Minh+City" target="_blank" rel="noopener">Caramew Cafe</a>.</span><span class="zh" lang="zh-Hans">搭 Grab 进市区，在 <a href="https://www.google.com/maps/search/?api=1&amp;query=Caramew+Cafe+Ho+Chi+Minh+City" target="_blank" rel="noopener">Caramew Cafe</a> 吃咸蛋可颂、喝热巧克力。</span></span></div>
+<div class="entry"><strong>11:00</strong><div class="journey-stop"><span><span class="en-copy" lang="en">Crab-claw thick noodle soup at <a href="https://www.google.com/maps/search/?api=1&amp;query=B%C3%A1nh+Canh+C%C3%A0ng+C%C3%BAm+Ho+Chi+Minh+City" target="_blank" rel="noopener">Bánh Canh Càng Cúm</a>.</span><span class="zh" lang="zh-Hans">在 <a href="https://www.google.com/maps/search/?api=1&amp;query=B%C3%A1nh+Canh+C%C3%A0ng+C%C3%BAm+Ho+Chi+Minh+City" target="_blank" rel="noopener">Bánh Canh Càng Cúm</a> 吃蟹钳粗粉。</span></span><a class="journey-photo" href="trip-photos/banh-canh-cang-cum.jpg"><img src="trip-photos/banh-canh-cang-cum.jpg" width="900" height="1200" alt="Bánh Canh Càng Cúm" loading="lazy" decoding="async"></a></div></div>
   </div>
 </details>
 </section>
