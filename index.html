@@ -213,6 +213,28 @@
     .hero-copy p { color: var(--ink); }
     .hero-photo, .hero-links, .language-control { display: none; }
   }
+  .photo-preview {
+    display: block; width: 100%; border: 0; border-radius: inherit;
+    padding: 0; background: transparent; text-align: inherit; cursor: zoom-in;
+  }
+  .hero-photo .photo-preview { position: absolute; inset: 0; }
+  .hero-photo .photo-preview:focus-visible { outline-offset: -4px; outline-color: white; }
+  .photo-overlay {
+    position: fixed; inset: 0; width: 100%; height: 100%; max-width: none;
+    max-height: none; margin: 0; padding: 3.5rem 1rem 1rem; border: 0;
+    background: transparent; overflow: hidden;
+  }
+  .photo-overlay[open] { display: grid; place-items: center; }
+  .photo-overlay::backdrop { background: #10201be8; }
+  .photo-overlay img {
+    display: block; max-width: 100%; max-height: calc(100dvh - 4.5rem);
+    object-fit: contain; border-radius: .4rem;
+  }
+  .photo-overlay button {
+    position: absolute; top: .65rem; right: .8rem; min-width: 44px;
+    padding: 0; font-size: 1.6rem; line-height: 1;
+  }
+  @media print { .photo-overlay { display: none !important; } }
 </style>
 <script>try {
   if (localStorage.getItem('vietnam-trip-language') === 'zh-Hans') {
@@ -1273,6 +1295,11 @@
 <p><a href="https://docs.google.com/spreadsheets/d/1unzbSphQTgT2jYPPHQornodg05DU2MDy1Dp0EZgrODU/edit"><span lang="en" class="en-copy">Vietnam Trip Google Sheet </span><span lang="zh-Hans">越南旅行表格</span></a><span lang="en" class="en-copy"> and handwritten itinerary </span><span lang="zh-Hans">及手写行程</span></p>
 </footer>
 </main>
+<dialog class="photo-overlay" id="photo-overlay" aria-label="Photo preview">
+  <button type="button" aria-label="Close photo" autofocus>×</button>
+  <img alt="">
+</dialog>
+
 <script>
   const controls = document.querySelector('.day-controls');
   const picker = document.querySelector('#day-picker');
@@ -1346,6 +1373,54 @@
     if (!printState) return;
     printDisclosures.forEach((day, index) => { day.open = printState[index]; });
     printState = undefined;
+  });
+
+  const photoOverlay = document.getElementById('photo-overlay');
+  const overlayImage = photoOverlay.querySelector('img');
+  const closePhoto = photoOverlay.querySelector('button');
+  let activePhoto;
+
+  if (typeof photoOverlay.showModal === 'function') {
+    document.querySelectorAll('main img').forEach(photo => {
+      const link = photo.parentElement.closest('a');
+      const name = photo.alt.trim() || link?.textContent.trim() || '';
+      const trigger = document.createElement('button');
+      trigger.type = 'button';
+      trigger.className = 'photo-preview';
+      if (link?.classList.contains('journey-photo')) trigger.classList.add('journey-photo');
+
+      trigger.addEventListener('click', () => {
+        const chinese = document.documentElement.lang === 'zh-Hans';
+        photoOverlay.setAttribute('aria-label', chinese ? '照片预览' : 'Photo preview');
+        closePhoto.setAttribute('aria-label', chinese ? '关闭照片' : 'Close photo');
+        overlayImage.alt = name;
+        if (photo.referrerPolicy) overlayImage.referrerPolicy = photo.referrerPolicy;
+        else overlayImage.removeAttribute('referrerpolicy');
+        overlayImage.src = photo.currentSrc || photo.src;
+        activePhoto = trigger;
+        photoOverlay.showModal();
+      });
+      function labelPhoto() {
+        const prefix = document.documentElement.lang === 'zh-Hans' ? '查看照片' : 'View photo';
+        trigger.setAttribute('aria-label', name ? prefix + ' · ' + name : prefix);
+      }
+      labelPhoto();
+      document.getElementById('language-picker')?.addEventListener('change', labelPhoto);
+
+      (link || photo).before(trigger);
+      trigger.append(photo);
+      if (link && !link.textContent.trim() && !link.children.length) link.remove();
+    });
+  }
+
+  closePhoto.addEventListener('click', () => photoOverlay.close());
+  photoOverlay.addEventListener('click', event => {
+    if (event.target === photoOverlay) photoOverlay.close();
+  });
+  photoOverlay.addEventListener('close', () => {
+    overlayImage.removeAttribute('src');
+    activePhoto?.focus({ preventScroll: true });
+    activePhoto = undefined;
   });
 </script>
 </body>
